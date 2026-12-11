@@ -37,8 +37,11 @@ class PlatformTests(unittest.TestCase):
                 build_release.build(base/'dist')
             archives = list((base/'dist').glob('*.zip'))
             self.assertEqual(len(archives), 4)
+            licenses = {'rstack-skill': 'rstack/LICENSE'}
             for archive in archives:
                 with zipfile.ZipFile(archive) as packaged:
+                    entry = licenses.get(archive.name.split('-v')[0], 'LICENSE')
+                    self.assertEqual(packaged.read(entry), (ROOT/'LICENSE').read_bytes())
                     self.assertFalse(any('private.txt' in name or 'HANDOFF' in name or 'VALIDATION-' in name or '.notes/' in name
                                          for name in packaged.namelist()))
 
