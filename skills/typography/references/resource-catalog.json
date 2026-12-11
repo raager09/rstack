@@ -1,0 +1,765 @@
+[
+  {
+    "category": "Component foundations",
+    "name": "shadcn/ui",
+    "url": "https://ui.shadcn.com",
+    "use": "Dialogs, tables, forms, menus, sidebars and tokens",
+    "caution": "Restyle defaults; use one primitive family."
+  },
+  {
+    "category": "Component foundations",
+    "name": "Base UI",
+    "url": "https://base-ui.com",
+    "use": "Unstyled interaction primitives",
+    "caution": "Use when custom appearance is needed."
+  },
+  {
+    "category": "Component foundations",
+    "name": "Radix UI",
+    "url": "https://www.radix-ui.com",
+    "use": "Accessible menus, dialogs and overlays",
+    "caution": "Do not mix primitive stacks needlessly."
+  },
+  {
+    "category": "Component foundations",
+    "name": "React Aria",
+    "url": "https://react-spectrum.adobe.com/react-aria/",
+    "use": "Accessible complex controls and keyboard behavior",
+    "caution": "Check locale and focus behavior."
+  },
+  {
+    "category": "Component foundations",
+    "name": "coss ui",
+    "url": "https://coss.com/ui",
+    "use": "Detailed app controls and data-entry patterns",
+    "caution": "Adapt sizing and typography."
+  },
+  {
+    "category": "Component foundations",
+    "name": "ReUI",
+    "url": "https://reui.io",
+    "use": "Application components and data views",
+    "caution": "Avoid inconsistent component variants."
+  },
+  {
+    "category": "Component foundations",
+    "name": "Headless UI",
+    "url": "https://headlessui.com",
+    "use": "Unstyled disclosure and form controls",
+    "caution": "Keep token choices consistent."
+  },
+  {
+    "category": "Component foundations",
+    "name": "TanStack Table",
+    "url": "https://tanstack.com/table",
+    "use": "Dense tables, filters and sorting",
+    "caution": "Design actual empty and error states."
+  },
+  {
+    "category": "Crafted components & motion",
+    "name": "21st.dev",
+    "url": "https://21st.dev",
+    "use": "Discover specific hero, navigation, forms and interaction patterns",
+    "caution": "Quality and licenses vary by submission."
+  },
+  {
+    "category": "Crafted components & motion",
+    "name": "Rare UI",
+    "url": "https://www.rareui.com",
+    "use": "Unusual animated React components",
+    "caution": "Use a signature detail, not a whole page of effects."
+  },
+  {
+    "category": "Crafted components & motion",
+    "name": "beUI",
+    "url": "https://beui.dev",
+    "use": "Refined animated interactions and controls",
+    "caution": "Motion must support meaning."
+  },
+  {
+    "category": "Crafted components & motion",
+    "name": "Motion Primitives",
+    "url": "https://motion-primitives.com",
+    "use": "Small composable transitions",
+    "caution": "Prefer calm timing and reduced motion."
+  },
+  {
+    "category": "Crafted components & motion",
+    "name": "Animate UI",
+    "url": "https://animate-ui.com",
+    "use": "Motion for common interface primitives",
+    "caution": "Keep feedback immediate."
+  },
+  {
+    "category": "Crafted components & motion",
+    "name": "Magic UI",
+    "url": "https://magicui.design",
+    "use": "Marketing details and selective effects",
+    "caution": "Avoid default glowing grids and marquees."
+  },
+  {
+    "category": "Crafted components & motion",
+    "name": "Aceternity UI",
+    "url": "https://ui.aceternity.com",
+    "use": "Animated tabs, tracing beams, timelines, integration diagrams and expressive heroes",
+    "caution": "Prefer meaningful component patterns; avoid stacking glow, particles and parallax."
+  },
+  {
+    "category": "Crafted components & motion",
+    "name": "Cult UI",
+    "url": "https://www.cult-ui.com",
+    "use": "Distinctive app interactions",
+    "caution": "Adapt rather than assemble blindly."
+  },
+  {
+    "category": "Crafted components & motion",
+    "name": "React Bits",
+    "url": "https://reactbits.dev",
+    "use": "Experimental text, motion and backgrounds",
+    "caution": "Avoid effects that obscure content."
+  },
+  {
+    "category": "Motion engines & interaction craft",
+    "name": "Motion (formerly Framer Motion)",
+    "url": "https://motion.dev",
+    "use": "State transitions, layout continuity, springs and gestures",
+    "caution": "Use CSS for simple transitions; respect reduced motion."
+  },
+  {
+    "category": "Crafted components & motion",
+    "name": "Number Flow",
+    "url": "https://number-flow.barvian.me",
+    "use": "Readable changing numeric values",
+    "caution": "Do not animate every number."
+  },
+  {
+    "category": "Crafted components & motion",
+    "name": "Sonner",
+    "url": "https://sonner.emilkowal.ski",
+    "use": "Toast and feedback patterns",
+    "caution": "Keep critical errors visible in context."
+  },
+  {
+    "category": "Typography & visual identity",
+    "name": "Fonts In Use",
+    "url": "https://fontsinuse.com",
+    "use": "Real-world typography, pairings, editorial and industrial references",
+    "caution": "Study relationships, not font names alone."
+  },
+  {
+    "category": "Typography & visual identity",
+    "name": "Typewolf",
+    "url": "https://www.typewolf.com",
+    "use": "Type pairings and web typography",
+    "caution": "Verify font licensing."
+  },
+  {
+    "category": "Typography & visual identity",
+    "name": "Fontshare",
+    "url": "https://www.fontshare.com",
+    "use": "Typeface exploration",
+    "caution": "Check terms and language support."
+  },
+  {
+    "category": "Typography & visual identity",
+    "name": "Google Fonts",
+    "url": "https://fonts.google.com",
+    "use": "Accessible web type candidates",
+    "caution": "Do not default to Inter for every project."
+  },
+  {
+    "category": "Typography & visual identity",
+    "name": "Pangram Pangram",
+    "url": "https://pangrampangram.com",
+    "use": "Expressive display type and specimens",
+    "caution": "Commercial licensing may apply."
+  },
+  {
+    "category": "Typography & visual identity",
+    "name": "ABC Dinamo",
+    "url": "https://abcdinamo.com",
+    "use": "Contemporary type and visual identities",
+    "caution": "Do not use unlicensed fonts."
+  },
+  {
+    "category": "Typography & visual identity",
+    "name": "Grilli Type",
+    "url": "https://www.grillitype.com",
+    "use": "Strong type families and specimens",
+    "caution": "Study shape, hierarchy and spacing."
+  },
+  {
+    "category": "Art direction & editorial",
+    "name": "Are.na",
+    "url": "https://www.are.na",
+    "use": "Curated channels for signage, diagrams, industrial graphics and art direction",
+    "caution": "Choose specific channels or blocks, not the homepage."
+  },
+  {
+    "category": "Art direction & editorial",
+    "name": "Siteinspire",
+    "url": "https://www.siteinspire.com",
+    "use": "Composition, typography, grids and unusual layouts",
+    "caution": "Look beyond software sites."
+  },
+  {
+    "category": "Art direction & editorial",
+    "name": "BP&O",
+    "url": "https://bpando.org",
+    "use": "Brand identity systems and graphic design",
+    "caution": "Extract rules, not logos."
+  },
+  {
+    "category": "Art direction & editorial",
+    "name": "Brand New",
+    "url": "https://www.underconsideration.com/brandnew/",
+    "use": "Identity systems and critical context",
+    "caution": "Do not imitate existing brands."
+  },
+  {
+    "category": "Art direction & editorial",
+    "name": "It’s Nice That",
+    "url": "https://www.itsnicethat.com",
+    "use": "Contemporary graphic design and illustration",
+    "caution": "Translate visual ideas to product context."
+  },
+  {
+    "category": "Art direction & editorial",
+    "name": "Awwwards",
+    "url": "https://www.awwwards.com",
+    "use": "Experimental layout and motion",
+    "caution": "Do not prioritize awards aesthetics over usability."
+  },
+  {
+    "category": "Art direction & editorial",
+    "name": "Land-book",
+    "url": "https://land-book.com",
+    "use": "Landing page compositions",
+    "caution": "Compare structure, not trendy decoration."
+  },
+  {
+    "category": "Art direction & editorial",
+    "name": "Minimal Gallery",
+    "url": "https://minimal.gallery",
+    "use": "Restrained composition and whitespace",
+    "caution": "Minimal does not mean empty."
+  },
+  {
+    "category": "Real product patterns",
+    "name": "Mobbin",
+    "url": "https://mobbin.com",
+    "use": "Real screens and multi-step flows",
+    "caution": "Use the official integration where supported; follow account terms and avoid bulk archiving."
+  },
+  {
+    "category": "Real product patterns",
+    "name": "Refero",
+    "url": "https://refero.design",
+    "use": "Desktop product interfaces and component patterns",
+    "caution": "Consider task context."
+  },
+  {
+    "category": "Real product patterns",
+    "name": "Page Flows",
+    "url": "https://pageflows.com",
+    "use": "Onboarding, billing and user journeys",
+    "caution": "Design the entire flow, not isolated screens."
+  },
+  {
+    "category": "Real product patterns",
+    "name": "SaaSFrame",
+    "url": "https://www.saasframe.io",
+    "use": "SaaS page and flow references",
+    "caution": "Do not copy marketing sections verbatim."
+  },
+  {
+    "category": "Real product patterns",
+    "name": "SaaSpo",
+    "url": "https://saaspo.com",
+    "use": "SaaS marketing page references",
+    "caution": "Select contrasting compositions."
+  },
+  {
+    "category": "Real product patterns",
+    "name": "Growth.Design",
+    "url": "https://growth.design",
+    "use": "UX case studies and decision points",
+    "caution": "Avoid manipulative patterns."
+  },
+  {
+    "category": "Real product patterns",
+    "name": "Baymard",
+    "url": "https://baymard.com",
+    "use": "Research-based usability examples",
+    "caution": "Use where the workflow is relevant."
+  },
+  {
+    "category": "Icons, charts & technical graphics",
+    "name": "Lucide",
+    "url": "https://lucide.dev",
+    "use": "Consistent outline UI icons",
+    "caution": "Use one family per product."
+  },
+  {
+    "category": "Icons, charts & technical graphics",
+    "name": "Phosphor",
+    "url": "https://phosphoricons.com",
+    "use": "Icon families with multiple weights",
+    "caution": "Do not mix stroke weights accidentally."
+  },
+  {
+    "category": "Icons, charts & technical graphics",
+    "name": "Tabler Icons",
+    "url": "https://tabler.io/icons",
+    "use": "Broad technical icon set",
+    "caution": "Avoid icons as decoration."
+  },
+  {
+    "category": "Icons, charts & technical graphics",
+    "name": "Simple Icons",
+    "url": "https://simpleicons.org",
+    "use": "Brand marks for integrations",
+    "caution": "Respect trademark usage."
+  },
+  {
+    "category": "Icons, charts & technical graphics",
+    "name": "Apache ECharts",
+    "url": "https://echarts.apache.org",
+    "use": "Operational and time-series visualization",
+    "caution": "Show units, axes and meaningful scales."
+  },
+  {
+    "category": "Icons, charts & technical graphics",
+    "name": "visx",
+    "url": "https://airbnb.io/visx",
+    "use": "Custom data visualization primitives",
+    "caution": "Keep charts legible and accessible."
+  },
+  {
+    "category": "Icons, charts & technical graphics",
+    "name": "Tremor",
+    "url": "https://www.tremor.so",
+    "use": "Dashboard and metric patterns",
+    "caution": "Avoid card proliferation."
+  },
+  {
+    "category": "Icons, charts & technical graphics",
+    "name": "Mermaid",
+    "url": "https://mermaid.js.org",
+    "use": "System topology and flow diagrams",
+    "caution": "Use truthful relationships and labels."
+  },
+  {
+    "category": "Icons, charts & technical graphics",
+    "name": "Excalidraw",
+    "url": "https://excalidraw.com",
+    "use": "Early diagram and wireframe exploration",
+    "caution": "Refine final illustrations for brand fit."
+  },
+  {
+    "category": "Design systems & broader craft",
+    "name": "IBM Carbon",
+    "url": "https://carbondesignsystem.com",
+    "use": "Enterprise density, status and data tables",
+    "caution": "Borrow conventions rather than IBM styling."
+  },
+  {
+    "category": "Design systems & broader craft",
+    "name": "GitHub Primer",
+    "url": "https://primer.style",
+    "use": "Developer workflow patterns and accessible components",
+    "caution": "Adapt to your task model."
+  },
+  {
+    "category": "Design systems & broader craft",
+    "name": "GOV.UK Design System",
+    "url": "https://design-system.service.gov.uk",
+    "use": "Clear forms, errors and accessibility",
+    "caution": "Use plain-language principles, not government branding."
+  },
+  {
+    "category": "Design systems & broader craft",
+    "name": "Shopify Polaris",
+    "url": "https://polaris.shopify.com",
+    "use": "Operational workflows and predictable controls",
+    "caution": "Do not copy the product identity."
+  },
+  {
+    "category": "Design systems & broader craft",
+    "name": "Adobe Spectrum",
+    "url": "https://spectrum.adobe.com",
+    "use": "Systematic states and interaction details",
+    "caution": "Use consistent scales."
+  },
+  {
+    "category": "Design systems & broader craft",
+    "name": "Material Design",
+    "url": "https://m3.material.io",
+    "use": "Interaction states and adaptive patterns",
+    "caution": "Not the default visual identity."
+  },
+  {
+    "category": "Motion engines & interaction craft",
+    "name": "Motion Examples",
+    "url": "https://motion.dev/examples",
+    "use": "Layout transitions, gestures and spring reference examples",
+    "caution": "Some examples require Motion+; do not assume access."
+  },
+  {
+    "category": "Motion engines & interaction craft",
+    "name": "GSAP",
+    "url": "https://gsap.com",
+    "use": "Complex choreographed sequences and scroll-linked storytelling",
+    "caution": "Use only when simpler CSS or Motion cannot achieve the intended result."
+  },
+  {
+    "category": "Motion engines & interaction craft",
+    "name": "Lenis",
+    "url": "https://lenis.darkroom.engineering",
+    "use": "Optional smooth-scroll behavior for editorial pages",
+    "caution": "Preserve native scrolling, anchors, keyboard navigation and reduced motion."
+  },
+  {
+    "category": "Motion engines & interaction craft",
+    "name": "Animations.dev",
+    "url": "https://animations.dev",
+    "use": "Timing, easing, springs and interaction design judgment",
+    "caution": "Study principles; paid content is not included."
+  },
+  {
+    "category": "Motion engines & interaction craft",
+    "name": "Emil Kowalski",
+    "url": "https://emilkowal.ski",
+    "use": "Practical interaction design and animation rationale",
+    "caution": "Learn timing and continuity, not just snippets."
+  },
+  {
+    "category": "Motion engines & interaction craft",
+    "name": "Codrops",
+    "url": "https://tympanus.net/codrops/",
+    "use": "Experimental transitions, creative development and interactive demos",
+    "caution": "Adapt effects to product needs and check demo licenses."
+  },
+  {
+    "category": "Motion engines & interaction craft",
+    "name": "Hoverstat.es",
+    "url": "https://hoverstat.es",
+    "use": "Experimental interaction and unusual web experiences",
+    "caution": "Use for discovery, not as default UX."
+  },
+  {
+    "category": "Framer & creative tools",
+    "name": "Framer",
+    "url": "https://www.framer.com",
+    "use": "Responsive composition, visual layouts and interaction prototyping",
+    "caution": "Framer projects are not necessarily drop-in React components."
+  },
+  {
+    "category": "Framer & creative tools",
+    "name": "Framer Marketplace — Components",
+    "url": "https://www.framer.com/marketplace/components/",
+    "use": "Individual creative interactions and layout components",
+    "caution": "Check free/paid terms and implementation compatibility."
+  },
+  {
+    "category": "Framer & creative tools",
+    "name": "Framer Marketplace — Templates",
+    "url": "https://www.framer.com/marketplace/templates/",
+    "use": "Whole-site rhythm, typography and motion composition",
+    "caution": "Study structure rather than copying templates."
+  },
+  {
+    "category": "Framer & creative tools",
+    "name": "Framer Academy",
+    "url": "https://www.framer.com/academy/",
+    "use": "Framer learning resources and responsive design",
+    "caution": "Treat platform-specific features as references."
+  },
+  {
+    "category": "Framer & creative tools",
+    "name": "Framer University",
+    "url": "https://framer.university",
+    "use": "Framer interaction tutorials and components",
+    "caution": "Check individual licensing and access."
+  },
+  {
+    "category": "Framer & creative tools",
+    "name": "Rive",
+    "url": "https://rive.app",
+    "use": "State-driven vector illustrations and interactive assets",
+    "caution": "Prefer static alternatives when runtime complexity is unnecessary."
+  },
+  {
+    "category": "Framer & creative tools",
+    "name": "Spline",
+    "url": "https://spline.design",
+    "use": "Interactive 3D, hardware visualization and spatial composition",
+    "caution": "Provide a static fallback and avoid heavy hero assets by default."
+  },
+  {
+    "category": "Framer & creative tools",
+    "name": "LottieFiles",
+    "url": "https://lottiefiles.com",
+    "use": "Vector animations for onboarding and status",
+    "caution": "Check each asset license and accessibility."
+  },
+  {
+    "category": "Framer & creative tools",
+    "name": "Jitter",
+    "url": "https://jitter.video",
+    "use": "Product demo motion graphics and typography animation",
+    "caution": "Export with appropriate formats and accessible alternatives."
+  },
+  {
+    "category": "Motion engines & interaction craft",
+    "name": "Aceternity component catalog",
+    "url": "https://ui.aceternity.com/components",
+    "use": "Browse animated tabs, timelines, beams and layout effects",
+    "caution": "Select one purpose-fit component; avoid recognizable effect stacks."
+  },
+  {
+    "category": "Motion engines & interaction craft",
+    "name": "Aceternity AI recommendations",
+    "url": "https://ui.aceternity.com/ai-recommendations",
+    "use": "Component discovery by interaction intent",
+    "caution": "Inspect actual previews before adopting a component."
+  },
+  {
+    "category": "Typography & visual identity",
+    "name": "Practical Typography",
+    "url": "https://practicaltypography.com/",
+    "use": "Readable type, line length, hierarchy and text composition",
+    "caution": "Apply principles to screen context; do not blindly reproduce examples."
+  },
+  {
+    "category": "Design systems & broader craft",
+    "name": "Dieter Rams Foundation",
+    "url": "https://rams-foundation.org/foundation/design-comprehension/theses/",
+    "use": "Industrial design judgment, usefulness and clarity",
+    "caution": "Treat principles as critical lenses, not a mandate for minimalism."
+  },
+  {
+    "category": "Design systems & broader craft",
+    "name": "Apple Human Interface Guidelines",
+    "url": "https://developer.apple.com/design/human-interface-guidelines/",
+    "use": "Native interaction conventions, accessibility and platform patterns",
+    "caution": "Apply platform-specific guidance only to the relevant platform."
+  },
+  {
+    "category": "Design systems & broader craft",
+    "name": "W3C WCAG 2.2",
+    "url": "https://www.w3.org/TR/WCAG22/",
+    "use": "Accessibility criteria and review",
+    "caution": "Do not claim conformance without verification."
+  },
+  {
+    "category": "Framer & creative tools",
+    "name": "Paper Shaders",
+    "url": "https://shaders.paper.design/",
+    "use": "Procedural materials, grain, texture and dynamic backgrounds",
+    "caution": "Use only where the art direction warrants it; test contrast, fallback and performance."
+  },
+  {
+    "category": "Component foundations",
+    "name": "Vaul",
+    "url": "https://vaul.emilkowal.ski/",
+    "use": "Gesture-driven drawers and mobile bottom sheets",
+    "caution": "Check maintenance and compatibility; prefer the existing primitive stack when it meets the need."
+  },
+  {
+    "category": "Component foundations",
+    "name": "cmdk",
+    "url": "https://cmdk.paco.me/",
+    "use": "Keyboard-first command palettes and searchable action menus",
+    "caution": "Use for meaningful commands, not every search field; test focus, empty states and keyboard navigation."
+  },
+  {
+    "category": "Crafted components & motion",
+    "name": "Beautiful UI",
+    "url": "https://beautifului.dev/",
+    "use": "AI-native UI patterns: prompt composers, tool status, approvals, streaming and context",
+    "caution": "Use for relevant agent interfaces; distinguish real state from decorative simulated activity."
+  },
+  {
+    "category": "Crafted components & motion",
+    "name": "RareUI (now ShitUI)",
+    "url": "https://rareui.in/",
+    "use": "Interactive components and distinctive motion patterns; current site https://shitui.in/",
+    "caution": "Separate from rareui.com; verify current registry and license before use."
+  },
+  {
+    "category": "Design engineering",
+    "name": "pick-ui-library",
+    "url": "https://github.com/emilkowalski/skills",
+    "use": "External skill for selecting suitable UI libraries and avoiding unnecessary custom implementations",
+    "caution": "Consult its current guidance if available; separate installation if desired; do not assume the skill is installed."
+  },
+  {
+    "category": "Component foundations",
+    "name": "UI SDK",
+    "url": "https://ui-sdk.dev/",
+    "use": "Composable behaviors and accessible custom controls",
+    "caution": "Beta; verify exact runtime and version."
+  },
+  {
+    "category": "Component foundations",
+    "name": "UI SDK for Claude Artifacts",
+    "url": "https://ui-sdk.dev/docs/guides/claude-artifacts",
+    "use": "Official runtime-specific web component guide",
+    "caution": "Pin version, locally publish CSS; do not force dependency."
+  },
+  {
+    "category": "Motion",
+    "name": "Keyframery",
+    "url": "https://keyframery.com/",
+    "use": "State transitions for supported UI foundations",
+    "caution": "Select matching stack; avoid blanket motion."
+  },
+  {
+    "category": "Agent workflows",
+    "name": "pstack",
+    "url": "https://github.com/cursor/plugins/tree/main/pstack",
+    "use": "Engineering planning, review, reproducibility and verification",
+    "caution": "Optional Code plugin, not a visual style; no automatic shipping."
+  },
+  {
+    "category": "Agent workflows",
+    "name": "Emil public skills",
+    "url": "https://aiforui.dev/skills",
+    "use": "Index for all 21 public interaction skills",
+    "caution": "Install originals separately; no paid course redistribution."
+  },
+  {
+    "category": "Agent workflows",
+    "name": "Impeccable",
+    "url": "https://impeccable.style/",
+    "use": "Targeted independent visual critique",
+    "caution": "Do not replace approved palette or force generic commands."
+  },
+  {
+    "category": "Agent workflows",
+    "name": "Anthropic Frontend Design",
+    "url": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/frontend-design",
+    "use": "Optional alternative art direction",
+    "caution": "Use only when exploration helps."
+  },
+  {
+    "category": "Agent workflows",
+    "name": "Taste Skill",
+    "url": "https://github.com/Leonxlnx/taste-skill",
+    "use": "Alternative creative exploration",
+    "caution": "Do not force defaults against brand."
+  },
+  {
+    "category": "Verification",
+    "name": "Playwright",
+    "url": "https://playwright.dev/docs/screenshots",
+    "use": "Actual render inspection and reproducible browser tests",
+    "caution": "Report tests actually run."
+  },
+  {
+    "category": "Verification",
+    "name": "axe-core",
+    "url": "https://github.com/dequelabs/axe-core",
+    "use": "Automated accessibility signals",
+    "caution": "Not proof of conformance."
+  },
+  {
+    "category": "Verification",
+    "name": "WAI accessibility guidance",
+    "url": "https://www.w3.org/WAI/standards-guidelines/wcag/",
+    "use": "Contrast, focus, reflow and input requirements",
+    "caution": "Use alongside manual checks."
+  },
+  {
+    "category": "Typography",
+    "name": "Switzer",
+    "url": "https://www.fontshare.com/fonts/switzer",
+    "use": "Neutral editorial/industrial candidate",
+    "caution": "Verify license and actual font availability."
+  },
+  {
+    "category": "Typography",
+    "name": "Neue Montreal",
+    "url": "https://pangrampangram.com/products/neue-montreal",
+    "use": "Editorial neo-grotesque candidate",
+    "caution": "Commercial license; no font bundled."
+  },
+  {
+    "category": "Typography",
+    "name": "IBM Plex",
+    "url": "https://www.ibm.com/plex/",
+    "use": "Technical mono and sans candidates",
+    "caution": "Use mono selectively."
+  },
+  {
+    "category": "Design system analysis",
+    "name": "extract-design-system",
+    "url": "https://github.com/arvindrk/extract-design-system",
+    "use": "Extract starter color, typography, spacing, radius and shadow tokens from a public page.",
+    "caution": "Optional external skill; review outputs, do not overwrite existing tokens or reuse proprietary assets."
+  },
+  {
+    "category": "Art direction & editorial",
+    "name": "Dribbble",
+    "url": "https://dribbble.com/",
+    "use": "Explore visual details, components, brand concepts and illustration.",
+    "caution": "Concept shots are not proof of shipped UX or accessibility."
+  },
+  {
+    "category": "Art direction & editorial",
+    "name": "Lapa Ninja",
+    "url": "https://www.lapa.ninja/",
+    "use": "Research landing pages by industry, style, color and page section.",
+    "caution": "Inspect the original website when possible; archive screenshots may be old."
+  },
+  {
+    "category": "Art direction & editorial",
+    "name": "Pinterest",
+    "url": "https://www.pinterest.com/",
+    "use": "Discover moodboard material, graphic motifs, typography, palettes and art direction.",
+    "caution": "Trace pins to original creators; do not reuse unlicensed images or treat pins as UX evidence."
+  },
+  {
+    "category": "Art direction & editorial",
+    "name": "Behance",
+    "url": "https://www.behance.net/",
+    "use": "Full branding case studies, identity systems, editorial and illustration",
+    "caution": "Portfolio presentation is not proof of live UX; credit original creators."
+  },
+  {
+    "category": "Art direction & editorial",
+    "name": "Cosmos",
+    "url": "https://www.cosmos.so/",
+    "use": "Moodboards, color-led discovery, material and visual motifs",
+    "caution": "Check provenance and AI labels; use concepts rather than copying imagery."
+  },
+  {
+    "category": "Art direction & editorial",
+    "name": "Savee",
+    "url": "https://savee.com/",
+    "use": "Curated graphic design, visual culture, typography and art direction",
+    "caution": "Verify original creator and asset rights; account access may be required."
+  },
+  {
+    "category": "Art direction & editorial",
+    "name": "One Page Love",
+    "url": "https://onepagelove.com/",
+    "use": "Single-page sites, landing page sections and narrative pacing",
+    "caution": "Distinguish live websites from templates; verify current page."
+  },
+  {
+    "category": "Art direction & editorial",
+    "name": "Recent.design",
+    "url": "https://recent.design/",
+    "use": "Current web, interface, branding, motion and launch-video references",
+    "caution": "Recency is not evidence of suitability; distinguish concepts from shipped UI."
+  },
+  {
+    "category": "Art direction & editorial",
+    "name": "Httpster",
+    "url": "https://httpster.net/",
+    "use": "Typographic, minimal, monotone and unusual layouts across industries",
+    "caution": "Archived examples may differ from live sites; check responsive behavior."
+  }
+]

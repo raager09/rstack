@@ -1,0 +1,151 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "rstack project visual direction",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "dimensions"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "profile": {
+      "enum": [
+        "swiss-editorial",
+        "industrial-technical",
+        "luxury-editorial",
+        "neo-brutalist",
+        "playful-software",
+        "cinematic-software",
+        "experimental-editorial",
+        "native-utility",
+        "indie-web",
+        "warm-humanist",
+        "data-dense",
+        "document-first",
+        "modular-product",
+        "immersive-media",
+        "modernist-commerce",
+        "expressive-color",
+        "quiet-monochrome",
+        "tactile-retro",
+        "custom"
+      ]
+    },
+    "dimensions": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "expression": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100,
+          "description": "Strength and prominence of the visual concept, not the number of decorative elements."
+        },
+        "density": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100,
+          "description": "Amount and spacing of information appropriate to the task, not tiny type."
+        },
+        "color": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100,
+          "description": "Chromatic emphasis; preserve semantic colors and explicit palette constraints."
+        },
+        "motion": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100,
+          "description": "Degree of purposeful movement, always subordinate to reduced-motion preferences."
+        },
+        "typography": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100,
+          "description": "Display personality and scale contrast, not arbitrary font count."
+        },
+        "decoration": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100,
+          "description": "Amount of non-essential visual material; avoid competing motifs."
+        },
+        "composition": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100,
+          "description": "Degree of compositional variation, never at the expense of reading order."
+        },
+        "depth": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100,
+          "description": "Tonal and spatial separation, not a requirement for shadows or glass."
+        }
+      }
+    },
+    "constraints": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "research": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "providers": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "mobbin": {
+              "enum": [
+                "auto",
+                "ask",
+                "off"
+              ]
+            },
+            "public_web": {
+              "type": "boolean"
+            },
+            "local_catalog": {
+              "type": "boolean"
+            }
+          }
+        },
+        "preferred_sources": {
+          "type": "array",
+          "uniqueItems": true,
+          "maxItems": 20,
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 80
+          }
+        },
+        "reference_budget": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 12
+        },
+        "mobbin_call_budget": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 5
+        },
+        "include_saved_collections": {
+          "type": "boolean"
+        },
+        "store_remote_images": {
+          "const": false
+        }
+      }
+    }
+  }
+}

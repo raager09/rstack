@@ -1,0 +1,922 @@
+[
+  {
+    "category": "saas",
+    "name": "Linear",
+    "url": "https://linear.app/",
+    "principle": "Hierarchy through typography and product-first composition",
+    "application": "Hero, product navigation, issue tables and restrained motion",
+    "caution": "Do not default to its dark theme or reproduce its issue UI."
+  },
+  {
+    "category": "saas",
+    "name": "Attio",
+    "url": "https://attio.com/",
+    "principle": "Light, precise editorial composition and fine-grained interface density",
+    "application": "B2B landing pages, data tables, workflow previews",
+    "caution": "Do not reduce the design to monochrome bento cards."
+  },
+  {
+    "category": "saas",
+    "name": "Raycast",
+    "url": "https://www.raycast.com/",
+    "principle": "A distinctive brand motif, clear primary action and compact tool UI",
+    "application": "Desktop product sites, command palettes, feature demos",
+    "caution": "Do not copy its red light streaks or add effects without a purpose."
+  },
+  {
+    "category": "saas",
+    "name": "Resend",
+    "url": "https://resend.com/",
+    "principle": "Developer-focused messaging and a coherent object-based visual identity",
+    "application": "API products, documentation entry points, transactional flows",
+    "caution": "Do not replicate its branded cube or assume black is mandatory."
+  },
+  {
+    "category": "saas",
+    "name": "Mercury",
+    "url": "https://mercury.com/",
+    "principle": "Editorial restraint, calm hierarchy and financial information clarity",
+    "application": "Account summaries, dashboard layouts, premium marketing",
+    "caution": "Do not obscure operational details with oversized headlines."
+  },
+  {
+    "category": "saas",
+    "name": "Stripe",
+    "url": "https://stripe.com/",
+    "principle": "Complex product information arranged into clear, progressive sections",
+    "application": "Multi-product navigation, feature pages and pricing narratives",
+    "caution": "Avoid copying the signature gradients or overloading the hero."
+  },
+  {
+    "category": "saas",
+    "name": "Clerk",
+    "url": "https://clerk.com/",
+    "principle": "Product demonstrations that explain the developer workflow",
+    "application": "Authentication previews, code snippets and onboarding",
+    "caution": "Keep demos grounded in your actual features."
+  },
+  {
+    "category": "saas",
+    "name": "Plausible",
+    "url": "https://plausible.io/",
+    "principle": "Plain-language value proposition and comprehensible analytics",
+    "application": "Simple dashboards, transparent product copy, focused pricing",
+    "caution": "Do not confuse simplicity with missing functionality."
+  },
+  {
+    "category": "open-source",
+    "name": "Ghostty",
+    "url": "https://ghostty.org/",
+    "principle": "Brand identity drawn from the terminal itself",
+    "application": "CLI tools, download pages and project identity",
+    "caution": "Do not use ASCII art if it has no relationship to the product."
+  },
+  {
+    "category": "open-source",
+    "name": "Zed",
+    "url": "https://zed.dev/",
+    "principle": "Editor-focused product storytelling and developer ergonomics",
+    "application": "Developer tool landing pages, editor and keyboard workflows",
+    "caution": "Avoid inventing benchmark numbers or implying unsupported speed claims."
+  },
+  {
+    "category": "open-source",
+    "name": "Immich",
+    "url": "https://immich.app/",
+    "principle": "Immediate explanation of a self-hosted product with visible demo access",
+    "application": "Install instructions, demo links and product screenshots",
+    "caution": "Do not reuse its brand or make self-hosting an afterthought."
+  },
+  {
+    "category": "open-source",
+    "name": "Penpot",
+    "url": "https://penpot.app/",
+    "principle": "Friendly color and expressive typography without losing functional clarity",
+    "application": "Creative applications, download and self-host pathways",
+    "caution": "Avoid applying bright brand accents to every interface element."
+  },
+  {
+    "category": "open-source",
+    "name": "Twenty",
+    "url": "https://twenty.com/",
+    "principle": "Structured modern business UI in an open-source product",
+    "application": "Tables, sidebars, records and settings screens",
+    "caution": "Prioritize actual data workflows over decorative cards."
+  },
+  {
+    "category": "open-source",
+    "name": "Excalidraw",
+    "url": "https://excalidraw.com/",
+    "principle": "A memorable, domain-specific visual language and direct manipulation",
+    "application": "Canvas apps, lightweight toolbars, empty states",
+    "caution": "Do not apply hand-drawn styling to unrelated developer tools."
+  },
+  {
+    "category": "open-source",
+    "name": "Coolify",
+    "url": "https://coolify.io/",
+    "principle": "Self-hosted deployment paths and visible technical capabilities",
+    "application": "Server management, deployments and install guidance",
+    "caution": "Do not bury requirements or maintenance tasks."
+  },
+  {
+    "category": "open-source",
+    "name": "Godot",
+    "url": "https://godotengine.org/",
+    "principle": "Community-forward identity, clear download and documentation paths",
+    "application": "Project sites, releases, contributors and community",
+    "caution": "Do not bury the primary download behind marketing copy."
+  },
+  {
+    "category": "infrastructure",
+    "name": "Oxide",
+    "url": "https://oxide.computer/",
+    "principle": "Physical hardware and technical details as the brand language",
+    "application": "Dedicated-server pages, rack photography, technical diagrams",
+    "caution": "Do not imply ownership of racks or facilities you do not own."
+  },
+  {
+    "category": "infrastructure",
+    "name": "Vercel",
+    "url": "https://vercel.com/",
+    "principle": "Architectural geometry, typography and developer-focused clarity",
+    "application": "Global navigation, product architecture, infrastructure landing pages",
+    "caution": "Avoid copying the triangle, trademarked imagery or signature visual identity."
+  },
+  {
+    "category": "infrastructure",
+    "name": "Railway",
+    "url": "https://railway.com/",
+    "principle": "A visually memorable deployment narrative with realistic product context",
+    "application": "Deployment previews, control panel and service topology",
+    "caution": "Do not reproduce its illustrated sky or aesthetic without relevance."
+  },
+  {
+    "category": "infrastructure",
+    "name": "Fly.io",
+    "url": "https://fly.io/",
+    "principle": "Distinct illustration and human-readable technical storytelling",
+    "application": "Network topology, region pages, technical documentation",
+    "caution": "Illustrations must explain a concept or express a coherent brand."
+  },
+  {
+    "category": "infrastructure",
+    "name": "Latitude.sh",
+    "url": "https://www.latitude.sh/",
+    "principle": "Bare-metal positioning grounded in concrete infrastructure capabilities",
+    "application": "Hardware specs, deployments and enterprise product pages",
+    "caution": "Do not claim unavailable hardware, network performance or locations."
+  },
+  {
+    "category": "infrastructure",
+    "name": "Hetzner",
+    "url": "https://www.hetzner.com/cloud/",
+    "principle": "Direct plan comparison and practical commercial information",
+    "application": "CPU, RAM, storage, price and location comparison",
+    "caution": "Borrow information clarity, not necessarily the visual styling."
+  },
+  {
+    "category": "infrastructure",
+    "name": "Tailscale",
+    "url": "https://tailscale.com/",
+    "principle": "Complex networking described with accessible language and diagrams",
+    "application": "Network pages, security documentation and connectivity explanations",
+    "caution": "Avoid implying security guarantees you cannot substantiate."
+  },
+  {
+    "category": "infrastructure",
+    "name": "OVHcloud",
+    "url": "https://www.ovhcloud.com/",
+    "principle": "Product taxonomy and detailed hardware specifications",
+    "application": "Server catalogs, filtering and regional availability",
+    "caution": "Do not imply an affiliation or use provider SLAs as your own."
+  },
+  {
+    "category": "infrastructure",
+    "name": "Cloudflare",
+    "url": "https://www.cloudflare.com/",
+    "principle": "Network concepts translated into recognizable diagrams and product categories",
+    "application": "DDoS protection explanations, network pages and documentation",
+    "caution": "Describe only protection and network features you actually offer."
+  },
+  {
+    "category": "privacy",
+    "name": "Mullvad",
+    "url": "https://mullvad.net/en",
+    "principle": "Account-number authentication without conventional identity fields",
+    "application": "Account creation, prepaid billing and recovery warnings",
+    "caution": "Do not infer anonymity or security guarantees",
+    "evidence": "Curated study target; visual observations require live inspection."
+  },
+  {
+    "category": "privacy",
+    "name": "Ente",
+    "url": "https://ente.io",
+    "principle": "Friendly identity in a sensitive product category",
+    "application": "Privacy product onboarding and visual tone",
+    "caution": "Do not copy mascot or encryption claims",
+    "evidence": "Curated study target; visual observations require live inspection."
+  },
+  {
+    "category": "privacy",
+    "name": "Proton",
+    "url": "https://proton.me",
+    "principle": "Unified presentation of a multi-product privacy suite",
+    "application": "Service navigation and plan comparison",
+    "caution": "Do not inherit security claims",
+    "evidence": "Curated study target; visual observations require live inspection."
+  },
+  {
+    "category": "privacy",
+    "name": "cobalt",
+    "url": "https://cobalt.tools",
+    "principle": "Single-purpose interaction with minimal framing",
+    "application": "Utility input and result states",
+    "caution": "Do not assume identical service capabilities",
+    "evidence": "Curated study target; visual observations require live inspection."
+  },
+  {
+    "category": "privacy",
+    "name": "addy.io",
+    "url": "https://addy.io",
+    "principle": "Alias-centric information architecture",
+    "application": "Identity lists and compact status indicators",
+    "caution": "Do not expose real addresses in demos",
+    "evidence": "Curated study target; visual observations require live inspection."
+  },
+  {
+    "category": "privacy",
+    "name": "Bitwarden",
+    "url": "https://bitwarden.com",
+    "principle": "Security-oriented information hierarchy",
+    "application": "Vault navigation and trust explanations",
+    "caution": "Do not imply verified security from visual treatment",
+    "evidence": "Curated study target; visual observations require live inspection."
+  },
+  {
+    "category": "productivity",
+    "name": "Notion",
+    "url": "https://notion.com",
+    "principle": "Flexible content blocks and document hierarchy",
+    "application": "Workspace navigation and editors",
+    "caution": "Avoid copying illustrations or iconography",
+    "evidence": "Curated study target; visual observations require live inspection."
+  },
+  {
+    "category": "productivity",
+    "name": "Craft",
+    "url": "https://craft.do",
+    "principle": "Editorial document presentation",
+    "application": "Rich-text workspace and publishing",
+    "caution": "Do not let decoration impede editing",
+    "evidence": "Curated study target; visual observations require live inspection."
+  },
+  {
+    "category": "productivity",
+    "name": "Superhuman",
+    "url": "https://superhuman.com",
+    "principle": "Keyboard-centric workflow presentation",
+    "application": "Mail triage and shortcuts",
+    "caution": "Do not hide essential actions behind shortcuts",
+    "evidence": "Curated study target; visual observations require live inspection."
+  },
+  {
+    "category": "productivity",
+    "name": "Todoist",
+    "url": "https://todoist.com",
+    "principle": "Task hierarchy and approachable visual tone",
+    "application": "Task lists and project filters",
+    "caution": "Avoid arbitrary priority colors",
+    "evidence": "Curated study target; visual observations require live inspection."
+  },
+  {
+    "category": "productivity",
+    "name": "Things",
+    "url": "https://culturedcode.com/things/",
+    "principle": "Focused task views and restrained control density",
+    "application": "Native task management",
+    "caution": "Do not assume Apple-specific behavior on web",
+    "evidence": "Curated study target; visual observations require live inspection."
+  },
+  {
+    "category": "productivity",
+    "name": "Obsidian",
+    "url": "https://obsidian.md",
+    "principle": "Personal knowledge workspace and extensibility",
+    "application": "Local-first editors and navigation",
+    "caution": "Use graph visuals only when useful",
+    "evidence": "Curated study target; visual observations require live inspection."
+  },
+  {
+    "category": "consumer",
+    "name": "Spotify",
+    "url": "https://spotify.com",
+    "principle": "Media-led browsing and persistent playback",
+    "application": "Music library and player",
+    "caution": "Use licensed artwork only",
+    "evidence": "Curated study target; visual observations require live inspection."
+  },
+  {
+    "category": "consumer",
+    "name": "Arc",
+    "url": "https://arc.net",
+    "principle": "Browser workspace as a branded product",
+    "application": "Sidebar and workspace switching",
+    "caution": "Treat as a historical design precedent; verify availability",
+    "evidence": "Curated study target; visual observations require live inspection."
+  },
+  {
+    "category": "consumer",
+    "name": "Apple Music",
+    "url": "https://music.apple.com",
+    "principle": "Album-led hierarchy and playback controls",
+    "application": "Music browsing and queue",
+    "caution": "Do not copy protected artwork",
+    "evidence": "Curated study target; visual observations require live inspection."
+  },
+  {
+    "category": "consumer",
+    "name": "Letterboxd",
+    "url": "https://letterboxd.com",
+    "principle": "Catalog browsing and community activity",
+    "application": "Media collections and reviews",
+    "caution": "Do not invent user activity",
+    "evidence": "Curated study target; visual observations require live inspection."
+  },
+  {
+    "category": "consumer",
+    "name": "Duolingo",
+    "url": "https://duolingo.com",
+    "principle": "Playful feedback and progressive lessons",
+    "application": "Learning milestones and states",
+    "caution": "Do not copy mascot or manipulative streak mechanics",
+    "evidence": "Curated study target; visual observations require live inspection."
+  },
+  {
+    "category": "consumer",
+    "name": "Pocket Casts",
+    "url": "https://pocketcasts.com",
+    "principle": "Cover-driven discovery and listening controls",
+    "application": "Audio browsing and playback",
+    "caution": "Ensure labels remain usable without artwork",
+    "evidence": "Curated study target; visual observations require live inspection."
+  },
+  {
+    "category": "ai",
+    "name": "Claude",
+    "url": "https://claude.ai",
+    "principle": "Text-first conversational workspace",
+    "application": "Conversation layout and artifact presentation",
+    "caution": "Do not imply model capabilities not implemented",
+    "evidence": "Curated study target; visual observations require live inspection."
+  },
+  {
+    "category": "ai",
+    "name": "ChatGPT",
+    "url": "https://chatgpt.com",
+    "principle": "Conversation-first interaction with tool affordances",
+    "application": "Composer, history and generated content",
+    "caution": "Do not copy proprietary identity",
+    "evidence": "Curated study target; visual observations require live inspection."
+  },
+  {
+    "category": "ai",
+    "name": "Perplexity",
+    "url": "https://perplexity.ai",
+    "principle": "Answer and source hierarchy",
+    "application": "Research results and citation presentation",
+    "caution": "Do not fake sources",
+    "evidence": "Curated study target; visual observations require live inspection."
+  },
+  {
+    "category": "ai",
+    "name": "Granola",
+    "url": "https://granola.ai",
+    "principle": "Meeting notes as a focused workspace",
+    "application": "Note capture and summary presentation",
+    "caution": "Clearly label generated content",
+    "evidence": "Curated study target; visual observations require live inspection."
+  },
+  {
+    "category": "ai",
+    "name": "Midjourney",
+    "url": "https://midjourney.com",
+    "principle": "Image exploration as the primary interface",
+    "application": "Generation galleries and prompt controls",
+    "caution": "Avoid using unlicensed example images",
+    "evidence": "Curated study target; visual observations require live inspection."
+  },
+  {
+    "category": "ai",
+    "name": "v0",
+    "url": "https://v0.app",
+    "principle": "Iterative generation and preview workflow",
+    "application": "Prompt-to-preview tools",
+    "caution": "Do not imply unsupported execution",
+    "evidence": "Curated study target; visual observations require live inspection."
+  },
+  {
+    "category": "design-tools",
+    "name": "Figma",
+    "url": "https://figma.com",
+    "principle": "Canvas plus contextual controls",
+    "application": "Design editors and inspectors",
+    "caution": "Preserve keyboard and pointer accessibility",
+    "evidence": "Curated study target; visual observations require live inspection."
+  },
+  {
+    "category": "design-tools",
+    "name": "Framer",
+    "url": "https://framer.com",
+    "principle": "Visual editing and publishing narrative",
+    "application": "Website editors and product demos",
+    "caution": "Avoid copying template layouts",
+    "evidence": "Curated study target; visual observations require live inspection."
+  },
+  {
+    "category": "design-tools",
+    "name": "Rive",
+    "url": "https://rive.app",
+    "principle": "Stateful animation as a product demonstration",
+    "application": "Motion editors and interactive showcases",
+    "caution": "Do not animate unrelated UI",
+    "evidence": "Curated study target; visual observations require live inspection."
+  },
+  {
+    "category": "design-tools",
+    "name": "Spline",
+    "url": "https://spline.design",
+    "principle": "Spatial editing and interactive 3D presentation",
+    "application": "3D canvas and asset controls",
+    "caution": "Provide static alternatives where needed",
+    "evidence": "Curated study target; visual observations require live inspection."
+  },
+  {
+    "category": "design-tools",
+    "name": "Jitter",
+    "url": "https://jitter.video",
+    "principle": "Timeline-based motion editing",
+    "application": "Animation controls and product previews",
+    "caution": "Keep controls comprehensible without motion",
+    "evidence": "Curated study target; visual observations require live inspection."
+  },
+  {
+    "category": "design-tools",
+    "name": "Canva",
+    "url": "https://canva.com",
+    "principle": "Template discovery and approachable editing",
+    "application": "Asset libraries and beginner workflows",
+    "caution": "Distinguish templates from original brand direction",
+    "evidence": "Curated study target; visual observations require live inspection."
+  },
+  {
+    "category": "developer-tools",
+    "name": "Cursor",
+    "url": "https://cursor.com",
+    "principle": "Code-centric product storytelling",
+    "application": "Editor and agent workflow previews",
+    "caution": "Do not invent coding performance claims",
+    "evidence": "Curated study target; visual observations require live inspection."
+  },
+  {
+    "category": "developer-tools",
+    "name": "Warp",
+    "url": "https://warp.dev",
+    "principle": "Terminal workflows as product visuals",
+    "application": "Command history and terminal interfaces",
+    "caution": "Avoid decorative fake terminal output",
+    "evidence": "Curated study target; visual observations require live inspection."
+  },
+  {
+    "category": "developer-tools",
+    "name": "Supabase",
+    "url": "https://supabase.com",
+    "principle": "Developer platform navigation and product modules",
+    "application": "Database dashboards and docs entry",
+    "caution": "Do not copy signature brand color by default",
+    "evidence": "Curated study target; visual observations require live inspection."
+  },
+  {
+    "category": "developer-tools",
+    "name": "Turso",
+    "url": "https://turso.tech",
+    "principle": "Focused database product communication",
+    "application": "Developer landing pages and examples",
+    "caution": "Do not invent technical benchmarks",
+    "evidence": "Curated study target; visual observations require live inspection."
+  },
+  {
+    "category": "developer-tools",
+    "name": "GitHub",
+    "url": "https://github.com",
+    "principle": "Dense repository information hierarchy",
+    "application": "Code, issue and activity lists",
+    "caution": "Avoid implying affiliation",
+    "evidence": "Curated study target; visual observations require live inspection."
+  },
+  {
+    "category": "developer-tools",
+    "name": "Sentry",
+    "url": "https://sentry.io",
+    "principle": "Technical observability and expressive branding",
+    "application": "Issue detail and error visualization",
+    "caution": "Do not use real sensitive logs",
+    "evidence": "Curated study target; visual observations require live inspection."
+  },
+  {
+    "category": "fintech",
+    "name": "Ramp",
+    "url": "https://ramp.com",
+    "principle": "Operational finance presented through product workflows",
+    "application": "Expense management and tables",
+    "caution": "Do not obscure costs or financial risks",
+    "evidence": "Curated study target; visual observations require live inspection."
+  },
+  {
+    "category": "fintech",
+    "name": "Wise",
+    "url": "https://wise.com",
+    "principle": "Clear cross-border transaction communication",
+    "application": "Fee breakdown and transfer forms",
+    "caution": "Never invent rates or fees",
+    "evidence": "Curated study target; visual observations require live inspection."
+  },
+  {
+    "category": "fintech",
+    "name": "Revolut",
+    "url": "https://revolut.com",
+    "principle": "Consumer finance product organization",
+    "application": "Account cards and spending summaries",
+    "caution": "Do not imply regulated features are universal",
+    "evidence": "Curated study target; visual observations require live inspection."
+  },
+  {
+    "category": "fintech",
+    "name": "Robinhood",
+    "url": "https://robinhood.com",
+    "principle": "Compact market information presentation",
+    "application": "Charts and watchlists",
+    "caution": "Avoid gamifying financial risk",
+    "evidence": "Curated study target; visual observations require live inspection."
+  },
+  {
+    "category": "fintech",
+    "name": "Monzo",
+    "url": "https://monzo.com",
+    "principle": "Approachable banking identity",
+    "application": "Transaction lists and spending categories",
+    "caution": "Do not copy brand illustrations",
+    "evidence": "Curated study target; visual observations require live inspection."
+  },
+  {
+    "category": "fintech",
+    "name": "Nubank",
+    "url": "https://nubank.com",
+    "principle": "Distinctive consumer finance identity",
+    "application": "Mobile finance onboarding",
+    "caution": "Avoid unsupported credit claims",
+    "evidence": "Curated study target; visual observations require live inspection."
+  },
+  {
+    "category": "ecommerce",
+    "name": "Shopify",
+    "url": "https://shopify.com",
+    "principle": "Merchant-oriented product narrative",
+    "application": "Commerce administration and marketing",
+    "caution": "Do not assume merchant features are universal",
+    "evidence": "Curated study target; visual observations require live inspection."
+  },
+  {
+    "category": "ecommerce",
+    "name": "Nike",
+    "url": "https://nike.com",
+    "principle": "Editorial product storytelling and image hierarchy",
+    "application": "Catalog and product pages",
+    "caution": "Use licensed photography and avoid copying marks",
+    "evidence": "Curated study target; visual observations require live inspection."
+  },
+  {
+    "category": "ecommerce",
+    "name": "Aesop",
+    "url": "https://aesop.com",
+    "principle": "Material-led restraint and editorial product detail",
+    "application": "Premium catalog and product descriptions",
+    "caution": "Avoid sacrificing readability for luxury styling",
+    "evidence": "Curated study target; visual observations require live inspection."
+  },
+  {
+    "category": "ecommerce",
+    "name": "IKEA",
+    "url": "https://ikea.com",
+    "principle": "Practical navigation across large catalogs",
+    "application": "Filters and product comparison",
+    "caution": "Do not invent stock or availability",
+    "evidence": "Curated study target; visual observations require live inspection."
+  },
+  {
+    "category": "ecommerce",
+    "name": "MUJI",
+    "url": "https://muji.com",
+    "principle": "Quiet product organization and neutral hierarchy",
+    "application": "Catalog grids and product details",
+    "caution": "Do not mistake restraint for missing information",
+    "evidence": "Curated study target; visual observations require live inspection."
+  },
+  {
+    "category": "ecommerce",
+    "name": "Patagonia",
+    "url": "https://patagonia.com",
+    "principle": "Product storytelling with editorial context",
+    "application": "Outdoor goods and informational pages",
+    "caution": "Do not borrow sustainability claims",
+    "evidence": "Curated study target; visual observations require live inspection."
+  },
+  {
+    "category": "editorial",
+    "name": "Bloomberg",
+    "url": "https://bloomberg.com",
+    "principle": "Dense information hierarchy and headline prioritization",
+    "application": "News feeds and market information",
+    "caution": "Do not reproduce articles or fabricate news",
+    "evidence": "Curated study target; visual observations require live inspection."
+  },
+  {
+    "category": "editorial",
+    "name": "The Verge",
+    "url": "https://theverge.com",
+    "principle": "Expressive editorial layout and typography",
+    "application": "Magazine and technology coverage",
+    "caution": "Do not copy signature graphics",
+    "evidence": "Curated study target; visual observations require live inspection."
+  },
+  {
+    "category": "editorial",
+    "name": "Monocle",
+    "url": "https://monocle.com",
+    "principle": "Publication identity across editorial and commerce",
+    "application": "Magazine layouts and content groupings",
+    "caution": "Do not use tiny type merely for elegance",
+    "evidence": "Curated study target; visual observations require live inspection."
+  },
+  {
+    "category": "editorial",
+    "name": "The Guardian",
+    "url": "https://theguardian.com",
+    "principle": "Modular news hierarchy and section identity",
+    "application": "Content-heavy homepages",
+    "caution": "Do not confuse editorial hierarchy with factual authority",
+    "evidence": "Curated study target; visual observations require live inspection."
+  },
+  {
+    "category": "editorial",
+    "name": "Rest of World",
+    "url": "https://restofworld.org",
+    "principle": "Story-led publication presentation",
+    "application": "Long-form and feature pages",
+    "caution": "Use credited imagery only",
+    "evidence": "Curated study target; visual observations require live inspection."
+  },
+  {
+    "category": "editorial",
+    "name": "Quanta Magazine",
+    "url": "https://quantamagazine.org",
+    "principle": "Scientific storytelling through editorial composition",
+    "application": "Educational articles and diagrams",
+    "caution": "Do not copy illustrations",
+    "evidence": "Curated study target; visual observations require live inspection."
+  },
+  {
+    "category": "independent-web",
+    "name": "Nekoweb",
+    "url": "https://nekoweb.org",
+    "principle": "Community-hosted personal web identity",
+    "application": "Indie hosting and service directory",
+    "caution": "Respect crawler restrictions and user content rights",
+    "evidence": "Curated study target; visual observations require live inspection."
+  },
+  {
+    "category": "independent-web",
+    "name": "Catbox",
+    "url": "https://catbox.moe",
+    "principle": "Direct utility-focused file hosting",
+    "application": "Upload forms and service messaging",
+    "caution": "Do not copy mascot or assume content policies",
+    "evidence": "Curated study target; visual observations require live inspection."
+  },
+  {
+    "category": "independent-web",
+    "name": "Are.na",
+    "url": "https://are.na",
+    "principle": "Collection-oriented visual discovery",
+    "application": "Moodboards and linked content",
+    "caution": "Respect creator rights and provenance",
+    "evidence": "Curated study target; visual observations require live inspection."
+  },
+  {
+    "category": "independent-web",
+    "name": "Neocities",
+    "url": "https://neocities.org",
+    "principle": "Personal web discovery and community hosting",
+    "application": "Directory and onboarding",
+    "caution": "Avoid imposing nostalgic styling on every project",
+    "evidence": "Curated study target; visual observations require live inspection."
+  },
+  {
+    "category": "independent-web",
+    "name": "Disroot",
+    "url": "https://disroot.org",
+    "principle": "Community service organization",
+    "application": "Multi-service navigation",
+    "caution": "Do not inherit privacy or reliability claims",
+    "evidence": "Curated study target; visual observations require live inspection."
+  },
+  {
+    "category": "creative-software",
+    "name": "Ableton",
+    "url": "https://ableton.com",
+    "principle": "Music production identity and functional density",
+    "application": "Audio tools and editorial marketing",
+    "caution": "Do not copy proprietary UI graphics",
+    "evidence": "Curated study target; visual observations require live inspection."
+  },
+  {
+    "category": "creative-software",
+    "name": "Teenage Engineering",
+    "url": "https://teenage.engineering",
+    "principle": "Industrial product identity and precise typography",
+    "application": "Hardware-inspired interfaces and product presentation",
+    "caution": "Avoid imitation of distinctive product forms",
+    "evidence": "Curated study target; visual observations require live inspection."
+  },
+  {
+    "category": "creative-software",
+    "name": "Adobe",
+    "url": "https://adobe.com",
+    "principle": "Broad creative product suite navigation",
+    "application": "Multi-product sites and tool selection",
+    "caution": "Do not imply affiliation or copy assets",
+    "evidence": "Curated study target; visual observations require live inspection."
+  },
+  {
+    "category": "creative-software",
+    "name": "Blender",
+    "url": "https://blender.org",
+    "principle": "Community-oriented creative software presentation",
+    "application": "Download pages and complex tool UI",
+    "caution": "Do not make dense expert UI the default for beginners",
+    "evidence": "Curated study target; visual observations require live inspection."
+  },
+  {
+    "category": "creative-software",
+    "name": "Affinity",
+    "url": "https://affinity.studio",
+    "principle": "Creative editor presentation and visual workflow",
+    "application": "Inspector panels and creative product marketing",
+    "caution": "Verify current product and licensing details",
+    "evidence": "Curated study target; visual observations require live inspection."
+  },
+  {
+    "category": "creative-software",
+    "name": "DaVinci Resolve",
+    "url": "https://blackmagicdesign.com/products/davinciresolve",
+    "principle": "Professional editing workflow segmentation",
+    "application": "Timeline, media and inspector interfaces",
+    "caution": "Do not reproduce exact proprietary workspace",
+    "evidence": "Curated study target; visual observations require live inspection."
+  },
+  {
+    "category": "documentation",
+    "name": "Mintlify",
+    "url": "https://mintlify.com",
+    "principle": "Documentation navigation and code hierarchy",
+    "application": "Developer documentation",
+    "caution": "Do not copy template styling wholesale",
+    "evidence": "Curated study target; visual observations require live inspection."
+  },
+  {
+    "category": "documentation",
+    "name": "ReadMe",
+    "url": "https://readme.com",
+    "principle": "API reference and interactive examples",
+    "application": "API documentation and onboarding",
+    "caution": "Do not imply example requests execute if they do not",
+    "evidence": "Curated study target; visual observations require live inspection."
+  },
+  {
+    "category": "documentation",
+    "name": "Fern",
+    "url": "https://buildwithfern.com",
+    "principle": "Structured API reference organization",
+    "application": "SDK and API documentation",
+    "caution": "Use actual schemas and accurate examples",
+    "evidence": "Curated study target; visual observations require live inspection."
+  },
+  {
+    "category": "documentation",
+    "name": "MDN",
+    "url": "https://developer.mozilla.org",
+    "principle": "Reference-first reading hierarchy",
+    "application": "Technical knowledge bases",
+    "caution": "Preserve semantic structure",
+    "evidence": "Curated study target; visual observations require live inspection."
+  },
+  {
+    "category": "documentation",
+    "name": "Docusaurus",
+    "url": "https://docusaurus.io",
+    "principle": "Versioned documentation navigation",
+    "application": "Project docs and version switching",
+    "caution": "Do not accept default theme as brand identity",
+    "evidence": "Curated study target; visual observations require live inspection."
+  },
+  {
+    "category": "analytics",
+    "name": "PostHog",
+    "url": "https://posthog.com",
+    "principle": "Product analytics with distinctive brand voice",
+    "application": "Analytics navigation and metric exploration",
+    "caution": "Do not invent data or mascot assets",
+    "evidence": "Curated study target; visual observations require live inspection."
+  },
+  {
+    "category": "analytics",
+    "name": "Dub",
+    "url": "https://dub.co",
+    "principle": "Link management and attribution presentation",
+    "application": "Link tables and metric cards",
+    "caution": "Label simulated metrics",
+    "evidence": "Curated study target; visual observations require live inspection."
+  },
+  {
+    "category": "analytics",
+    "name": "OpenStatus",
+    "url": "https://openstatus.dev",
+    "principle": "Operational status and uptime presentation",
+    "application": "Service status and monitoring dashboards",
+    "caution": "Do not show invented uptime as real",
+    "evidence": "Curated study target; visual observations require live inspection."
+  },
+  {
+    "category": "analytics",
+    "name": "Grafana",
+    "url": "https://grafana.com",
+    "principle": "Dense time-series visualization",
+    "application": "Monitoring and dashboard panels",
+    "caution": "Do not overload dashboards with irrelevant charts",
+    "evidence": "Curated study target; visual observations require live inspection."
+  },
+  {
+    "category": "analytics",
+    "name": "Metabase",
+    "url": "https://metabase.com",
+    "principle": "Approachable business data exploration",
+    "application": "Query results and filters",
+    "caution": "Show units and data provenance",
+    "evidence": "Curated study target; visual observations require live inspection."
+  },
+  {
+    "category": "communication",
+    "name": "Discord",
+    "url": "https://discord.com",
+    "principle": "Channel and conversation hierarchy",
+    "application": "Community navigation and voice states",
+    "caution": "Do not copy identity or gamify unrelated tasks",
+    "evidence": "Curated study target; visual observations require live inspection."
+  },
+  {
+    "category": "communication",
+    "name": "Slack",
+    "url": "https://slack.com",
+    "principle": "Workspace hierarchy and message composition",
+    "application": "Team communication and notifications",
+    "caution": "Avoid unnecessary nested navigation",
+    "evidence": "Curated study target; visual observations require live inspection."
+  },
+  {
+    "category": "communication",
+    "name": "Telegram",
+    "url": "https://telegram.org",
+    "principle": "Focused chat presentation and mobile controls",
+    "application": "Messaging lists and conversations",
+    "caution": "Do not infer security guarantees",
+    "evidence": "Curated study target; visual observations require live inspection."
+  },
+  {
+    "category": "communication",
+    "name": "Signal",
+    "url": "https://signal.org",
+    "principle": "Simple privacy-conscious messaging presentation",
+    "application": "Conversation and onboarding screens",
+    "caution": "Do not borrow encryption claims",
+    "evidence": "Curated study target; visual observations require live inspection."
+  },
+  {
+    "category": "communication",
+    "name": "Element",
+    "url": "https://element.io",
+    "principle": "Federated communication product organization",
+    "application": "Room lists and workspace switching",
+    "caution": "Clarify actual federation support",
+    "evidence": "Curated study target; visual observations require live inspection."
+  }
+]

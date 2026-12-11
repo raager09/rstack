@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "profile": "custom",
+  "dimensions": {
+    "expression": 50,
+    "density": 50,
+    "color": 50,
+    "motion": 30,
+    "typography": 50,
+    "decoration": 25,
+    "composition": 50,
+    "depth": 30
+  },
+  "constraints": [
+    "Preserve existing brand and functional behavior."
+  ],
+  "research": {
+    "providers": {
+      "mobbin": "auto",
+      "public_web": true,
+      "local_catalog": true
+    },
+    "preferred_sources": [
+      "mobbin",
+      "siteinspire",
+      "land-book",
+      "fonts-in-use"
+    ],
+    "reference_budget": 4,
+    "mobbin_call_budget": 2,
+    "include_saved_collections": false,
+    "store_remote_images": false
+  }
+}

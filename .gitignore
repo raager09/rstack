@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.rstack/taste.json
+.env
+.env.*
+visual-inspection/

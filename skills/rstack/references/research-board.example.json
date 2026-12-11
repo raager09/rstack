@@ -1,0 +1,27 @@
+{
+  "title": "Example research board (fictional study)",
+  "question": "How can a utility emphasize one primary action?",
+  "references": [
+    {
+      "name": "Example local specimen",
+      "url": "",
+      "artifact": "Original illustrative study",
+      "evidence": "catalog-note",
+      "observation": "Candidate: study clear type roles and information grouping. Not a live observation.",
+      "principle": "Use one clear action and consistent hierarchy.",
+      "application": "Place the primary action near the main task.",
+      "avoid": "Decorative complexity."
+    }
+  ],
+  "synthesis": {
+    "thesis": "A quiet utility with one clear focal point.",
+    "principles": [
+      "Use a distinct primary action.",
+      "Keep related content grouped."
+    ],
+    "signature": "Consistent editorial type rhythm.",
+    "omit": [
+      "Decorative effects unrelated to the task."
+    ]
+  }
+}

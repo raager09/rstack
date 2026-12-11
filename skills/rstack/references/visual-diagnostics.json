@@ -1,0 +1,98 @@
+[
+  {
+    "id": "card-soup",
+    "name": "Card soup",
+    "symptom": "Every item is boxed with equal emphasis; nested cards create more borders than meaningful groups.",
+    "correction": "Flatten siblings into rows or a table; retain a single enclosing surface only if it clarifies grouping.",
+    "preserve": "Navigation, selection, status labels and focus.",
+    "check": "Related items scan as one group; no action disappears."
+  },
+  {
+    "id": "sterile",
+    "name": "Sterile minimalism",
+    "symptom": "Hero and sections have similar weight, no product-specific focal element.",
+    "correction": "Strengthen one headline or real product preview; add one signature motif only if the hierarchy needs it.",
+    "preserve": "Whitespace, clear copy and primary action.",
+    "check": "Offer is recognizable and visual signature does not depend on a logo."
+  },
+  {
+    "id": "gradient-abuse",
+    "name": "Gradient / glow overload",
+    "symptom": "Multiple backgrounds, text fills and glows compete for attention.",
+    "correction": "Keep a single meaningful color signal or gradient; remove the rest and verify contrast.",
+    "preserve": "Brand palette and semantic states.",
+    "check": "Primary action and headline dominate; text remains legible."
+  },
+  {
+    "id": "badge-overload",
+    "name": "Badge overload",
+    "symptom": "Pills and eyebrow labels repeat information at equal contrast.",
+    "correction": "Replace metadata pills with plain inline labels; reserve colored badges for meaningful status.",
+    "preserve": "Status information and accessible names.",
+    "check": "User can distinguish a status from an ordinary label."
+  },
+  {
+    "id": "geometry",
+    "name": "Inconsistent geometry",
+    "symptom": "Buttons, panels and inputs use unrelated corner radii, shapes and borders.",
+    "correction": "Choose a coherent family based on the brand; reserve circles for truly circular affordances.",
+    "preserve": "Hit areas and focus indicators.",
+    "check": "Related controls have coherent geometry and remain identifiable."
+  },
+  {
+    "id": "dashboard",
+    "name": "Dashboard overload",
+    "symptom": "Many equal KPI tiles obscure the task or key change.",
+    "correction": "Elevate the decision-critical metric and group secondary facts into compact rows; preserve data access.",
+    "preserve": "Metric labels, units and actions.",
+    "check": "User finds the primary metric and supporting details quickly."
+  },
+  {
+    "id": "repetition",
+    "name": "Repetitive sections",
+    "symptom": "Every marketing section is the same text-plus-panel or feature-card grid.",
+    "correction": "Select two or three archetypes; vary content width and focal scale according to importance.",
+    "preserve": "Content order and accessible reading order.",
+    "check": "Sections have distinct purposes but one visual language."
+  },
+  {
+    "id": "motion",
+    "name": "Motion overload",
+    "symptom": "Multiple animated elements start simultaneously or loop without conveying state.",
+    "correction": "Remove decorative loops; animate the direct state change only, with reduced-motion alternative.",
+    "preserve": "Feedback, focus and user control.",
+    "check": "Interaction remains immediately usable even during transitions."
+  },
+  {
+    "id": "typography",
+    "name": "Generic / incoherent type",
+    "symptom": "Many weights or similar-size labels leave no clear hierarchy.",
+    "correction": "Establish display, heading, body and metadata roles; adjust measure and line height.",
+    "preserve": "Readable text sizes, localization and reflow.",
+    "check": "Heading order is apparent and text wraps cleanly at target widths."
+  },
+  {
+    "id": "fake-ui",
+    "name": "Fake product mockup",
+    "symptom": "Decorative charts and boxes imply functionality or numbers not supplied.",
+    "correction": "Render plausible labeled demo content as actual UI; remove unsupported claims.",
+    "preserve": "Truthful product scope and clear demo labels.",
+    "check": "Preview communicates the actual product without misleading evidence."
+  },
+  {
+    "id": "inconsistency",
+    "name": "Surface inconsistency",
+    "symptom": "Color, spacing and emphasis shift without semantic reason across comparable controls.",
+    "correction": "Reuse surface and spacing roles; correct only inconsistent exceptions.",
+    "preserve": "Intentional differences for destructive/disabled states.",
+    "check": "Comparable elements share styling, and states remain distinct."
+  },
+  {
+    "id": "busy",
+    "name": "Competing focal points",
+    "symptom": "Hero contains loud type, illustrations, labels, glow and multiple equal CTAs.",
+    "correction": "Keep one dominant focal point; reduce adjacent contrast, remove redundant decoration, demote secondary actions.",
+    "preserve": "Primary action, information and distinctive brand element.",
+    "check": "Reading sequence is clear without stripping useful content."
+  }
+]
