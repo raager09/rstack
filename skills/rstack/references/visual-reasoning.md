@@ -7,7 +7,7 @@ This is an agent reasoning protocol, not a trained model, computer-vision classi
 2. **Identify the first-glance sequence:** what is seen first, second and third? Is that the intended order? Use a thumbnail or squint test as an aid, then inspect full size. Do not rely on thumbnail readability or invented eye-tracking.
 3. **Locate the problem in a visual dimension:** hierarchy, composition, type, geometry, color, depth, density, rhythm, identity, or motion. More than one may contribute; identify the dominant cause.
 4. **Form competing hypotheses:** e.g. a flat hero might have too little scale contrast OR a dominant image that overshadows the copy. Test the smallest meaningful change, not every hypothesis at once. For a new design compare two genuinely different compositions, not palette swaps.
-5. **Choose a lever and counterweight:** stronger display type needs quieter neighboring elements; dense data needs reliable alignment and navigation; a saturated focal point needs neutral support; motion needs stable spatial anchors. Record what to preserve and what to remove.
+5. **Choose a lever and counterweight:** stronger display type needs quieter neighboring elements; dense data needs reliable alignment and navigation; a saturated focal point may need separation through value, scale or surrounding space; motion needs stable spatial anchors. Record what to preserve and what to remove.
 6. **Specify an observable acceptance criterion:** e.g. title and primary action distinct on first glance, content fits at 390 CSS px, price columns line up, no clipping, brand motif is recognizable without repeating it everywhere. Aesthetic claims are qualitative; measurable assertions need actual measurements.
 7. **Render / compare / stop:** hold content, viewport, state and fonts constant when comparing. Change one or two related levers per pass. Stop when the brief is met or further changes provide little benefit; do not optimize for an invented score. See [screenshot workflow](screenshot-refinement.md).
 
@@ -23,7 +23,7 @@ This is an agent reasoning protocol, not a trained model, computer-vision classi
 | Density | Grouping, scan speed, empty space | Align related content; reduce wasted gaps | Reduce simultaneous demands; provide breathing room |
 | Rhythm | Repetition and variation along reading path | Vary section lengths or focal scale | Reuse a few section archetypes |
 | Identity | Signature motif, typographic voice, image language | Develop one product-specific idea | Retain one motif and remove unrelated ones |
-| Motion | State, feedback, timing, continuity | Add only if it improves clarity | Remove ambient loops, delays and competing effects |
+| Motion | State, feedback, timing, continuity | Try movement for feedback, spatial continuity or a specific expressive purpose | Remove ambient loops, delays and competing effects |
 
 ## Decision examples
 - **Bland:** if every element has equal visual weight, change scale or composition before adding decoration. If hierarchy is already strong but the work is anonymous, develop a single signature detail based on the product.

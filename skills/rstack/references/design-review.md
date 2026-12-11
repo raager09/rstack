@@ -12,11 +12,11 @@ Review the actual render when possible; never claim visual or interaction tests 
 ## Interface behavior
 - Check keyboard navigation, visible focus, accessible names, contrast, reduced motion and touch targets. Test zoom/reflow.
 - For apps: empty, loading, partial failure, error, success, long strings, very large counts, narrow screen, rapid clicks, escape/dismiss and focus restoration.
-- Animation: only add motion that communicates state, continuity, feedback or product behavior. Test interruption, repeated input, reduced motion and layout stability. Keep frequent actions responsive.
+- Animation: evaluate the intended role of motion, including feedback, continuity or expressive identity. Test interruption, repeated input, reduced motion and layout stability. Keep frequent actions responsive.
 - Inspect desktop and mobile renders (e.g. 1440, 768, 390 CSS px, not mandatory if other targets apply). Run automated accessibility checks when available and manually verify meaningful interactions.
 
 ## Refinement
-Report the 1–3 biggest actionable weaknesses, fix them and inspect again if available. Separate factual findings from subjective taste. Keep approved content, functionality and identity intact. Do not generate arbitrary design scores. For marketing pages, prioritize clarity of offer, trust and pricing over decorative polish.
+For an audit, report up to three consequential findings and stop. When refinement is requested, correct the authorized issues and inspect the revised render. Separate factual findings from subjective taste. Keep approved content, functionality and identity intact. Do not generate arbitrary design scores. For marketing pages, prioritize clarity of offer, trust and pricing over decorative polish.
 
 ## Verification levels
 1. Screenshot-only: assess visible hierarchy, contrast, spacing and density; never infer keyboard, animation or responsiveness.

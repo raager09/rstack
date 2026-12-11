@@ -8,4 +8,4 @@ rstack is the visual layer, not a product roadmap, general engineering orchestra
 - For benchmark submissions, use the protocol in `evals/README.md`. Include version, model, prompt hashes, tools, browser and reviewer method; disclose failures and missing data. Use synthetic or authorized examples only.
 - Run `python scripts/validate.py`, `python scripts/validate_release.py` and `python -m unittest discover -s tests -v`. Optional browser fixture tests are described in `evals/README.md`.
 
-License and publication status are in `RELEASE.md`. Contributions should not be submitted publicly until repository terms are set.
+Contributions are accepted under the repository's MIT License. Publication status is in `RELEASE.md`.

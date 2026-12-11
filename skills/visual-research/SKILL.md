@@ -3,33 +3,16 @@ name: visual-research
 description: Find and compare relevant visual references. An rstack visual specialist.
 disable-model-invocation: true
 metadata:
-  version: "1.9.0"
+  version: "2.0.0-rc.1"
 ---
 # visual-research
 
-Find and compare relevant visual references.
-
 ## Workflow
-Identify the design problem and select 2–4 complementary references. Use permitted browsing or connected research tools to inspect relevant pages/screens. Separate observed evidence from catalog annotations; label inaccessible sources. For each reference record URL, screen, useful principle, application and what not to copy. Synthesize an original direction, not a collage. Deliver annotated references; do not redesign unless requested.
 
-## Visual intelligence (v1.5)
-Consult [aesthetic-profiles.md](references/aesthetic-profiles.md). Use the parts relevant to the task. Respect optional project direction configuration and explicit constraints.
+Start with a design decision the brief leaves open. Select complementary references within budget. Inspect the relevant screen or state and label each source as observed, inferred, catalog-only or unavailable as appropriate. If a provider is missing, use an authorized local study or supplied render and identify its origin.
 
-## Project continuity (v1.6)
-Use [project design system](references/project-design-system.md), [design modes](references/design-modes.md), and matching [scoped preferences](references/scoped-preferences.md). Respect the requested mode; never write persistent state without explicit authorization. Existing approved design constraints outrank generic aesthetic guidance. Missing configuration is normal.
+Connect each observation to a choice in this project. For example, if persistent row labels help readers compare values, try that relationship with the project's longest label at phone width. State when it would fail and what a render should show. Where references disagree, choose according to the audience and content. Deliver the decision, its evidence and the proposed check; research alone leaves the UI untouched.
 
-## Shared boundaries
-Respect the latest request, existing brand and approved project design system. Use relevant references selectively. Never fabricate visual observations, test results or product claims. Preserve behavior and accessibility. Do not install dependencies, publish, commit or modify persistent settings without authorization. When rendering or external access is unavailable, state the limitation. Scope work to visual design, not general engineering orchestration.
+Use available, authorized evidence. Identify missing access or render states in the deliverable.
 
-## Reference material
-- [visual-research.md](references/visual-research.md)
-- [product-index.md](references/product-index.md)
-- [resource-catalog.json](references/resource-catalog.json)
-
-Use only relevant sections. If the user provides no target, request the missing target rather than inventing one.
-
-## Research routing (v1.7)
-Consult [provider policy](references/research-providers.md), [local retrieval](references/reference-retrieval.md) and [research evidence](references/research-evidence.md). Keep restricted provider material live-only.
-
-## Optional independent specialist
-Use [agent coordination](references/agent-coordination.md) when native plugin agents are available and the task warrants delegation. Otherwise perform the workflow directly. The parent owns all authorized changes.
+Use [retrieval](references/reference-retrieval.md) to shortlist sources and [provider policy](references/research-providers.md) before external or metered research. See [research evidence](references/research-evidence.md) for board annotations and the [product index](references/product-index.md) for category references. See [project design system](references/project-design-system.md) when extending existing work.

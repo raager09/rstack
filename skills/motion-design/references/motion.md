@@ -2,6 +2,22 @@
 
 Use a small relevant selection, not every source. External sources are links and study notes; verify access and licensing before reuse.
 
+## Choreograph a change of state
+
+Draw the first and last frame with the actual labels in place. Identify the object the eye should track and one landmark that stays still. In a print-registration proof, the plates move while the registration marks hold their position. In a rearrangeable list, the dragged item stays attached to the pointer while its neighbors make space. Choose which events must coincide and which can follow: a selected control acknowledges input immediately even if the content takes longer to settle.
+
+For a reversible two-state effect, bind transforms to the current state and let CSS transition the rendered values. Use a small delay on a secondary part only if it makes the sequence easier to read. Reverse halfway, then repeat quickly. Look for a part continuing toward an obsolete destination, a delayed label, or focus disappearing with its container. For an item that changes layout position, measure its bounds before and after layout, offset it back to its old visual position, then animate the offset to zero. Recalculate from the current on-screen position if interrupted. Leave the DOM in its final reading order.
+
+Inspect the actual interaction with a stationary control at comparable elapsed times. Capture normal and reduced-motion states; both must expose the same destination and usable controls. For a high-frequency action, test several consecutive uses before deciding how much choreography it earns.
+
+## Keep a landmark through a scroll sequence
+
+The full rstack skill includes `references/specimens/pinhole.html` for testing the same scroll sequence forward, backward and with reduced motion.
+
+Draw all stages in one coordinate system first. For a camera ray diagram, keep the pinhole fixed while successive paragraphs refer to the object, aperture and projected image. Pin the figure only within its own section. Derive the active landmark from the paragraph nearest the reading position each time the scroll position changes. A reader who scrolls backward or jumps to the end should immediately see the corresponding stage. Avoid intercepting the wheel or making content depend on finishing an animation.
+
+On a short screen, the pinned figure can displace the very text it explains. Use normal flow there, retain printed numbers and line styles, and show a complete diagram for reduced motion or unavailable scripts. Check the first, middle and final states, keyboard page scrolling, reverse scrolling, and a viewport resize halfway through.
+
 ## Motion engines & interaction craft
 
 - [Motion (formerly Framer Motion)](https://motion.dev): State transitions, layout continuity, springs and gestures. Guardrail: Use CSS for simple transitions; respect reduced motion.

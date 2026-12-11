@@ -1,3 +1,11 @@
+# Changelog — v2.0.0-rc.1
+
+- Optional visual inspection CLI with rendered-font, motion, responsive geometry and graphics observations, offline extraction and comparison.
+- Local stdio research and evidence tools, deduplicated reference shortlists and canonical specialist reference checks.
+- Explicit public archive membership, fixed-height benchmark captures and private review assignments.
+- One inspector: `./rstack inspect` replaces `scripts/inspect_visual.py` and adds its overflow, clipping, broken-image and full-page captures.
+- MIT License; plugin author metadata.
+
 # Changelog — v1.9.0
 
 - Add optional rstack / bench: 12 original static visual tasks, identical paired prompts, manifest hashes, manual imports from independently run Claude/Codex sessions.

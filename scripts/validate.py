@@ -1,12 +1,13 @@
 from pathlib import Path
 import json,re
+from fnmatch import fnmatch
 root=Path(__file__).resolve().parents[1]/"skills"
 for d in sorted(root.iterdir()):
  if not d.is_dir(): continue
  text=(d/"SKILL.md").read_text()
  assert re.search(r"^name: "+re.escape(d.name)+r"$",text,re.M),d
  assert len(text.splitlines())<500
- assert 'version: "1.9.0"' in text
+ assert 'version: "2.0.0-rc.1"' in text
  for p in d.rglob("*.json"): json.loads(p.read_text())
  for p in d.rglob("*.md"):
   for target in re.findall(r"\]\(([^)]+)\)",p.read_text()):
@@ -38,3 +39,28 @@ assert 'Status: Draft' in (ref/'DESIGN.template.md').read_text()
 assert json.loads((ref/'taste.example.json').read_text())['preferences']==[]
 assert (root/'rstack'/'scripts'/'project_state.py').is_file()
 print('PASS v1.6 continuity modules and state helper')
+
+from sync_specialists import sync
+assert not sync(), 'Regenerate standalone copies with scripts/sync_specialists.py --apply'
+release_root = root.parent
+public_files = set((release_root/'scripts/release-files.txt').read_text(encoding='utf-8').splitlines())
+private_parts = {'.notes', '.claude', '.codex', '.gemini', '.agents', '.cursor', '.rstack'}
+private_names = ('CLAUDE.md', 'AGENTS.md', 'GEMINI.md', '.mcp.json', '*HANDOFF*', 'VALIDATION-*.md', 'SOURCE-AUDIT-*.md',
+                 'REFERENCE-AUDIT-*.md', 'RELEASE-CHECKLIST.md', 'AGENT-SMOKE-TESTS.md', 'COMMAND-EVALUATIONS.md', 'DESIGN.md', 'rstack.config.json')
+def private(name):
+ return private_parts.intersection(Path(name).parts) or any(fnmatch(Path(name).name, p) for p in private_names)
+if (release_root/'.git').exists():
+ import subprocess
+ tracked = subprocess.run(['git','ls-files','-z'], cwd=release_root, capture_output=True, check=True).stdout.decode('utf-8').split('\0')
+ assert not [name for name in tracked if name and private(name)], 'Private files are tracked by git'
+for name in public_files:
+ assert not private(name), name
+ path = release_root/name
+ assert path.is_file() and path.resolve() == path, name
+ if path.suffix == '.md' and not name.startswith('skills/'):
+  for link in re.findall(r'\]\(([^) ]+)\)', path.read_text(encoding='utf-8')):
+   if link.startswith(('https:', 'http:', '#', 'mailto:')):
+    continue
+   target = (path.parent/link.split('#')[0]).resolve().relative_to(release_root)
+   assert target.as_posix() in public_files, (name, link)
+print('PASS standalone reference parity and public documentation links')

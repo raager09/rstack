@@ -71,6 +71,19 @@ class TestProjectState(unittest.TestCase):
    except (OSError, NotImplementedError) as exc: self.skipTest(f'Symlink creation unavailable: {exc}')
    with self.assertRaises(ValueError): m.init(root,True)
    self.assertFalse((root/'DESIGN.md').exists())
+ def test_symlinked_ancestor_of_root_allowed(self):
+  with tempfile.TemporaryDirectory() as td:
+   real=Path(td)/'real'; real.mkdir(); link=Path(td)/'link'
+   try: link.symlink_to(real,target_is_directory=True)
+   except (OSError, NotImplementedError) as exc: self.skipTest(f'Symlink creation unavailable: {exc}')
+   self.assertEqual(m.main(['--root',str(link/'.'),'init','--apply']),0)
+   self.assertEqual(m.main(['--root',str(link),'check']),0)
+   (real/'other.json').write_text('{}'); (real/'rstack.config.json').unlink()
+   (real/'rstack.config.json').symlink_to(real/'other.json')
+   self.assertEqual(m.main(['--root',str(link),'check']),1)
+   import os; cwd=os.getcwd(); os.chdir(td)
+   try: self.assertEqual(m.no_symlinks(Path('link/DESIGN.md'),Path('link')),Path(td).absolute()/'link/DESIGN.md')
+   finally: os.chdir(cwd)
  def test_duplicate_json(self):
   with tempfile.TemporaryDirectory() as td:
    p=Path(td)/'config.json'; p.write_text('{"schema_version":1,"schema_version":1,"dimensions":{}}')

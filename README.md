@@ -6,7 +6,7 @@ Make software look as good as it works.
 
 rstack is an Agent Skill for art direction, typography, composition, UI appearance, motion aesthetics and visual critique. It complements engineering stacks instead of orchestrating shipping, architecture or product management. No required runtime dependencies, accounts or API keys. Optional references and integrations require their own access.
 
-## Install (v1.9)
+## Install (v2.0 release candidate)
 
 Claude Code plugin is the recommended full distribution. From the extracted repository root:
 
@@ -28,9 +28,9 @@ Use `/rstack:rstack`. For persistent local marketplace install, cross-agent inst
 - Design engineer: implementation guidance without editing files.
 - Visual critic: independent screenshot-based critique.
 
-The main agent retains all write authority and provider budgets. Use [agent coordination](skills/rstack/references/agent-coordination.md) for scope and delegation. See [host smoke scenarios](AGENT-SMOKE-TESTS.md) and [source audit](SOURCE-AUDIT-v1.8.md).
+The main agent retains all write authority and provider budgets. Use [agent coordination](skills/rstack/references/agent-coordination.md) for scope and delegation. See [host smoke scenarios](docs/host-testing.md).
 
-## Specialist commands (v1.9)
+## Specialist commands
 Plugin commands are namespaced (e.g. `/rstack:art-direct`). The table below lists raw skill names for legacy installations. The full toolkit contains 14 independent skill directories. Install the full set by copying the 14 directories under `skills/` into `~/.claude/skills/`, after checking for existing names. The single-skill ZIP still installs only `/rstack`. Each specialist includes its own local references and is manual-only in Claude Code, avoiding overlapping automatic triggers. `/rstack` remains the automatic visual router. If a command name conflicts with an existing skill, install selectively or rename its folder and metadata together.
 
 | Command | Purpose |
@@ -90,7 +90,7 @@ python skills/rstack/scripts/project_state.py --root /path/to/project init
 - [18 aesthetic profiles](skills/rstack/references/aesthetic-profiles.md): industry-independent creative directions, with geometry, typography, palette, motion, study targets and failure modes.
 - [Visual direction controls](skills/rstack/references/visual-direction.md): optional project `rstack.config.json` with eight independent cues. Use the [schema](skills/rstack/references/rstack.config.schema.json) and [example](skills/rstack/references/rstack.config.example.json). Explicit project constraints win.
 - [12 diagnostic patterns](skills/rstack/references/visual-diagnostics.md): evidence, correction, what to preserve and acceptance checks.
-- [Offline visual studio](skills/rstack/references/visual-studio.html): open in a browser, compare original HTML/CSS specimens, select profiles and export a configuration. No network or runtime dependencies; demonstrations are not production components. [Rendered PNG specimens](skills/rstack/references/specimens/README.md) support agents that can inspect images but cannot render HTML.
+- [Offline visual studio](skills/rstack/references/visual-studio.html): open in a browser, compare original HTML/CSS specimens, select profiles and export a configuration. No network or runtime dependencies; demonstrations are not production components. [Rendered PNG specimens and five executable craft studies](skills/rstack/references/specimens/README.md) support agents that can inspect images but cannot render HTML, and show specific techniques in a browser.
 - [Screenshot refinement](skills/rstack/references/screenshot-refinement.md): evidence contract for scoped before/after visual work.
 
 ### Optional local browser inspection
@@ -98,10 +98,10 @@ python skills/rstack/scripts/project_state.py --root /path/to/project init
 If Python Playwright and Chromium are installed, start your own local development server and run:
 
 ```sh
-python scripts/inspect_visual.py http://localhost:3000 --out ./visual-inspection
+./rstack inspect http://localhost:3000 --out ./visual-inspection
 ```
 
-The script creates a fresh output directory, captures desktop/mobile screenshots, and reports horizontal overflow, possible text clipping and broken image candidates. It accepts loopback HTTP(S) URLs only, blocks external assets, and uses a fresh browser context with reduced motion. For an existing Chromium executable use `--chromium PATH`. It does not establish taste, accessibility conformance, or functional correctness. It is opt-in, not invoked automatically. Read `--help` for options. Never publish private screenshots unintentionally.
+The command creates a fresh output directory with viewport and full-page screenshots and one `inspection.json` record. The record holds measured styles and rendered fonts, plus horizontal overflow, possible text clipping and broken image candidates. Local mode accepts loopback HTTP(S) URLs only, blocks external assets, and uses a fresh browser context; add `--motion reduce` for a reduced-motion run. For an existing Chromium executable use `--chromium PATH`. It does not establish taste, accessibility conformance, or functional correctness. It is opt-in, not invoked automatically. See the [inspection guide](docs/inspection.md) for public references, interaction states, extraction and comparison. Never publish private screenshots unintentionally.
 
 ## Visual research and optional Mobbin (v1.7)
 
@@ -139,4 +139,8 @@ Includes annotated public links, original illustrative boards, a local motion la
 Submit a concrete design problem, the proposed rule or reference, its scope, and before/after evidence where possible. Prefer small, reusable principles over aesthetic mandates. Do not submit private screenshots or unlicensed assets. Run `python scripts/validate.py` and compare relevant evaluation cases with a baseline before claiming improvements.
 
 ## License
-License selection is pending the repository owner's approval. Do not assume redistribution rights for third-party assets or links. See `RELEASE-CHECKLIST.md` before publication.
+rstack's original source and content are released under the [MIT License](LICENSE). Third-party links, names and referenced assets keep their own terms; do not assume redistribution rights for them.
+
+## Optional visual inspection platform
+
+The repository distribution includes `./rstack` for project initialization, offline research, rendered inspection, extraction, comparison, gallery access, benchmarking and environment checks. See the [inspection guide](docs/inspection.md) for setup, screenshot critique and optional local MCP tools.

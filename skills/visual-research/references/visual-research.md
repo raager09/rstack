@@ -1,5 +1,9 @@
 # Visual research and reference routing
 
+## Turn a reference into a decision
+
+Start with a question the brief leaves open. Describe the relationship visible in the source, where it could apply to the project's own content, and a condition under which it would fail. For a persistent row label, try the longest actual label at phone width before adopting the pattern. If only catalog notes are available, present the proposed application as a hypothesis. Stop when the decision has enough evidence.
+
 Choose sources by the visual question, not popularity. For substantial original design, inspect a small complementary set; for minor edits prioritize the existing interface. Never require paid access or claim unavailable images were viewed.
 
 | Source | Best use | Limitation |

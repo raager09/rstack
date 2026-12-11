@@ -8,7 +8,7 @@ Determine surface (marketing / app / docs / brand / interaction), target audienc
 - One UX precedent for the most important workflow (Mobbin for a specific screen or flow if connected).
 - One optional interaction or material reference only if the design needs it.
 - On a fresh brand consider two different directions: e.g. editorial versus architectural. These differ in hierarchy and composition, not only color. Choose based on the brief or show variants when requested.
-- On a tiny revision, retain the design and skip broad research. Do not load the entire catalog. Prefer 2–4 sources and at most one secondary specialist per pass.
+- On a tiny revision, retain the design and skip broad research. Do not load the entire catalog. Use only the sources needed within the project budget. Delegate only when a separate specialist judgment would affect the decision.
 - Reference labels: inspected now / user supplied / local original / catalog note only / unavailable. Do not equate a link or search result with viewing its UI. Research does not confer permission to copy assets or code. Cite provenance in a concise receipt, not in the product UI.
 
 ## 3. Art direction before components

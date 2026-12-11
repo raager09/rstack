@@ -29,9 +29,12 @@ Verified public collection index: https://github.com/emilkowalski/skills (consul
 | `ask-sonner` | Toast-specific guidance | [Upstream](https://github.com/emilkowalski/skills/tree/main/skills/ask-sonner) |
 
 ## Precedence and coordination
-User brief and approved project DESIGN.md > explicit personal preferences > usability/accessibility > rstack direction > optional companion guidance. Skills are independent: Claude may select multiple installed skills, but cross-skill invocation is not guaranteed. Do not claim a skill ran unless the host actually loaded it. If not installed, apply the local principles below and report the limitation only when material. Never install or execute external tools without authorization.
+Keep the requested task, approved identity and accessibility constraints in force across handoffs. Apply confirmed preferences only in their recorded context. Use an installed companion when its particular method would resolve an open question.
 
-Use one creative lead and one relevant specialist per pass. For restrained marketing: choose a strong focal point and control graphic density. For application UI: use component selection, edge-case content, interruption and mobile testing as appropriate. For new designs: compare contrasting prototypes only when useful. For approved corrections: use learn-taste or the local feedback template, and persist only with user authorization.
+- For an Impeccable critique, provide the brief, render and protected identity cues. Evaluate each suggestion against the actual task before applying it.
+- For an Emil interaction pass, supply the trigger, initial and interrupted states, and reduced-motion behavior. Use one owner for preference writes when both toolkits provide a learn-taste workflow.
+- For Mobbin, the parent owns the research budget. Reuse an authorized result within the task and follow [provider policy](research-providers.md) when access is missing.
+- Leave product strategy, architecture and release operations with the user's chosen stack. Return the visual decision and its acceptance check. When a companion is unavailable, continue with the local method and identify the evidence actually used.
 
 ## Optional external additions
 - Impeccable: https://impeccable.style/ and https://github.com/pbakaus/impeccable — independent critique, layout, accessibility, and anti-pattern detection. Coding-agent installation: `npx impeccable install`. Do not let its aesthetic defaults override the brief.

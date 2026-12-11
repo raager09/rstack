@@ -1,59 +1,9 @@
-# Engineering-grade confidence
+# Art direction for infrastructure products
 
-**Core references:** Oxide + Vercel + Hetzner
+Identify what the reader needs to distinguish. A buyer comparing compute plans needs aligned specifications, units and terms. An operator investigating a fault needs the affected service, its status and the next place to look. Give the relevant distinction priority in the composition.
 
-**Direction:** Precise, credible technical identity; real specs and transparent terms; no generic gamer aesthetic.
+For an introduction, try an actual control-panel crop when the workflow is the selling point, or a diagram when the relationships between services explain the product. For an inventory, align comparable numbers and keep their units visible at narrow widths. Pair status color with text or a meaningful symbol.
 
-**Structure:** Homepage: what is hosted, primary CTA, real control panel or infrastructure illustration, plan comparison, supported games, locations, network/security details and support. Dashboard: service inventory, status, resource metrics, console, backups and billing; accessible states.
+Use hardware photography, illustration, expressive type or a restrained technical palette when the project supports it. The [original visual studies](boards/README.md) show one possible treatment. Use verified capabilities, regions and performance figures in the design.
 
-**Visual system:** Choose a palette and density from the product brand and audience. Neutral monochrome, a disciplined color accent, or an expressive industrial system can all work. Use one product-specific focal point, readable specifications, aligned units and a coherent surface hierarchy.
-
-## Reference notes
-
-### [Oxide](https://oxide.computer/)
-- Study: Physical hardware and technical details as the brand language.
-- Apply to: Dedicated-server pages, rack photography, technical diagrams.
-- Avoid: Do not imply ownership of racks or facilities you do not own.
-
-### [Vercel](https://vercel.com/)
-- Study: Architectural geometry, typography and developer-focused clarity.
-- Apply to: Global navigation, product architecture, infrastructure landing pages.
-- Avoid: Avoid copying the triangle, trademarked imagery or signature visual identity.
-
-### [Railway](https://railway.com/)
-- Study: A visually memorable deployment narrative with realistic product context.
-- Apply to: Deployment previews, control panel and service topology.
-- Avoid: Do not reproduce its illustrated sky or aesthetic without relevance.
-
-### [Fly.io](https://fly.io/)
-- Study: Distinct illustration and human-readable technical storytelling.
-- Apply to: Network topology, region pages, technical documentation.
-- Avoid: Illustrations must explain a concept or express a coherent brand.
-
-### [Latitude.sh](https://www.latitude.sh/)
-- Study: Bare-metal positioning grounded in concrete infrastructure capabilities.
-- Apply to: Hardware specs, deployments and enterprise product pages.
-- Avoid: Do not claim unavailable hardware, network performance or locations.
-
-### [Hetzner](https://www.hetzner.com/cloud/)
-- Study: Direct plan comparison and practical commercial information.
-- Apply to: CPU, RAM, storage, price and location comparison.
-- Avoid: Borrow information clarity, not necessarily the visual styling.
-
-### [Tailscale](https://tailscale.com/)
-- Study: Complex networking described with accessible language and diagrams.
-- Apply to: Network pages, security documentation and connectivity explanations.
-- Avoid: Avoid implying security guarantees you cannot substantiate.
-
-### [OVHcloud](https://www.ovhcloud.com/)
-- Study: Product taxonomy and detailed hardware specifications.
-- Apply to: Server catalogs, filtering and regional availability.
-- Avoid: Do not imply an affiliation or use provider SLAs as your own.
-
-### [Cloudflare](https://www.cloudflare.com/)
-- Study: Network concepts translated into recognizable diagrams and product categories.
-- Apply to: DDoS protection explanations, network pages and documentation.
-- Avoid: Describe only protection and network features you actually offer.
-
-## Design direction decision
-Explore editorial type with a product crop, architectural composition with a technical diagram, or another brief-appropriate direction. Compare concepts by clarity and distinctiveness, not the number of effects. A monochrome study is available in the boards; it is an option, not a default. Semantic colors should have text or icon equivalents. Candidate typography: Switzer, licensed Neue Montreal, IBM Plex Mono. Verify font licensing before use.
+Consult the [infrastructure product references](products-infrastructure.md) for precedents in hardware presentation, topology and service comparison.

@@ -1,6 +1,6 @@
 # Optional project-state helper
 
-The full rstack skill includes `scripts/project_state.py` (relative to the main skill directory). It uses Python 3 standard library only and makes no network requests. It is optional; agents can follow the same policy manually. Specialist-only installations may not include the helper.
+The full rstack skill includes `scripts/project_state.py` (relative to the main skill directory). The examples below use the checkout path `skills/rstack/scripts/project_state.py`; in an installed skill, use `scripts/project_state.py` inside the skill directory. It uses Python 3 standard library only and makes no network requests. It is optional; agents can follow the same policy manually. Specialist-only installations may not include the helper.
 
 Use an explicitly selected project root. The helper does not discover other workspaces or search ancestor directories. All commands are read-only except `init --apply`. It validates the current v1 config and taste record format, verifies explicit same-scope supersession, and reports matching candidates/conflicts without interpreting natural-language exceptions or DESIGN.md. It never creates or modifies a personal taste file.
 

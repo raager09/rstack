@@ -1,10 +1,10 @@
-# Install rstack v1.9
+# Install rstack v2.0.0-rc.1
 
 Choose one installation method per host. Do not keep the previous raw rstack router enabled alongside the Claude plugin; review and back up the old folders first. No install below configures Mobbin, alters permissions, or installs a dependency automatically. Python 3.10+ is needed only for local helper scripts.
 
 ## Claude Code — recommended plugin
 
-Extract `rstack-repository-v1.9.zip` to a stable directory (the repository root has `.claude-plugin/plugin.json`, `skills/` and `agents/`). From that directory:
+Extract `rstack-repository-v2.0.0-rc.1.zip` to a stable directory (the repository root has `.claude-plugin/plugin.json`, `skills/` and `agents/`). From that directory:
 
 ```sh
 claude plugin validate .
@@ -49,4 +49,4 @@ The provider remains opt-in and separate. Follow [Mobbin setup](skills/rstack/re
 
 ## Verify
 
-Run `python scripts/validate.py`, `python scripts/validate_release.py`, and `python -m unittest discover -s tests -v`. Run the host's own validation, verify command discovery and try the smoke prompts in [agent scenarios](AGENT-SMOKE-TESTS.md). Local structural tests do not establish runtime compatibility or visual quality.
+Run `python scripts/validate.py`, `python scripts/validate_release.py`, and `python -m unittest discover -s tests -v`. Run the host's own validation, verify command discovery and try the smoke prompts in [agent scenarios](docs/host-testing.md). Local structural tests do not establish runtime compatibility or visual quality.

@@ -1,6 +1,6 @@
 # Release process
 
-This is a release candidate; no public repository or listing has been created by this package. Choose and add an appropriate license after reviewing original and third-party content rights. Do not represent the package as OSI-licensed until the owner chooses and applies a license.
+This is a release candidate; no public repository or listing has been created by this package. Original source and content are MIT licensed; review third-party content rights before publication.
 
 ## Local checks and deterministic packaging
 
@@ -13,7 +13,7 @@ python -m unittest discover -s tests -v
 python scripts/build_release.py --out ../rstack-dist
 ```
 
-A fresh external destination is required. The builder writes repository/plugin, raw Claude skills, standalone skill, and Codex skills ZIPs plus `SHA256SUMS.txt`. Sorted paths, fixed timestamps and explicit archive permissions make the same inputs reproducible under the same Python/zlib implementation. No network, installing, publishing or signing occurs. Verify checksums before sharing. Do not build from a working tree containing private files; use a reviewed clean checkout. Exclusion rules are convenience, not secret scanning.
+A fresh external destination is required. The builder writes repository/plugin, raw Claude skills, standalone skill, and Codex skills ZIPs plus `SHA256SUMS.txt`. Sorted paths, fixed timestamps and explicit archive permissions make the same inputs reproducible under the same Python/zlib implementation. No network, installing, publishing or signing occurs. Verify checksums before sharing. Do not build from a working tree containing private files; use a reviewed clean checkout. Review the exact public paths in `scripts/release-files.txt` against the tracked release tree. All four distributions are built from that manifest.
 
 ## CI
 
@@ -21,12 +21,12 @@ A fresh external destination is required. The builder writes repository/plugin, 
 
 ## Before a public launch
 
-1. Confirm namespace, repository ownership and license; scan for secrets and private designs. Review third-party links, names and asset rights.
-2. Run real host smoke tests using `AGENT-SMOKE-TESTS.md`. Verify installation, discovery and activation in clean environments. Test marketplace path and removal/upgrade; do not install over unrelated names.
+1. Confirm namespace and repository ownership; scan for secrets and private designs. Review third-party links, names and asset rights.
+2. Run real host smoke tests using `docs/host-testing.md`. Verify installation, discovery and activation in clean environments. Test marketplace path and removal/upgrade; do not install over unrelated names.
 3. Run rstack / bench using fixed model settings and blinded independent reviewers; publish complete data, including failed cases and limits. Do not present fixture demos as model comparisons.
 4. Publish the reviewed repository, then verify the actual marketplace and `npx skills add OWNER/rstack --skill rstack` commands against the published URL. Replace `OWNER` only after ownership is confirmed.
 5. Create a signed or otherwise reviewed tag/release if desired; attach ZIPs and checksums. Enable GitHub Pages from `/docs` only after reviewing the site. Do not expose private benchmark reports by default.
 
 ## License status
 
-No license is selected in this candidate. Original source can be reviewed locally, but publication and redistribution terms require an owner decision. MIT was previously proposed; it is not silently applied.
+The owner selected the MIT License for rstack's original source and content (see `LICENSE`). It does not grant rights to third-party sites, names, fonts or assets referenced in the catalogs.

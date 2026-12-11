@@ -9,7 +9,11 @@
       "name": "rstack",
       "source": "./",
       "description": "Visual design intelligence and 13 specialist workflows.",
-      "version": "1.9.0"
+      "version": "2.0.0-rc.1",
+      "author": {
+        "name": "raager"
+      },
+      "license": "MIT"
     }
   ]
 }
