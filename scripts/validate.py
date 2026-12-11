@@ -1,6 +1,6 @@
 from pathlib import Path
 import json,re
-from fnmatch import fnmatch
+from fnmatch import fnmatchcase
 root=Path(__file__).resolve().parents[1]/"skills"
 for d in sorted(root.iterdir()):
  if not d.is_dir(): continue
@@ -48,7 +48,8 @@ private_parts = {'.notes', '.claude', '.codex', '.gemini', '.agents', '.cursor',
 private_names = ('CLAUDE.md', 'AGENTS.md', 'GEMINI.md', '.mcp.json', '*HANDOFF*', 'VALIDATION-*.md', 'SOURCE-AUDIT-*.md',
                  'REFERENCE-AUDIT-*.md', 'RELEASE-CHECKLIST.md', 'AGENT-SMOKE-TESTS.md', 'COMMAND-EVALUATIONS.md', 'DESIGN.md', 'rstack.config.json')
 def private(name):
- return private_parts.intersection(Path(name).parts) or any(fnmatch(Path(name).name, p) for p in private_names)
+ return private_parts.intersection(Path(name).parts) or any(fnmatchcase(Path(name).name, p) for p in private_names)
+assert not private('skills/rstack/references/handoff.md')
 if (release_root/'.git').exists():
  import subprocess
  tracked = subprocess.run(['git','ls-files','-z'], cwd=release_root, capture_output=True, check=True).stdout.decode('utf-8').split('\0')
