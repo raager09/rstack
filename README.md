@@ -8,7 +8,13 @@ rstack is an Agent Skill for art direction, typography, composition, UI appearan
 
 ## Install (v2.0 release candidate)
 
-Claude Code plugin is the recommended full distribution. From the extracted repository root:
+For the full plugin, run this command in Claude Code 2.1.275 or later:
+
+```text
+/plugin install rstack --marketplace raager09/rstack
+```
+
+To try the plugin for one session without installing it, run this from the extracted repository root:
 
 ```sh
 claude --plugin-dir .

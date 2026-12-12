@@ -4,23 +4,27 @@ Choose one installation method per host. Do not keep the previous raw rstack rou
 
 ## Claude Code — recommended plugin
 
-Extract `rstack-repository-v2.0.0-rc.1.zip` to a stable directory (the repository root has `.claude-plugin/plugin.json`, `skills/` and `agents/`). From that directory:
+Install from the [project marketplace](https://github.com/raager09/rstack) in Claude Code 2.1.275 or later:
+
+```text
+/plugin install rstack --marketplace raager09/rstack
+```
+
+For a one-session trial, extract `rstack-repository-v2.0.0-rc.1.zip` and run these commands from the directory containing `.claude-plugin/plugin.json`.
 
 ```sh
 claude plugin validate .
 claude --plugin-dir .
 ```
 
-In the session, try `/rstack:rstack` or `/rstack:visual-review`. This loads the plugin for that session only. For persistent marketplace installation, from Claude Code register the absolute directory with `/plugin marketplace add /absolute/path/to/rstack`, then `/plugin install rstack@rstack-marketplace`. Use `/plugin` to confirm availability and troubleshoot. On Windows use the real absolute path and quote paths containing spaces. Restart or reload plugins if requested by the host. The marketplace is local until you publish the repository.
+Try `/rstack:rstack` or `/rstack:visual-review` in the session. To keep using the local copy, register its absolute directory in Claude Code with `/plugin marketplace add /absolute/path/to/rstack`, then `/plugin install rstack@rstack-marketplace`. Use `/plugin` to confirm availability and troubleshoot. On Windows use the real absolute path and quote paths containing spaces. Restart or reload plugins if requested by the host.
 
-After a repository is published, replace `OWNER` with the real owner:
+For versions with marketplace support that require two steps, run these commands in Claude Code:
 
 ```text
-/plugin marketplace add OWNER/rstack
+/plugin marketplace add raager09/rstack
 /plugin install rstack@rstack-marketplace
 ```
-
-No hosted listing or repository is implied. To test the plugin without installing use the `--plugin-dir` command above. Native command namespace prevents collisions with `/components`, `/refine`, and other existing skills.
 
 ## Codex — portable skills
 
@@ -40,6 +44,8 @@ Use `--main-only` for just the router; `--scope project --project /path/to/proje
 If you cannot use plugins, `python scripts/install_skills.py --agent claude --main-only --apply` installs the raw main skill to `~/.claude/skills`. Omit `--main-only` for all 14 raw skills. Raw names are not namespaced; any existing names are reported as conflicts. Raw installs lack native subagents. The legacy all-skills ZIP remains available for manual extraction to a temporary directory and selective copy. The standalone ZIP contains just `rstack/` for compatible upload hosts.
 
 ## Other agents
+
+To install just the portable router with the optional Skills CLI, run `npx skills add raager09/rstack --skill rstack`. The tested CLI version (`skills@1.10.1`) requires Node.js 22.20.0 or later. The Python installer above works without Node.js.
 
 Use the portable `skills/rstack` directory (copy it under the host's documented skills directory, with references intact). Native subagents, slash commands, and implicit invocation are host-specific. Do not assume compatibility with an untested host. See [Agent Skills specification](https://agentskills.io/specification).
 
