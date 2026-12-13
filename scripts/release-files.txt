@@ -341,6 +341,7 @@ skills/rstack/references/specimens/register.html
 skills/rstack/references/specimens/repetition.png
 skills/rstack/references/specimens/soundings.html
 skills/rstack/references/specimens/sterile.png
+skills/rstack/references/specimens/studio-light.html
 skills/rstack/references/specimens/typography.png
 skills/rstack/references/taste-template.md
 skills/rstack/references/taste.example.json

@@ -46,3 +46,7 @@ Scroll forward and backward, jump to the end, then enlarge the text or narrow th
 ### Iris
 
 [Open the ribbon](iris.html). The aperture control changes both the radius and the twist of a family of closed curves. Follow the brightest overlap as you move the slider. Compare the outline on desktop and phone. The smaller drawing keeps the same shape with fewer strokes. The canvas repaints on input and resize. The fallback illustrates the open center with repeated ellipses.
+
+### Studio light
+
+[Light a finish](studio-light.html). A tea-canister maker sells one form in three finishes. One fragment shader ray-marches the canister on a ground and lights it with an environment, a key, a fill and a rim. Toggle each light, switch between clipped and filmic output, and skip the sRGB encode to see the most common pipeline mistake. Compare brushed aluminium, matte polymer and glazed stoneware: each finish reads through its highlight, its edge and its ground contact, not its colour. The vector proof loads first and remains when WebGL is unavailable. The study redraws only on input or resize.

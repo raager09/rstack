@@ -242,6 +242,39 @@ class PlatformTests(unittest.TestCase):
             write_review(destination, base/'before/inspection.json', base/'after/inspection.json', diff)
             self.assertIn('before/390-settled.png', destination.read_text())
 
+    def test_studio_light_study(self):
+        try:
+            from playwright.sync_api import sync_playwright
+        except ImportError:
+            self.skipTest('Optional browser integration requires Playwright')
+        study = (ROOT/'skills/rstack/references/specimens/studio-light.html').as_uri()
+        with sync_playwright() as playwright:
+            browser = playwright.chromium.launch()
+            page = browser.new_page(viewport={'width': 390, 'height': 844})
+            page.set_default_timeout(8000)
+            errors = []
+            page.on('pageerror', errors.append)
+            page.goto(study)
+            if page.evaluate("!!document.createElement('canvas').getContext('webgl')"):
+                canvas = page.locator('canvas')
+                self.assertTrue(canvas.is_visible(), 'shader failed to compile or link')
+                lit = canvas.screenshot()
+                page.get_by_label('Environment').uncheck()
+                self.assertNotEqual(canvas.screenshot(), lit)
+            self.assertFalse(errors)
+            fallback = browser.new_page()
+            fallback.add_init_script("""
+                const context = HTMLCanvasElement.prototype.getContext;
+                HTMLCanvasElement.prototype.getContext = function(type, ...args) {
+                    return type === 'webgl' ? null : context.call(this, type, ...args);
+                };
+            """)
+            fallback.goto(study)
+            self.assertTrue(fallback.locator('canvas').is_hidden())
+            self.assertTrue(fallback.locator('svg[role=img]').is_visible())
+            self.assertIn('Vector proof', fallback.locator('#notice').inner_text())
+            browser.close()
+
     def test_entrance_waits_for_render_blocking_stylesheet(self):
         try:
             import playwright
