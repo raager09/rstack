@@ -146,6 +146,19 @@ Includes annotated public links, original illustrative boards, a local motion la
 ## Contributing
 Submit a concrete design problem, the proposed rule or reference, its scope, and before/after evidence where possible. Prefer small, reusable principles over aesthetic mandates. Do not submit private screenshots or unlicensed assets. Run `python scripts/validate.py` and compare relevant evaluation cases with a baseline before claiming improvements.
 
+## Credits
+rstack summarizes, routes to or optionally runs the following work. Summaries are in rstack's own words; it does not copy their text.
+- [Vercel Web Interface Guidelines](https://github.com/vercel-labs/web-interface-guidelines) (MIT): basis of the [interface guidelines pass](skills/rstack/references/interface-guidelines.md).
+- [Emil Kowalski's skills](https://github.com/emilkowalski/skills) (MIT): motion and interaction craft, routed from [companion skills](skills/rstack/references/companion-skills.md).
+- [Modern Web Guidance](https://github.com/GoogleChrome/modern-web-guidance) by the Chrome, Edge, Firefox and MDN teams (Apache-2.0): implementation with modern platform features.
+- [Impeccable](https://github.com/pbakaus/impeccable) (Apache-2.0): independent design critique.
+- [UI SDK](https://github.com/vercel-labs/ui) (Apache-2.0): basis of the conditional [UI SDK adaptation](skills/rstack/references/ui-sdk.md).
+- [extract-design-system](https://github.com/arvindrk/extract-design-system) (MIT): the optional companion for [design system extraction](skills/rstack/references/design-system-extraction.md).
+- [Mobbin](https://mobbin.com): shipped-pattern research, used only when connected and permitted.
+- [Playwright](https://github.com/microsoft/playwright) (Apache-2.0): runs the optional local inspector. It is not bundled.
+
+The sites in the [reference catalog](skills/rstack/references/website-references.json) and the product reference files are linked as study targets, each with notes on what to learn and what not to copy. Their names, designs and trademarks belong to their owners; no affiliation or endorsement is implied. The boards, specimens and other images in this repository are original renders with fictional content.
+
 ## License
 rstack's original source and content are released under the [MIT License](LICENSE). Third-party links, names and referenced assets keep their own terms; do not assume redistribution rights for them.
 
