@@ -28,6 +28,7 @@ studio=(ref/'visual-studio.html').read_text()
 assert all(f'id="{d["id"]}"' in studio for d in diags)
 assert studio.count('class="sample bad"')==12 and studio.count('class="sample good"')==12
 assert len(json.loads((ref/'resource-catalog.json').read_text()))==110
+assert len(json.loads((ref/'research-index.json').read_text()))==len(json.loads((ref/'resource-catalog.json').read_text()))+len(json.loads((ref/'website-references.json').read_text())), 'research index out of step with the catalogs'
 assert len(json.loads((ref/'website-references.json').read_text()))==105
 print('PASS v1.5 profiles, diagnostics, controls, catalogs')
 
