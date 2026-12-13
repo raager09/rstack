@@ -12,6 +12,18 @@
 
 Work with the longest real name, the densest record and a missing value. On a wide timetable, departure and arrival times share columns so readers can compare services vertically. On a phone, put the service and duration on a short heading row and give its departure and arrival the entire next line. Keep both times, units and labels available in reading order. Choose the changeover width by shrinking the actual content until its relationships begin to fail. Check the intermediate width and enlarged text.
 
+## Give type a stable place in a changing picture
+
+Set the longest line against the lightest, darkest and most crowded frames. Mark the live text rectangle and the one feature that must survive a crop. If they overlap, move the focal point, quiet just that part of the image or put the text in normal flow below it. Check intermediate widths with the fallback face. A shadow around every letter rarely fixes a moving high-contrast edge.
+
+In the full skill’s `references/specimens/phase.html`, two live words bracket a rule that contracts with the wave amplitude. The rule takes spare space in a grid. Only its ink scales, so the words hold their positions. At narrow widths the second word moves to the next line and the drawing drops secondary strokes. Try the same title without the rule. Keep it only if the change helps connect the title to the drawing.
+
+### Compose the gap
+
+For a scene behind a headline, draw both the occupied text area and the shape of the empty space. Try a valley for a centered line or an open side for a longer introduction. Keep the brightest edge, the main subject and the action apart at the extremes of movement. An extra line of text can matter more than a hundred pixels of image crop.
+
+Proof the widest **short** screen too. With a centered hero, compare the bottom of the supporting text to the highest position of the moving subject after the image is cropped. If they cross, limit display size by height as well as width, reduce the upper margin or give the scene its own area. Set the phone line break deliberately. Try the same frame with the actual fallback font. Recheck the action after each change.
+
 ## Set a pair at reading size
 
 Proof a display line beside its paragraph and smallest caption. Compare the apparent height of lowercase letters, stroke darkness and rhythm at their intended sizes. If the caption recedes, first adjust its size or weight independently. If two faces compete for the same role, try the body family in both roles once. Keep the pair when the distinction helps a reader identify the voice or level of information. Include an accented name, punctuation and numerals from the actual language and content.

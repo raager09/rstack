@@ -26,6 +26,25 @@ For direct manipulation, update the value immediately and coalesce expensive pai
 
 Measure a burst of inputs with the actual graphic enabled. Separate handler time, time to the next frame callback and visible dropped frames. A short handler alone says little about presentation. Check idle and offscreen work. Cut sampling density or cache a layer before hiding labels or lowering input responsiveness.
 
+## Give motion a vocabulary
+
+- **Easing.**
+  - Use ease-out for anything entering or responding: a fast start and a soft landing.
+  - Use ease-in only for exits that leave the screen.
+  - Use ease-in-out for objects travelling between two resting places.
+
+  The CSS `ease-out` keyword is weak; a curve such as `cubic-bezier(0.22, 1, 0.36, 1)` lands more decisively. Describe springs by duration and bounce. Use no bounce on controls, and a small bounce only for something the user threw or dropped.
+- **Hierarchy.** Give each event one primary motion. Secondary parts follow in short steps, and tertiary parts stay still. Cap a stagger so the last item is not left waiting, roughly 300 ms in total.
+- **Platform features before libraries.**
+  - The View Transitions API carries a shared element between states or pages.
+  - CSS scroll-driven animation (`animation-timeline: view()` or `scroll()`) drives reveals and progress without script.
+
+  Check `document.startViewTransition` in script before a same-document transition; cross-document transitions degrade on their own. For scroll-driven animation, keep the visible resting state as the default and put the animated starting state inside `@supports (animation-timeline: view()) and (prefers-reduced-motion: no-preference)`.
+- **Gesture release.** Project the release velocity to choose the destination, so that a flick completes even before halfway. Rubber-band at the bounds with diminishing displacement instead of a hard stop.
+- **Kinetic type.** Move words or lines, not letters, unless the letterforms are the subject. Keep the reading order, and let the text come to rest quickly in a readable state.
+- **Film.** Plan shot scale down the page, from an establishing view to a medium shot to a close-up. A match cut carries one shape from a section into the next. A rack focus moves attention between two layers through blur and contrast. In a 3D scene, dolly the camera towards the subject instead of zooming the field of view. Use parallax only between layers that really sit at different depths.
+- **Games.** Feedback arrives on the next frame. Big changes get a short anticipation, and impacts get a small overshoot. Reserve flashes and a shake of a few pixels for rare, important events. Applied to every hover, this kind of "juice" becomes noise.
+
 ## Motion engines & interaction craft
 
 - [Motion (formerly Framer Motion)](https://motion.dev): State transitions, layout continuity, springs and gestures. Guardrail: Use CSS for simple transitions; respect reduced motion.

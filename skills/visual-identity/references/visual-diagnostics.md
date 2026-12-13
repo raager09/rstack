@@ -47,7 +47,7 @@ Use these as hypotheses, not blanket bans. Check if the pattern actually conflic
 ## Repetitive sections
 
 - **Symptom:** Every marketing section is the same text-plus-panel or feature-card grid.
-- **Correction:** Select two or three archetypes; vary content width and focal scale according to importance.
+- **Correction:** Give each section the shape its job needs, such as a comparison on a shared axis, one piece of evidence at reading size or a full-bleed pause. Keep the type, colour and rule weight constant. Vary content width and focal scale by importance.
 - **Preserve:** Content order and accessible reading order.
 - **Check:** Sections have distinct purposes but one visual language.
 

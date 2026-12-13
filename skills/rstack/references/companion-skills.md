@@ -2,6 +2,28 @@
 
 Verified public collection index: https://github.com/emilkowalski/skills (consulted December 8, 2026). The entries below are original routing summaries, not copies of the upstream instructions. Install the original skills separately. Their names may differ when installed as namespaced plugins.
 
+## Route by responsibility
+
+rstack owns how the work looks, reads and moves, and whether the render meets the brief. Check which companions the host actually exposes. Installed names vary with plugin namespaces, for example `design:design-critique` or `ecc:motion-patterns`. Then hand work off by responsibility. When a skill requires explicit invocation, suggest the command instead of claiming to call it.
+
+| Responsibility | rstack keeps | Hand to, if installed | Pass or take back |
+|---|---|---|---|
+| Product strategy, positioning, scope, requirements | Only naming a visual blocker | gstack office hours and plan reviews; Matt Pocock's grilling and to-spec; pstack | Use their spec or PRD as discovery input |
+| Implementation planning, architecture, tests, release | Visual acceptance criteria | pstack; gstack engineering review and ship; superpowers planning and TDD | Return criteria and renders to check against |
+| Implementation simplicity | The effect and its minimum fidelity | Ponytail or a similar simplicity reviewer | It may challenge the code path, not remove the signature. See the cheapest-technique table in [visual assets](visual-assets.md). |
+| Independent critique | The brief and the final judgement | Impeccable; a design-critique skill; frontend-design for an alternative concept | Send the brief and screenshots, not the rationale. Weigh each suggestion against the task before applying it. |
+| Interface rules and accessibility | How contrast and focus look | Vercel Web Interface Guidelines; accessibility-review or a11y skills; axe | Apply findings that keep the approved identity |
+| Motion implementation detail | The choreography's role, budget and reduced-motion state | Emil Kowalski's skills; React motion skills; Motion docs | Trigger, states, interruption and timing |
+| Charts and data marks | Whether data is the image carrier, and where it sits | A data-visualization skill | Chart form, marks and palette validation |
+| 3D models and renders | Staging, lighting, material truth, the poster frame | 3D generation such as Meshy, or a Blender pipeline | Models or stills, judged with the lighting steps in [WebGL and 3D motion](webgl-motion.md) |
+| Video and motion graphics | Storyboard, key frames and type | Remotion; Manim | Rendered clips, reviewed frame by frame |
+| Design files | The visual interpretation | Figma MCP | Output treated as a reference to adapt |
+| Shipped-pattern research | Which decision a reference resolves | Mobbin, under the [provider policy](research-providers.md) | Labelled evidence |
+| Copy | Line length, hierarchy and fit | A UX-copy skill, or the user | Final strings to set |
+| Browser QA | Visual inspection | Playwright; a QA skill | Screenshots at the agreed viewports |
+
+When a companion is missing, continue with rstack's own method and say which evidence you used. If two companions offer the same write, such as two learn-taste workflows, give that write one owner.
+
 ## All 21 listed Emil skills
 
 | Skill | Appropriate task | Source |
@@ -31,10 +53,7 @@ Verified public collection index: https://github.com/emilkowalski/skills (consul
 ## Precedence and coordination
 Keep the requested task, approved identity and accessibility constraints in force across handoffs. Apply confirmed preferences only in their recorded context. Use an installed companion when its particular method would resolve an open question.
 
-- For an Impeccable critique, provide the brief, render and protected identity cues. Evaluate each suggestion against the actual task before applying it.
-- For an Emil interaction pass, supply the trigger, initial and interrupted states, and reduced-motion behavior. Use one owner for preference writes when both toolkits provide a learn-taste workflow.
-- For Mobbin, the parent owns the research budget. Reuse an authorized result within the task and follow [provider policy](research-providers.md) when access is missing.
-- Leave product strategy, architecture and release operations with the user's chosen stack. Return the visual decision and its acceptance check. When a companion is unavailable, continue with the local method and identify the evidence actually used.
+For Mobbin, the parent owns the research budget. Reuse an authorized result within the task and follow [provider policy](research-providers.md) when access is missing.
 
 ## Optional external additions
 - Impeccable: https://impeccable.style/ and https://github.com/pbakaus/impeccable — independent critique, layout, accessibility, and anti-pattern detection. Coding-agent installation: `npx impeccable install`. Do not let its aesthetic defaults override the brief.

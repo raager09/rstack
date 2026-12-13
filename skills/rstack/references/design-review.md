@@ -6,6 +6,10 @@ Review the actual render when possible; never claim visual or interaction tests 
 - First glance: can a viewer identify the product and main action without reading every section?
 - One visual thesis: remove elements that compete with the primary focal point. Compare the current design against a calmer variant if it feels busy, or a single stronger focal point if it feels sterile.
 - Repetition: vary hierarchy and composition without inventing a new style in each section. Avoid both undifferentiated monochrome panels and unnecessary dramatic background changes.
+- Kit: list the defaults the render relies on, such as pill navigation, tilted panels, dot grids, numbered circles or glass cards. Trace each one to the subject or remove it.
+- Middle: view the full-page thumbnail. Each section below the opening should have a shape that fits its job, at the same level of ambition as the opening.
+- Material truth: compare any rendered or illustrated object with a photograph of the real material at thumbnail size. Plastic-looking food, chrome-looking organic matter and flat clip-art fail.
+- Reference: place the render beside the strongest reference at the same thumbnail size. Name the one quality the reference has that the render lacks, and fix it or record why not.
 - Typography: verify optical alignment, clipping of ascenders/descenders, readable measure, size hierarchy, contrast, and line breaks at target widths.
 - Authentic content: no fabricated performance numbers, testimonials, logos, prices or feature promises. Technical graphics must distinguish real data from illustration.
 
