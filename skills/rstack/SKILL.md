@@ -33,7 +33,7 @@ For substantial work, identify the decision a reference would help resolve. A lo
 | Motion | [motion](references/motion.md), [MOTION-TASTE](references/MOTION-TASTE.md) |
 | Product patterns | [ux](references/ux.md), [MOBBIN-PRO](references/MOBBIN-PRO.md) if connected |
 | Data and graphic materials | [graphics](references/graphics.md), [visual-assets](references/visual-assets.md) |
-| Review and polish | [design-review](references/design-review.md), [ANTI-PATTERNS](references/ANTI-PATTERNS.md) |
+| Review and polish | [design-review](references/design-review.md), [ANTI-PATTERNS](references/ANTI-PATTERNS.md), [interface guidelines](references/interface-guidelines.md) |
 | Companion tools | [companion-skills](references/companion-skills.md), [handoff](references/handoff.md) |
 
 Catalogs: [resources](references/resource-catalog.json), [product reference index](references/product-index.md) (read only the relevant category; full [JSON catalog](references/website-references.json)). Optional original [visual studies](references/boards/README.md), [motion lab](references/motion-lab.html). Never treat these as mandatory templates. The original [visual studio](references/visual-studio.html) contains 12 annotated before/after pairs and 18 aesthetic lenses, plus a direction-config export. Use its matching study, not the whole gallery, for a concrete example. Use the [local specimens](references/specimens/README.md) for executable studies or PNG comparisons when rendering is unavailable.

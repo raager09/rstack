@@ -283,6 +283,7 @@ skills/rstack/references/feedback-template.md
 skills/rstack/references/graphics.md
 skills/rstack/references/handoff.md
 skills/rstack/references/infrastructure.md
+skills/rstack/references/interface-guidelines.md
 skills/rstack/references/motion-lab.html
 skills/rstack/references/motion.md
 skills/rstack/references/open-source.md
@@ -481,6 +482,7 @@ skills/visual-review/references/agent-coordination.md
 skills/visual-review/references/design-modes.md
 skills/visual-review/references/design-review.md
 skills/visual-review/references/handoff.md
+skills/visual-review/references/interface-guidelines.md
 skills/visual-review/references/project-design-system.md
 skills/visual-review/references/project-state.md
 skills/visual-review/references/rstack.config.example.json

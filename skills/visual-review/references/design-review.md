@@ -14,6 +14,7 @@ Review the actual render when possible; never claim visual or interaction tests 
 - For apps: empty, loading, partial failure, error, success, long strings, very large counts, narrow screen, rapid clicks, escape/dismiss and focus restoration.
 - Animation: evaluate the intended role of motion, including feedback, continuity or expressive identity. Test interruption, repeated input, reduced motion and layout stability. Keep frequent actions responsive.
 - Inspect desktop and mobile renders (e.g. 1440, 768, 390 CSS px, not mandatory if other targets apply). Run automated accessibility checks when available and manually verify meaningful interactions.
+- Before release, run the [interface guidelines pass](interface-guidelines.md) on the markup and render.
 
 ## Refinement
 For an audit, report up to three consequential findings and stop. When refinement is requested, correct the authorized issues and inspect the revised render. Separate factual findings from subjective taste. Keep approved content, functionality and identity intact. Do not generate arbitrary design scores. For marketing pages, prioritize clarity of offer, trust and pricing over decorative polish.

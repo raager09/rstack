@@ -40,6 +40,7 @@ Keep the requested task, approved identity and accessibility constraints in forc
 - Impeccable: https://impeccable.style/ and https://github.com/pbakaus/impeccable — independent critique, layout, accessibility, and anti-pattern detection. Coding-agent installation: `npx impeccable install`. Do not let its aesthetic defaults override the brief.
 - Anthropic frontend-design: https://github.com/anthropics/claude-plugins-official/tree/main/plugins/frontend-design — alternative art direction when the first concept is generic.
 - Taste Skill: https://github.com/Leonxlnx/taste-skill — optional exploration; do not apply preset palettes or layouts against an approved brand. Follow upstream setup for its scripts.
+- Vercel Web Interface Guidelines: https://github.com/vercel-labs/web-interface-guidelines — rule-by-rule review of UI code for accessibility, focus, forms, motion, type, performance and copy. Coding-agent installation: `npx skills@latest add vercel-labs/web-interface-guidelines`. The local [interface guidelines pass](interface-guidelines.md) summarizes it for rendered pages.
 - Playwright: https://playwright.dev/ — browser QA for implementations.
 - axe-core: https://github.com/dequelabs/axe-core — automated accessibility checks; not a replacement for manual review.
 - Mobbin: https://mobbin.com/mcp — specific screen/flow research if connected and permitted.
