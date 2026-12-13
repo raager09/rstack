@@ -9,7 +9,7 @@ metadata:
 Start with the content the audience needs to notice, read or act on. Preserve the product’s intended functionality and approved identity.
 
 ## 1. Classify and constrain
-Use the visual portion of a mixed request and leave unrelated work to its existing workflow. For a local visual edit, inspect the affected component, follow its surrounding type and spacing, and verify the changed state. For a review, inspect the supplied render and return findings. For a new visual identity, explore distinct compositions before committing to a direction. Use the [design modes](references/design-modes.md) when the scope is ambiguous. Audit, research and extraction leave existing project files untouched.
+Use the visual portion of a mixed request and leave unrelated work to its existing workflow. For a local visual edit, inspect the affected component, follow its surrounding type and spacing, and verify the changed state. For a review, inspect the supplied render and return findings. For a new visual identity, explore distinct compositions before committing to a direction. Before a substantial new design, original identity or major redesign, run [design discovery](references/design-discovery.md): ask the few consequential visual questions the project files leave open and turn the answers into a brief. Skip it when the user asks, when the direction is already specified or delegated, and for small edits. Use the [design modes](references/design-modes.md) when the scope is ambiguous. Audit, research and extraction leave existing project files untouched.
 
 Follow the approved [project design system](references/project-design-system.md) and any explicit direction in `rstack.config.json`. Apply only matching, confirmed [preferences](references/scoped-preferences.md). Ask before writing project state.
 
@@ -18,13 +18,14 @@ For substantial work, identify the decision a reference would help resolve. A lo
 
 | Need | Read |
 |---|---|
+| Discovery questions, creative brief | [design discovery](references/design-discovery.md), [examples](references/design-discovery-examples.md) |
 | Project continuity, design system, taste | [project design system](references/project-design-system.md), [scoped preferences](references/scoped-preferences.md) |
 | Visual diagnosis, blandness, overdesign | [visual reasoning](references/visual-reasoning.md), [diagnostics](references/visual-diagnostics.md) |
 | Aesthetic exploration / style choice | [aesthetic profiles](references/aesthetic-profiles.md), [visual direction](references/visual-direction.md) |
 | Screenshot capture and comparison | [screenshot refinement](references/screenshot-refinement.md) |
 | Reference discovery and moodboards | [visual-research](references/visual-research.md) |
 | Measured design tokens / reference analysis | [design-system-extraction](references/design-system-extraction.md) |
-| Art direction, identity, typography | [art-direction](references/art-direction.md), [visual-assets](references/visual-assets.md), [visual grammar](references/visual-grammar.md) |
+| Art direction, identity, typography | [decision policy](references/decision-policy.md), [art-direction](references/art-direction.md), [visual-assets](references/visual-assets.md), [visual grammar](references/visual-grammar.md) |
 | Marketing / SaaS | [saas](references/saas.md) |
 | Open-source / developer applications | [open-source](references/open-source.md) |
 | Infrastructure | [infrastructure](references/infrastructure.md) |

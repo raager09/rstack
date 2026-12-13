@@ -3,6 +3,7 @@
 Review the actual render when possible; never claim visual or interaction tests that did not run. Choose checks proportionate to the task.
 
 ## Art direction
+- Brief: when a creative brief exists, check the render against its confirmed decisions and acceptance criteria first. Point out assumed decisions that are now visible so the user can change them cheaply.
 - First glance: can a viewer identify the product and main action without reading every section?
 - One visual thesis: remove elements that compete with the primary focal point. Compare the current design against a calmer variant if it feels busy, or a single stronger focal point if it feels sterile.
 - Repetition: vary hierarchy and composition without inventing a new style in each section. Avoid both undifferentiated monochrome panels and unnecessary dramatic background changes.

@@ -275,6 +275,8 @@ skills/rstack/references/boards/saas.png
 skills/rstack/references/companion-skills.md
 skills/rstack/references/components.md
 skills/rstack/references/decision-policy.md
+skills/rstack/references/design-discovery-examples.md
+skills/rstack/references/design-discovery.md
 skills/rstack/references/design-modes.md
 skills/rstack/references/design-review.md
 skills/rstack/references/design-system-extraction.md

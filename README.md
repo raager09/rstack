@@ -61,6 +61,8 @@ Plugin commands are namespaced (e.g. `/rstack:art-direct`). The table below list
 - `Use rstack to compare these screenshots and fix the largest visual issues.`
 - `Make this design less busy, but preserve its identity.`
 
+Before a substantial new design, original identity or major redesign, rstack runs design discovery. It reads the project's files, asks three to five visual questions they leave open, and works from the resulting brief. Answer in your own words, say "you decide", say "just build it" to skip, or say "go deep" for more rounds. Small edits and fully specified tasks skip it.
+
 rstack selects relevant reference modules, develops a visual thesis, executes the visual task, and reviews the rendered result where possible. It does not force a particular aesthetic or automatically install dependencies.
 
 ## Project continuity (v1.6)
