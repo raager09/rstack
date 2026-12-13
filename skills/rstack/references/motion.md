@@ -38,6 +38,7 @@ Measure a burst of inputs with the actual graphic enabled. Separate handler time
 - **Platform features before libraries.**
   - The View Transitions API carries a shared element between states or pages.
   - CSS scroll-driven animation (`animation-timeline: view()` or `scroll()`) drives reveals and progress without script.
+  - When Modern Web Guidance is installed, retrieve its guide for the feature before writing it.
 
   Check `document.startViewTransition` in script before a same-document transition; cross-document transitions degrade on their own. For scroll-driven animation, keep the visible resting state as the default and put the animated starting state inside `@supports (animation-timeline: view()) and (prefers-reduced-motion: no-preference)`.
 - **Gesture release.** Project the release velocity to choose the destination, so that a flick completes even before halfway. Rubber-band at the bounds with diminishing displacement instead of a hard stop.
