@@ -146,6 +146,17 @@ Includes annotated public links, original illustrative boards, a local motion la
 ## Contributing
 Submit a concrete design problem, the proposed rule or reference, its scope, and before/after evidence where possible. Prefer small, reusable principles over aesthetic mandates. Do not submit private screenshots or unlicensed assets. Run `python scripts/validate.py` and compare relevant evaluation cases with a baseline before claiming improvements.
 
+## Credits
+rstack summarizes and routes to the following work in its own words. It does not copy their text.
+- [Vercel Web Interface Guidelines](https://github.com/vercel-labs/web-interface-guidelines) (MIT): basis of the [interface guidelines pass](skills/rstack/references/interface-guidelines.md).
+- [Emil Kowalski's skills](https://github.com/emilkowalski/skills) (MIT): motion and interaction craft, routed from [companion skills](skills/rstack/references/companion-skills.md).
+- [Modern Web Guidance](https://github.com/GoogleChrome/modern-web-guidance) by the Chrome, Edge, Firefox and MDN teams (Apache-2.0): implementation with modern platform features.
+- [Impeccable](https://github.com/pbakaus/impeccable) (Apache-2.0): independent design critique.
+- [Mobbin](https://mobbin.com): shipped-pattern research, used only when connected and permitted.
+- [Playwright](https://playwright.dev) (Apache-2.0): the optional local inspector. It is not bundled.
+
+The sites in the [reference catalog](skills/rstack/references/website-references.json) and the product reference files are linked as study targets, each with notes on what to learn and what not to copy. Their names, designs and trademarks belong to their owners; no affiliation or endorsement is implied. The boards, specimens and other images in this repository are original renders with fictional content.
+
 ## License
 rstack's original source and content are released under the [MIT License](LICENSE). Third-party links, names and referenced assets keep their own terms; do not assume redistribution rights for them.
 
