@@ -17,7 +17,7 @@ class ResearchTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,'generic words'): r.search(rows,query='website design')
         self.assertTrue(r.search(rows,kind='product'))
     def test_catalog(self):
-        self.assertEqual(len(rows),214);self.assertEqual(len({x['id'] for x in rows}),214)
+        self.assertEqual(len(rows),215);self.assertEqual(len({x['id'] for x in rows}),215)
         self.assertTrue(all(x['evidence']=='catalog-note' for x in rows))
     def test_exact(self):self.assertEqual(r.search(rows,'Mullvad',kind='product')[0]['name'],'Mullvad')
     def test_music(self):

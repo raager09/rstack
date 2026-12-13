@@ -609,6 +609,13 @@
     "caution": "Pin version, locally publish CSS; do not force dependency."
   },
   {
+    "category": "Component foundations",
+    "name": "chatcn",
+    "url": "https://chatcn.dev/",
+    "use": "Chat, agent and generative-UI components with designed streaming, tool-call, approval, rate-limit and failure states",
+    "caution": "Study its state coverage and restyle to the brief instead of adopting its effects. Most components are paid (Pro). Its license permits use in end products, free tier or Pro, but it is not open source: never redistribute it as a kit."
+  },
+  {
     "category": "Motion",
     "name": "Keyframery",
     "url": "https://keyframery.com/",

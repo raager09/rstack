@@ -120,7 +120,7 @@ python skills/rstack/scripts/research.py "privacy account" --kind product --limi
 python skills/rstack/scripts/research.py "music player desktop" --profile immersive-media
 ```
 
-All 214 original catalog entries are preserved; a separate index adds editorial tags and explainable search. No internet or paid account is required. The [provider policy](skills/rstack/references/research-providers.md) specifies optional live Mobbin and public research, per-task budgets, permissions and fallback. [Mobbin setup](skills/rstack/references/MOBBIN-PRO.md) uses the official plugin with the user's own account; no provider installation or API calls happen automatically through rstack's scripts. Mobbin is live-only: no caching, exporting, indexing or benchmarking its results. Saved collections are opt-in, read-only unless explicitly authorized.
+All 215 catalog entries are preserved; a separate index adds editorial tags and explainable search. No internet or paid account is required. The [provider policy](skills/rstack/references/research-providers.md) specifies optional live Mobbin and public research, per-task budgets, permissions and fallback. [Mobbin setup](skills/rstack/references/MOBBIN-PRO.md) uses the official plugin with the user's own account; no provider installation or API calls happen automatically through rstack's scripts. Mobbin is live-only: no caching, exporting, indexing or benchmarking its results. Saved collections are opt-in, read-only unless explicitly authorized.
 
 The [research evidence workflow](skills/rstack/references/research-evidence.md) separates actual observations from catalog notes and offers a text/link annotation board for permitted original/public notes. Example: [sample board](skills/rstack/references/research-board.example.html).
 
@@ -131,7 +131,7 @@ python skills/rstack/scripts/research_board.py skills/rstack/references/research
 The board helper refuses existing output paths and known Mobbin links; it cannot determine all third-party rights. It never fetches remote images. The user must review permissions. The new optional `research` config is backwards compatible; use `project_state.py check` to validate. Host-specific live tool discovery remains an agent workflow, not an independent MCP client.
 
 ## Visual research and token extraction
-Includes 109 annotated resources and 105 product references across 17 categories. See the [product index](skills/rstack/references/product-index.md). Use the [visual research guide](skills/rstack/references/visual-research.md) to choose between galleries, branding case studies, moodboards and real product patterns. The optional [extract-design-system workflow](skills/rstack/references/design-system-extraction.md) supports measured reference tokens without making the external CLI a required dependency.
+Includes 110 annotated resources and 105 product references across 17 categories. See the [product index](skills/rstack/references/product-index.md). Use the [visual research guide](skills/rstack/references/visual-research.md) to choose between galleries, branding case studies, moodboards and real product patterns. The optional [extract-design-system workflow](skills/rstack/references/design-system-extraction.md) supports measured reference tokens without making the external CLI a required dependency.
 
 ## Scope
 | rstack owns | Other workflows own |
