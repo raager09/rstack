@@ -16,6 +16,7 @@ Use a small relevant selection, not every source. External sources are links and
 - [ReUI](https://reui.io): Application components and data views. Guardrail: Avoid inconsistent component variants.
 - [Headless UI](https://headlessui.com): Unstyled disclosure and form controls. Guardrail: Keep token choices consistent.
 - [TanStack Table](https://tanstack.com/table): Dense tables, filters and sorting. Guardrail: Design actual empty and error states.
+- [chatcn](https://chatcn.dev/): Chat, agent and generative-UI components with a designed state for streaming, tool calls, approvals, rate limits and failures. Guardrail: Study its state coverage and restyle to the brief; do not adopt its effects as the identity. Most components are paid, and its license forbids redistributing it as a kit.
 
 ## Crafted components & motion
 

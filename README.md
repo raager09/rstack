@@ -131,7 +131,7 @@ python skills/rstack/scripts/research_board.py skills/rstack/references/research
 The board helper refuses existing output paths and known Mobbin links; it cannot determine all third-party rights. It never fetches remote images. The user must review permissions. The new optional `research` config is backwards compatible; use `project_state.py check` to validate. Host-specific live tool discovery remains an agent workflow, not an independent MCP client.
 
 ## Visual research and token extraction
-Includes 109 annotated resources and 105 product references across 17 categories. See the [product index](skills/rstack/references/product-index.md). Use the [visual research guide](skills/rstack/references/visual-research.md) to choose between galleries, branding case studies, moodboards and real product patterns. The optional [extract-design-system workflow](skills/rstack/references/design-system-extraction.md) supports measured reference tokens without making the external CLI a required dependency.
+Includes 110 annotated resources and 105 product references across 17 categories. See the [product index](skills/rstack/references/product-index.md). Use the [visual research guide](skills/rstack/references/visual-research.md) to choose between galleries, branding case studies, moodboards and real product patterns. The optional [extract-design-system workflow](skills/rstack/references/design-system-extraction.md) supports measured reference tokens without making the external CLI a required dependency.
 
 ## Scope
 | rstack owns | Other workflows own |
