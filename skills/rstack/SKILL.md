@@ -30,7 +30,7 @@ For substantial work, identify the decision a reference would help resolve. A lo
 | Infrastructure | [infrastructure](references/infrastructure.md) |
 | Privacy / indie web services | [privacy](references/privacy.md) |
 | Component appearance | [components](references/components.md), [ui-sdk](references/ui-sdk.md) if relevant |
-| Motion | [motion](references/motion.md), [MOTION-TASTE](references/MOTION-TASTE.md) |
+| Motion | [motion](references/motion.md), [MOTION-TASTE](references/MOTION-TASTE.md), [WebGL and 3D motion](references/webgl-motion.md) |
 | Product patterns | [ux](references/ux.md), [MOBBIN-PRO](references/MOBBIN-PRO.md) if connected |
 | Data and graphic materials | [graphics](references/graphics.md), [visual-assets](references/visual-assets.md) |
 | Review and polish | [design-review](references/design-review.md), [ANTI-PATTERNS](references/ANTI-PATTERNS.md), [interface guidelines](references/interface-guidelines.md) |

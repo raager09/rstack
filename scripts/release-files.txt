@@ -356,6 +356,7 @@ skills/rstack/references/visual-grammar.md
 skills/rstack/references/visual-reasoning.md
 skills/rstack/references/visual-research.md
 skills/rstack/references/visual-studio.html
+skills/rstack/references/webgl-motion.md
 skills/rstack/references/website-references.json
 skills/rstack/scripts/project_state.py
 skills/rstack/scripts/research.py
@@ -408,6 +409,7 @@ skills/visual-identity/references/visual-direction.md
 skills/visual-identity/references/visual-grammar.md
 skills/visual-identity/references/visual-reasoning.md
 skills/visual-identity/references/visual-studio.html
+skills/visual-identity/references/webgl-motion.md
 skills/visual-parity/SKILL.md
 skills/visual-parity/references/DESIGN.template.md
 skills/visual-parity/references/agent-coordination.md
