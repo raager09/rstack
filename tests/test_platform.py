@@ -221,3 +221,31 @@ class PlatformTests(unittest.TestCase):
             self.assertIn('Georgia', text['styles']['fontFamily'])
             self.assertEqual(entrance['measured']['overflow'], 0)
 
+    def test_full_page_capture_keeps_finished_entrance_animations(self):
+        try:
+            from playwright.sync_api import sync_playwright
+        except ImportError:
+            self.skipTest('Optional browser integration requires Playwright')
+        with tempfile.TemporaryDirectory() as folder:
+            base = Path(folder)
+            (base/'index.html').write_text('<!doctype html><style>body{margin:0}#card{width:300px;height:300px;'
+                'background:#f00;animation:in .3s .1s both}@keyframes in{from{opacity:0}to{opacity:1}}</style>'
+                '<div id="card"></div><div style="height:2000px"></div><script>addEventListener("resize",()=>{'
+                'card.style.animation="none";card.offsetWidth;card.style.animation=""})</script>')
+            server = http.server.ThreadingHTTPServer(('127.0.0.1',0),
+                functools.partial(http.server.SimpleHTTPRequestHandler, directory=folder))
+            threading.Thread(target=server.serve_forever, daemon=True).start()
+            self.addCleanup(server.server_close)
+            self.addCleanup(server.shutdown)
+            subprocess.run([sys.executable,str(ROOT/'rstack'),'inspect',f'http://127.0.0.1:{server.server_port}/',
+                '--widths','390','--out',str(base/'out'),'--motion','no-preference'],check=True)
+            settled = next(v for v in load_record(base/'out/inspection.json')['observations'] if v['state']=='settled')
+            with sync_playwright() as pw:
+                browser = pw.chromium.launch()
+                page = browser.new_page()
+                page.goto((base/'out'/settled['full_screenshot']).as_uri())
+                red = page.evaluate('''() => { const i = document.images[0], c = document.createElement('canvas');
+                    c.width = i.naturalWidth; c.height = i.naturalHeight; const x = c.getContext('2d'); x.drawImage(i, 0, 0);
+                    return Array.from(x.getImageData(150, 150, 1, 1).data.slice(0, 3)); }''')
+                browser.close()
+            self.assertEqual(red, [255, 0, 0])

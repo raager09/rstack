@@ -140,7 +140,10 @@ def capture(args):
                         extra = {}
                         if state == 'settled' and page.evaluate('document.documentElement.scrollHeight') <= 16000:
                             extra['full_screenshot'] = f'{width}-settled-full.png'
+                            # Full-page capture resizes the viewport, which can restart entrance animations.
+                            settle = page.add_style_tag(content='*,*::before,*::after{animation-duration:0s!important;animation-delay:0s!important}')
                             page.screenshot(path=str(args.out/extra['full_screenshot']), full_page=True, timeout=15000)
+                            settle.evaluate('node => node.remove()')
                         record['observations'].append(dict(width=width, height=900, state=state,
                             motion=args.motion, mobile=width <= 480, touch=width <= 768, scale=1,
                             screenshot=image, elapsed_ms=round(page.evaluate('performance.now()')), blocked_requests=blocked,
