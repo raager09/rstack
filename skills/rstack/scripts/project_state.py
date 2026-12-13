@@ -126,10 +126,14 @@ def resolve(project, personal, context):
     return {'selected':selected,'conflicts':conflicts,'note':'Candidates only: apply approved DESIGN.md and task constraints first; interpret exceptions manually.'}
 
 
-def no_symlinks(path):
+def no_symlinks(path, root=None):
+    """Refuse links from path up to the resolved root; without root, check the leaf only."""
     path=path.absolute()
+    if root is not None: root=root.absolute()
     for p in [path,*path.parents]:
+        if p==root: break
         require(not p.is_symlink(),f'symlink refused: {p}')
+        if root is None: break
     return path
 
 
@@ -141,8 +145,8 @@ def unique_keys(pairs):
     return obj
 
 
-def load_json(path, validator, required=False):
-    no_symlinks(path)
+def load_json(path, validator, required=False, root=None):
+    no_symlinks(path, root)
     if not path.exists():
         require(not required,f'file not found: {path}')
         return None
@@ -159,7 +163,7 @@ def init(root, apply=False):
     p=paths(root)
     existing=[]
     for f in p.values():
-        no_symlinks(f)
+        no_symlinks(f, root)
         if f.exists(): existing.append(str(f))
     require(not existing,'init refuses existing targets: '+', '.join(existing))
     if p['taste'].parent.exists():
@@ -167,15 +171,22 @@ def init(root, apply=False):
     if not apply: return {'mode':'preview','would_create':[str(f) for f in p.values()],'written':[]}
     payloads={'design':(REF/'DESIGN.template.md').read_text(encoding='utf-8'), 'config':json.dumps({'schema_version':1,'dimensions':{}},indent=2)+'\n','taste':json.dumps({'schema_version':1,'preferences':[]},indent=2)+'\n'}
     written=[]
+    made_directory = False
     try:
-        p['taste'].parent.mkdir(exist_ok=True)
+        if not p['taste'].parent.exists():
+            p['taste'].parent.mkdir()
+            made_directory = True
         for key,f in p.items():
-            no_symlinks(f)
+            no_symlinks(f, root)
             with f.open('x',encoding='utf-8') as out:
                 written.append(str(f))
                 out.write(payloads[key])
-    except OSError as e:
-        raise ValueError(f'init interrupted; files created or opened: {written}; {e}') from e
+    except (OSError, ValueError):
+        for created in reversed(written):
+            Path(created).unlink(missing_ok=True)
+        if made_directory and not any(p['taste'].parent.iterdir()):
+            p['taste'].parent.rmdir()
+        raise
     return {'mode':'applied','written':written}
 
 
@@ -191,16 +202,19 @@ def main(argv=None):
     subs.add_parser('init').add_argument('--apply',action='store_true')
     args=parser.parse_args(argv)
     try:
-        root=no_symlinks(args.root)
+        root=args.root.resolve()
         require(root.is_dir(),'root must be an existing directory')
         if args.command=='init': result=init(root,args.apply)
         else:
             p=paths(root)
-            no_symlinks(p['design'])
+            no_symlinks(p['design'], root)
             require(not p['design'].exists() or p['design'].is_file(),'DESIGN.md must be a file')
-            config=load_json(p['config'],validate_config)
-            taste=load_json(p['taste'],validate_taste)
-            personal=load_json(args.personal_file.expanduser(),validate_taste,True) if args.personal_file else None
+            config=load_json(p['config'],validate_config,root=root)
+            taste=load_json(p['taste'],validate_taste,root=root)
+            personal=None
+            if args.personal_file:
+                chosen=args.personal_file.expanduser().absolute()
+                personal=load_json(chosen.parent.resolve()/chosen.name,validate_taste,True)
             result={'paths':{k:{'path':str(v),'present':v.exists()} for k,v in p.items()},'config':config,'project_record_count':len(taste['preferences']) if taste else 0,'personal_record_count':len(personal['preferences']) if personal else 0,'personal_lookup':bool(args.personal_file),'design_markdown_interpreted':False}
             if args.command=='resolve':
                 context={k:getattr(args,k) for k in SCOPE if getattr(args,k) is not None}

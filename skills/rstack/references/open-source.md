@@ -1,51 +1,7 @@
-# Crafted utility
+# Art direction for open-source projects
 
-**Core references:** Ghostty + Zed + Penpot
+Determine what a visitor came to do. A first-time visitor may need to see the tool working before downloading it. A returning contributor may need a release or documentation immediately. Build the first viewport around the primary task and give the other audience a visible path.
 
-**Direction:** Project personality grounded in its function; transparent, community-friendly and usable.
+Let the project supply the visual material. An editor can show a real editing session, a creative tool can lead with an original artifact, and a library can show a legible working example. Check whether the example stays recognizable when cropped for mobile. Keep commands selectable and distinguish prerequisites from the command the reader should run.
 
-**Structure:** Homepage: describe tool, show it working, offer install/download, docs and source link; surface license, platform support and release information when verified. App: function-first, direct feedback, useful defaults, discoverable shortcuts.
-
-**Visual system:** Native-feeling controls, pragmatic typography, compact UI. Monospace for code, versions and commands, not all prose.
-
-## Reference notes
-
-### [Ghostty](https://ghostty.org/)
-- Study: Brand identity drawn from the terminal itself.
-- Apply to: CLI tools, download pages and project identity.
-- Avoid: Do not use ASCII art if it has no relationship to the product.
-
-### [Zed](https://zed.dev/)
-- Study: Editor-focused product storytelling and developer ergonomics.
-- Apply to: Developer tool landing pages, editor and keyboard workflows.
-- Avoid: Avoid inventing benchmark numbers or implying unsupported speed claims.
-
-### [Immich](https://immich.app/)
-- Study: Immediate explanation of a self-hosted product with visible demo access.
-- Apply to: Install instructions, demo links and product screenshots.
-- Avoid: Do not reuse its brand or make self-hosting an afterthought.
-
-### [Penpot](https://penpot.app/)
-- Study: Friendly color and expressive typography without losing functional clarity.
-- Apply to: Creative applications, download and self-host pathways.
-- Avoid: Avoid applying bright brand accents to every interface element.
-
-### [Twenty](https://twenty.com/)
-- Study: Structured modern business UI in an open-source product.
-- Apply to: Tables, sidebars, records and settings screens.
-- Avoid: Prioritize actual data workflows over decorative cards.
-
-### [Excalidraw](https://excalidraw.com/)
-- Study: A memorable, domain-specific visual language and direct manipulation.
-- Apply to: Canvas apps, lightweight toolbars, empty states.
-- Avoid: Do not apply hand-drawn styling to unrelated developer tools.
-
-### [Coolify](https://coolify.io/)
-- Study: Self-hosted deployment paths and visible technical capabilities.
-- Apply to: Server management, deployments and install guidance.
-- Avoid: Do not bury requirements or maintenance tasks.
-
-### [Godot](https://godotengine.org/)
-- Study: Community-forward identity, clear download and documentation paths.
-- Apply to: Project sites, releases, contributors and community.
-- Avoid: Do not bury the primary download behind marketing copy.
+Match control density and type to the surface. Verify platform support, release details and license statements against the actual project before displaying them. The [open-source product references](products-open-source.md) cover download pages, project identity and interface treatments.

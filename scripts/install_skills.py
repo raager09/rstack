@@ -4,6 +4,7 @@ import argparse
 import json
 import re
 import shutil
+import tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -45,18 +46,28 @@ def apply(agent, rows):
     for src, _ in rows:
         if src.is_symlink() or any(p.is_symlink() for p in src.rglob('*')):
             raise ValueError('Source contains symlink: ' + str(src))
+    if not rows:
+        return []
+    parent = rows[0][1].parent
+    parent.mkdir(parents=True, exist_ok=True)
     completed = []
-    for src, target in rows:
-        target.parent.mkdir(parents=True, exist_ok=True)
-        try:
-            # copytree refuses an existing target, including a race after preflight.
-            shutil.copytree(src, target, ignore=shutil.ignore_patterns('__pycache__', '*.pyc'))
+    with tempfile.TemporaryDirectory(prefix='.rstack-install-', dir=parent) as scratch:
+        for src, target in rows:
+            staged = Path(scratch)/target.name
+            shutil.copytree(src, staged, ignore=shutil.ignore_patterns('__pycache__', '*.pyc'))
             if agent == 'codex':
-                adapt_codex(target, src.name)
-        except (OSError, ValueError) as e:
-            raise RuntimeError(f'Installation stopped at {target}: {e}. Completed: {completed}. Inspect any partial target manually.') from e
-        completed.append(str(target))
-    return completed
+                adapt_codex(staged, src.name)
+        try:
+            for _, target in rows:
+                target.mkdir()
+                completed.append(target)
+                for child in (Path(scratch)/target.name).iterdir():
+                    child.rename(target/child.name)
+        except OSError:
+            for target in reversed(completed):
+                shutil.rmtree(target)
+            raise
+    return [str(target) for target in completed]
 
 
 def main():

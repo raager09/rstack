@@ -1,5 +1,7 @@
 # Design system extraction
 
+For a saved repository inspection, run `./rstack extract PATH/inspection.json` from the rstack checkout. The result preserves sampled CSS, rendered fonts where available, and root custom properties per viewport and state. Token frequency describes the sampled elements. Verify a proposed role such as “accent” against the screenshots and selectors where the color appears. Standalone skill installations can use the host browser or a supplied screenshot.
+
 Optional companion: [arvindrk/extract-design-system](https://github.com/arvindrk/extract-design-system). Official documentation reviewed 2026-12-10. Install separately with user authorization:
 
 ```sh

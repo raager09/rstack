@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Through a pinhole · scroll study</title>
+<style>
+  * { box-sizing: border-box }
+  body { margin: 0; color: #18382f; background: #faf6e8; font: 1rem/1.55 system-ui, sans-serif }
+  main { max-width: 66rem; margin: auto; padding: 2rem clamp(1rem,4vw,3rem) }
+  h1 { margin: 0; font: normal clamp(2.5rem,7vw,5rem)/1.1 Georgia,serif }
+  header p { max-width: 50ch }
+  .essay { display: grid; grid-template-columns: 3fr 2fr; gap: 2rem; align-items: start }
+  figure { margin: 0; position: sticky; top: 2rem }
+  svg { display: block; width: 100%; background: #e6ebd9 }
+  svg text { fill: #18382f; font: bold 12px system-ui,sans-serif }
+  .locator { fill: none; stroke: #965530; stroke-width: 2; stroke-dasharray: 3 3 }
+  .enhanced .locator { opacity: 0 }
+  .enhanced .locator.current { opacity: 1 }
+  figcaption { margin-top: .5rem }
+  article { padding: 1rem 0; border-top: 1px solid; min-height: 55vh }
+  article h2 { font: normal 1.65rem Georgia,serif }
+  @media (max-width: 46rem), (max-height: 30rem), (prefers-reduced-motion: reduce), print {
+    .essay { display: block } figure { position: static; margin-bottom: 1.5rem }
+    article { min-height: 0 } .enhanced .locator { opacity: 1 }
+  }
+</style>
+<main>
+  <header>
+    <h1>Through a pinhole</h1>
+    <p>Follow two idealized light rays from an object to the back of a simple camera.</p>
+  </header>
+  <div class="essay">
+    <figure>
+      <svg viewBox="0 0 400 220" role="img" aria-label="Two rays from opposite ends of an upright arrow cross at the aperture. The tip projects below the base on the screen.">
+        <path d="M193 100V42h159v136H193v-58" fill="none" stroke="#244b40" stroke-width="5"/>
+        <path d="M45 150V70m-8 13 8-13 8 13" fill="none" stroke="#244b40" stroke-width="5"/>
+        <path d="M45 70 341 150" fill="none" stroke="#965530" stroke-width="2"/>
+        <path d="M45 150 341 70" fill="none" stroke="#244b40" stroke-width="2" stroke-dasharray="6 4"/>
+        <path d="M341 70v80m-7-13 7 13 7-13" fill="none" stroke="#244b40" stroke-width="4"/>
+        <circle class="locator" cx="45" cy="70" r="17"/>
+        <circle class="locator" cx="193" cy="110" r="15"/>
+        <circle class="locator" cx="341" cy="150" r="17"/>
+        <text x="20" y="193">1 · Object</text>
+        <text x="159" y="193">2 · Pinhole</text>
+        <text x="300" y="193">3 · Image</text>
+      </svg>
+      <figcaption>The solid ray starts at the arrow tip. The dashed ray starts at its base.</figcaption>
+    </figure>
+    <div>
+      <article><h2>1. Choose two points</h2><p>The arrow has a tip and a base. Trace the solid ray from the tip; its slope runs downward toward the opening.</p></article>
+      <article><h2>2. Hold the opening still</h2><p>Both paths pass through the same pinhole. From there each ray continues along its own straight line.</p></article>
+      <article><h2>3. Read the projection</h2><p>On the screen, the solid ray lands below the dashed one. The projected arrow points down.</p></article>
+    </div>
+  </div>
+</main>
+<script>
+  const mode = matchMedia('(min-width: 46.01rem) and (min-height: 30.01rem) and (prefers-reduced-motion: no-preference)');
+  const stages = [...document.querySelectorAll('article')];
+  const locators = [...document.querySelectorAll('.locator')];
+  const figure = document.querySelector('figure');
+  let pending = false;
+  function update() {
+    pending = false;
+    figure.classList.toggle('enhanced', mode.matches);
+    if (!mode.matches) return;
+    const guide = innerHeight * .45;
+    let active = 0;
+    stages.forEach((stage, i) => { if (stage.getBoundingClientRect().top <= guide) active = i; });
+    if (scrollY + innerHeight >= document.documentElement.scrollHeight - 1) active = stages.length - 1;
+    locators.forEach((mark, i) => mark.classList.toggle('current', i === active));
+  }
+  function schedule() {
+    if (!pending) {
+      pending = true;
+      requestAnimationFrame(update);
+    }
+  }
+  addEventListener('scroll', schedule, {passive: true});
+  addEventListener('resize', schedule);
+  mode.addEventListener('change', schedule);
+  update();
+</script>
+</html>

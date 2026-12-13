@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Iris · A drawing instrument</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#080a10;color:#ecf4f4;font:16px/1.45 system-ui,sans-serif}
+main{width:min(92%,1400px);margin:auto}
+header,footer,.control{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+header,footer{padding:22px 0;border-bottom:1px solid #ffffff2e;font:12px/1.5 monospace;letter-spacing:.1em;text-transform:uppercase}
+footer{border-top:1px solid #ffffff2e;border-bottom:none;color:#aab9c8;letter-spacing:.035em}
+figure{margin:0;display:grid;grid-template-columns:32% 68%;align-items:center;min-height:75svh}
+figcaption{padding-left:3vw;z-index:1}
+h1{font:400 clamp(100px,13vw,208px)/.88 Georgia,serif;letter-spacing:-.058em;margin:0 0 32px -.05em}
+h1 span,output{color:#bcfcdd}
+p{max-width:28ch;color:#bac5d1;font-size:clamp(16px,1.4vw,21px);font-weight:350;letter-spacing:-.018em}
+fieldset{padding:0;border:0;margin:44px 0 0;min-width:0;max-width:300px}
+.control{font:14px/1.2 monospace}
+input{appearance:none;cursor:ew-resize;background:transparent;width:100%;margin:0;height:44px;accent-color:#bcfcdd}
+input::-webkit-slider-runnable-track{height:2px;background:linear-gradient(90deg,#bcfcdd var(--at),#ffffff40 var(--at))}
+input::-webkit-slider-thumb{appearance:none;background:#bcfcdd;border-radius:50%;width:14px;height:14px;margin-top:-6px}
+input:focus-visible{outline:2px solid #bcfcdd;outline-offset:2px}
+.plate{position:relative;aspect-ratio:1.18}
+svg,canvas{position:absolute;width:100%;height:100%;inset:0}
+svg{fill:none;stroke:#bafde0;opacity:.9}
+@media(max-width:760px){
+ figure{display:flex;flex-direction:column-reverse;justify-content:center;padding-bottom:40px}
+ .plate{width:100%}
+ figcaption{padding:0;text-align:center}
+ h1{margin-bottom:16px}
+ p,fieldset{margin:14px auto 0}
+ header,footer{font-size:10px}
+}
+</style>
+<main>
+<header><span>Optical studies</span><span>01 / Aperture</span></header>
+<figure>
+<figcaption>
+<h1>Iris<span>.</span></h1>
+<p>One ribbon, traced in light. Its open center reveals the folds along the edge.</p>
+<fieldset hidden>
+<div class="control"><label for="opening">Aperture</label><output for="opening">48%</output></div>
+<input type="range" min="0" max="100" value="48" id="opening">
+</fieldset>
+<noscript>Still view of the ribbon.</noscript>
+</figcaption>
+<div class="plate">
+<svg viewBox="-300 -250 600 500" role="img" aria-label="Overlapping loops around an open center">
+<defs>
+<ellipse id="loop" rx="142" ry="195" cx="38"/>
+<g id="pair"><use href="#loop"/><use href="#loop" transform="rotate(10)"/><use href="#loop" transform="rotate(20)"/></g>
+<g id="quarter"><use href="#pair"/><use href="#pair" transform="rotate(30)"/><use href="#pair" transform="rotate(60)"/></g>
+</defs>
+<use href="#quarter"/><use href="#quarter" transform="rotate(90)"/><use href="#quarter" transform="rotate(180)"/><use href="#quarter" transform="rotate(270)"/>
+</svg>
+<canvas hidden role="img" aria-label="A folded ribbon of mint, blue and lilac lines around a dark opening"></canvas>
+</div>
+</figure>
+<footer><span>Closed curves</span><span>Study in light and overlap</span></footer>
+</main>
+<script>
+const canvas = document.querySelector('canvas');
+const context = canvas.getContext('2d');
+const slider = document.querySelector('input');
+const indicator = document.querySelector('output');
+const rings = Array.from({length:240}, (_,i) => {
+  const angle=2*Math.PI*i/240;
+  return {x:Math.cos(angle), y:Math.sin(angle), ripple:Math.sin(angle*3),
+    depth:75*Math.sin(angle*2), radius:43*Math.sin(angle*3-.4), angle};
+});
+
+function draw(){
+  const count = canvas.clientWidth < 500 ? 48 : 84;
+  const size = Math.min(1440, Math.round(canvas.clientWidth * devicePixelRatio));
+  if (!size) return;
+  if (canvas.width !== size) {
+    canvas.width = size;
+    canvas.height = Math.round(size/1.18);
+  }
+  const k = slider.valueAsNumber/100;
+  const c = context;
+  c.setTransform(size/1000,0,0,size/1000,size/2,canvas.height/2);
+  c.clearRect(-500,-430,1000,860);
+  c.globalCompositeOperation='lighter';
+  const light = c.createLinearGradient(-275,-270,270,260);
+  light.addColorStop(0,'#a6efd9');
+  light.addColorStop(.32,'#25c3b8');
+  light.addColorStop(.6,'#4673ed');
+  light.addColorStop(.83,'#c899fd');
+  light.addColorStop(1,'#ffbead');
+  c.strokeStyle = light;
+  c.lineWidth = count===48 ? 2 : 1.1;
+  for(let line=0; line<=count; line++){
+    const v=line/count;
+    const offset=(v-.5)*(260-95*k);
+    c.globalAlpha=.36+.34*Math.pow(Math.cos(v*Math.PI*5),6);
+    c.beginPath();
+    for(const point of rings){
+      const twist=point.angle*2+k*2.3+.48*point.ripple+.6*v;
+      const radius=200+62*k+point.radius+offset*Math.cos(twist);
+      const depth=offset*Math.sin(twist)+point.depth;
+      const perspective=1/(1-depth/1050);
+      const x=radius*point.x, y=radius*point.y;
+      c.lineTo((x*.98+y*.19)*perspective,(y*.83-x*.21+depth*.36)*perspective);
+    }
+    c.closePath();
+    c.stroke();
+  }
+}
+if(context){
+  canvas.hidden=false;
+  document.querySelector('svg').style.display='none';
+  document.querySelector('fieldset').hidden=false;
+  let pending;
+  function queue(){
+    indicator.value=slider.value+'%';
+    slider.style.setProperty('--at',indicator.value);
+    cancelAnimationFrame(pending);
+    pending=requestAnimationFrame(draw);
+  }
+  slider.oninput=queue;
+  new ResizeObserver(queue).observe(canvas);
+  queue();
+} else {
+  document.querySelector("p").textContent="A still study of an open center formed by overlapping loops.";
+}
+</script>
+</html>

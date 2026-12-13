@@ -11,10 +11,11 @@ EXPECTED = {'creative-director', 'visual-researcher', 'typographer', 'design-eng
 def validate(root=ROOT):
     plugin = json.loads((root / '.claude-plugin/plugin.json').read_text(encoding='utf-8'))
     marketplace = json.loads((root / '.claude-plugin/marketplace.json').read_text(encoding='utf-8'))
-    assert plugin['name'] == 'rstack' and plugin['version'] == '1.9.0'
+    assert plugin['name'] == 'rstack' and plugin['version'] == '2.0.0-rc.1'
     assert marketplace['plugins'][0]['source'] == './'
     assert marketplace['plugins'][0]['name'] == plugin['name']
     assert marketplace['plugins'][0]['version'] == plugin['version']
+    assert plugin['license'] == marketplace['plugins'][0]['license'] == 'MIT' and (root / 'LICENSE').is_file()
     assert len(list((root / 'skills').glob('*/SKILL.md'))) == 14
     for p in (root / 'skills').glob('*/SKILL.md'):
         text = p.read_text(encoding='utf-8')

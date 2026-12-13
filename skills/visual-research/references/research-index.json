@@ -135,10 +135,11 @@
       "app",
       "components",
       "modular-product",
-      "native-utility"
+      "native-utility",
+      "data-dense"
     ],
     "study": "Dense tables, filters and sorting",
-    "application": "Dense tables, filters and sorting",
+    "application": "Compare row density and column alignment using the project’s longest actual values.",
     "caution": "Design actual empty and error states.",
     "evidence": "catalog-note",
     "access": "check-source"
@@ -367,10 +368,11 @@
       "brand",
       "editorial",
       "swiss-editorial",
-      "typography"
+      "typography",
+      "warm-humanist"
     ],
     "study": "Real-world typography, pairings, editorial and industrial references",
-    "application": "Real-world typography, pairings, editorial and industrial references",
+    "application": "Compare type scale and line breaks in two designs for the same reading context.",
     "caution": "Study relationships, not font names alone.",
     "evidence": "catalog-note",
     "access": "check-source"
@@ -421,7 +423,7 @@
       "typography"
     ],
     "study": "Accessible web type candidates",
-    "application": "Accessible web type candidates",
+    "application": "Compare a candidate family with its actual fallback at the intended size and language.",
     "caution": "Do not default to Inter for every project.",
     "evidence": "catalog-note",
     "access": "check-source"
@@ -489,10 +491,11 @@
       "editorial",
       "marketing",
       "material",
-      "moodboard"
+      "moodboard",
+      "warm-humanist"
     ],
     "study": "Curated channels for signage, diagrams, industrial graphics and art direction",
-    "application": "Curated channels for signage, diagrams, industrial graphics and art direction",
+    "application": "Gather contrasting materials around one visual question and explain what each adds.",
     "caution": "Choose specific channels or blocks, not the homepage.",
     "evidence": "catalog-note",
     "access": "check-source"
@@ -508,10 +511,11 @@
       "composition",
       "editorial",
       "marketing",
-      "typography"
+      "typography",
+      "neo-brutalist"
     ],
     "study": "Composition, typography, grids and unusual layouts",
-    "application": "Composition, typography, grids and unusual layouts",
+    "application": "Shortlist two different compositions for the brief and compare their first focal points.",
     "caution": "Look beyond software sites.",
     "evidence": "catalog-note",
     "access": "check-source"
@@ -526,10 +530,11 @@
       "brand",
       "composition",
       "editorial",
-      "marketing"
+      "marketing",
+      "visual-identity"
     ],
     "study": "Brand identity systems and graphic design",
-    "application": "Brand identity systems and graphic design",
+    "application": "Study how an identity survives the move from a small mark to a page-sized composition.",
     "caution": "Extract rules, not logos.",
     "evidence": "catalog-note",
     "access": "check-source"
@@ -562,10 +567,11 @@
       "brand",
       "composition",
       "editorial",
-      "marketing"
+      "marketing",
+      "expressive-color"
     ],
     "study": "Contemporary graphic design and illustration",
-    "application": "Contemporary graphic design and illustration",
+    "application": "Explore how illustration and an unexpected accent can establish voice on a content-heavy surface.",
     "caution": "Translate visual ideas to product context.",
     "evidence": "catalog-note",
     "access": "check-source"
@@ -1218,10 +1224,11 @@
     "tags": [
       "creative",
       "marketing",
-      "motion"
+      "motion",
+      "interaction"
     ],
     "study": "State-driven vector illustrations and interactive assets",
-    "application": "State-driven vector illustrations and interactive assets",
+    "application": "Choose a state change and specify its trigger, timing and reduced-motion alternative.",
     "caution": "Prefer static alternatives when runtime complexity is unnecessary.",
     "evidence": "catalog-note",
     "access": "check-source"
@@ -1321,7 +1328,7 @@
       "typography"
     ],
     "study": "Readable type, line length, hierarchy and text composition",
-    "application": "Readable type, line length, hierarchy and text composition",
+    "application": "Try one change to measure, leading or paragraph spacing against the current reading surface.",
     "caution": "Apply principles to screen context; do not blindly reproduce examples.",
     "evidence": "catalog-note",
     "access": "check-source"
@@ -1738,10 +1745,11 @@
       "concepts",
       "editorial",
       "marketing",
-      "visual"
+      "visual",
+      "expressive-color"
     ],
     "study": "Explore visual details, components, brand concepts and illustration.",
-    "application": "Explore visual details, components, brand concepts and illustration.",
+    "application": "Inspect a specific detail at its intended scale and check its fit against a working interface.",
     "caution": "Concept shots are not proof of shipped UX or accessibility.",
     "evidence": "catalog-note",
     "access": "check-source"

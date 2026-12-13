@@ -11,6 +11,10 @@ These are review triggers, not blanket prohibitions.
 - **Excessive motion:** Animate meaningful state changes and respect reduced-motion settings.
 - **Unfounded proof:** Never invent customers, benchmarks, uptime, reviews or locations.
 - **Everything looks clickable:** Differentiate controls from passive content; preserve focus and contrast.
+- **House style:** Cream paper, a serif display with one italic word and small-caps eyebrows are a default, not a direction. Derive the ground, type and imagery from the subject. The same choices are right when the subject calls for them, such as a print room or an engraved score. Avoid the default, not the material.
+- **Clip-art material:** Flat vector fills on a subject whose appeal is its surface. Render layered light and texture, or use photography.
+- **Placeholder chips:** Dashed "to confirm" badges scattered through a showcase page make it read as a wireframe. Use plain bracketed text, or gather open facts in one place.
+- **Template rhythm:** The same section shape repeated down the page, such as a heading left with a paragraph right, then a row of identical rounded cards, numbered circles, dotted feature chips or alternating tinted bands. Vary the structure with what each section has to show.
 
 
 For symptoms, corrections, protected behavior, acceptance criteria and original before/after examples, use [visual diagnostics](visual-diagnostics.md) and the [visual studio](visual-studio.html).

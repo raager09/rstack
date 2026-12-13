@@ -17,7 +17,7 @@ def safe_url(url):
     text(url,'url',True)
     if not url: return ''
     p=urlsplit(url)
-    if p.scheme not in ('https','http') or not p.hostname or p.username or p.password: raise ValueError('only public http(s) reference links allowed')
+    if p.scheme not in ('https','http') or not p.hostname or p.username is not None or p.password is not None: raise ValueError('only public http(s) reference links allowed')
     # Conservative block for known Mobbin hosts; this is not a comprehensive rights classifier.
     if p.hostname.lower().rstrip('.').split('.')[-2:]==['mobbin','com'] or 'mobbin' in p.hostname.lower().split('.'): raise ValueError('Mobbin content is live-only; do not export to a board')
     return url

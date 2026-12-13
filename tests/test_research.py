@@ -13,6 +13,9 @@ r=module('research'); b=module('research_board'); s=module('project_state')
 rows=json.loads((ROOT/'references/research-index.json').read_text())
 def board(): return json.loads((ROOT/'references/research-board.example.json').read_text())
 class ResearchTests(unittest.TestCase):
+    def test_stop_word_query_rejected(self):
+        with self.assertRaisesRegex(ValueError,'generic words'): r.search(rows,query='website design')
+        self.assertTrue(r.search(rows,kind='product'))
     def test_catalog(self):
         self.assertEqual(len(rows),214);self.assertEqual(len({x['id'] for x in rows}),214)
         self.assertTrue(all(x['evidence']=='catalog-note' for x in rows))
@@ -21,6 +24,16 @@ class ResearchTests(unittest.TestCase):
         top={x['name'] for x in r.search(rows,'music player desktop',kind='product',profile='immersive-media',limit=3)}; self.assertTrue({'Spotify','Apple Music'}<=top)
     def test_filter(self):
         result=r.search(rows,'',category='infrastructure',tag='industrial-technical',limit=12);self.assertEqual(len(result),9);self.assertTrue(all(x['kind']=='product' for x in result))
+    def test_complementary_preserves_stronger_matches(self):
+        results = r.search(rows, 'privacy account', limit=2, complementary=True)
+        self.assertEqual({row['name'] for row in results}, {'Mullvad', 'Proton'})
+
+    def test_complementary_breaks_ties_by_category(self):
+        examples = [dict(rows[0], name=name, category=category, url='https://'+name+'.example')
+                    for name,category in [('a','Type'), ('b','Type'), ('c','Composition')]]
+        results = r.search(examples, limit=2, complementary=True)
+        self.assertEqual([row['name'] for row in results], ['a','c'])
+
     def test_empty(self):self.assertEqual(r.search(rows,'zzznosuchreference'),[])
     def test_determinism(self):self.assertEqual(r.search(rows,'pricing typography'),r.search(list(reversed(rows)),'pricing typography'))
     def test_limit(self):

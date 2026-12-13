@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fold light · material study</title>
+<style>
+  * { box-sizing: border-box }
+  body { margin: 0; background: #f7f1e7; color: #332824; font: 1rem/1.5 system-ui, sans-serif }
+  main { max-width: 45rem; margin: auto; padding: clamp(1rem,5vw,3rem) }
+  h1 { margin: 0; font: normal clamp(3rem,9vw,6rem)/1 Georgia,serif; letter-spacing: -.05em }
+  p { max-width: 52ch }
+  figure { margin: 1.75rem 0 }
+  .plate { position: relative; background: #eadeca; aspect-ratio: 24/13 }
+  svg, canvas { position: absolute; inset: 0; width: 100%; height: 100% }
+  canvas { pointer-events: none }
+  figcaption { margin: .6rem 0; font-size: .95rem }
+  button, input { font: inherit; accent-color: #7d3a34 }
+  button { background: transparent; border: 1px solid; padding: .45rem .8rem; color: inherit; cursor: pointer }
+  button:focus-visible, input:focus-visible { outline: 3px solid #873c22; outline-offset: 3px }
+  label { display: block; margin-top: .8rem }
+  label[hidden] { display: none }
+  input { width: min(16rem,100%); vertical-align: middle }
+  @media print, (forced-colors: active) { canvas, button, label, #notice { display: none } }
+</style>
+<main>
+  <h1>Fold light</h1>
+  <p>One sheet opens around a pin. Follow a pleat from the narrow hinge to the rim. Each pair of faces shares a crease.</p>
+  <figure>
+    <div class="plate">
+      <svg viewBox="0 0 480 260" role="img" aria-label="A pleated paper fan. Seven pairs of facets radiate from the hinge and widen toward the outer edge.">
+        <defs>
+          <path id="paper" d="M48.30 157.23 A204 204 0 0 1 431.70 157.23 L271.95 215.37 A34 34 0 0 0 208.05 215.37 Z"/>
+          <clipPath id="edge"><use href="#paper"/></clipPath>
+          <path id="pair" d="M240 227h-220l3.34 -38.20Z" fill="#a76346"/>
+          <pattern id="fibers" width="7" height="9" patternUnits="userSpaceOnUse">
+            <path d="m1 2 2 -.4m1 5 1.3 -.8" stroke="#693f32" stroke-width=".65"/>
+          </pattern>
+          <linearGradient id="fade" x2="0" y2="1" gradientUnits="objectBoundingBox">
+            <stop stop-color="white"/><stop offset="1" stop-color="black"/>
+          </linearGradient>
+          <mask id="rim"><use href="#paper" fill="url(#fade)"/></mask>
+        </defs>
+        <use href="#paper" fill="#ddab7c"/>
+        <g clip-path="url(#edge)">
+          <g transform="rotate(20 240 227)">
+            <use href="#pair"/><use href="#pair" transform="rotate(20 240 227)"/>
+            <use href="#pair" transform="rotate(40 240 227)"/><use href="#pair" transform="rotate(60 240 227)"/>
+            <use href="#pair" transform="rotate(80 240 227)"/><use href="#pair" transform="rotate(100 240 227)"/>
+            <use href="#pair" transform="rotate(120 240 227)"/>
+          </g>
+        </g>
+        <path d="M208 215 Q240 242 272 215" fill="none" stroke="#714034"/>
+        <circle cx="240" cy="227" r="4" fill="#54352c"/>
+      </svg>
+      <canvas hidden aria-hidden="true"></canvas>
+      <svg viewBox="0 0 480 260" aria-hidden="true" style="pointer-events:none">
+        <rect width="480" height="260" fill="url(#fibers)" mask="url(#rim)"/>
+      </svg>
+    </div>
+    <figcaption>Fold map · the shaded face of each pleat changes with the direction of light.</figcaption>
+  </figure>
+  <button hidden type="button" id="light" aria-pressed="false">Directional light</button>
+  <label hidden id="direction">Light from left to right <input type="range" min="-100" max="100" value="-65"></label>
+  <p id="notice" role="status"></p>
+</main>
+<script>
+  const canvas = document.querySelector('canvas');
+  const toggle = document.querySelector('#light');
+  const direction = document.querySelector('#direction');
+  const slider = direction.querySelector('input');
+  const notice = document.querySelector('#notice');
+  const plate = document.querySelector('.plate');
+  let gl, program, size, light;
+
+  const vertex = 'attribute vec2 xy; void main(){gl_Position=vec4(xy,0.,1.);}';
+  const fragment = `
+    precision mediump float;
+    uniform vec2 size;
+    uniform float light;
+    void main() {
+      vec2 point = vec2(gl_FragCoord.x / size.x * 480.0, (1.0-gl_FragCoord.y / size.y)*260.0);
+      vec2 delta = point - vec2(240.0,227.0);
+      float radiusFraction = length(delta / 204.0);
+      float angle = atan(delta.y,delta.x);
+      float stepAngle = radians(10.0);
+      float facet = floor((angle + radians(160.0)) / stepAngle);
+      if (radiusFraction < 34.0/204.0 || radiusFraction > 1.0 || facet < 0.0 || facet >= 14.0) discard;
+      float middle = radians(-160.0) + (facet + .5) * stepAngle;
+      float slope = mix(-.65,.65,mod(facet,2.0));
+      vec3 normal = normalize(vec3(slope * vec2(-sin(middle),cos(middle)),1.0));
+      vec3 lamp = normalize(vec3(light,-.25,.72));
+      float shade = .49 + .51 * max(dot(normal,lamp),0.0);
+      gl_FragColor = vec4(vec3(.88,.68,.49)*shade,1.0);
+    }`;
+
+  function initialize() {
+    gl = canvas.getContext('webgl', {alpha:true, depth:false, antialias:false, powerPreference:'low-power'});
+    if (!gl) throw new Error();
+    const pipeline = gl.createProgram();
+    for (const [type, source] of [[gl.VERTEX_SHADER, vertex],[gl.FRAGMENT_SHADER, fragment]]) {
+      const shader = gl.createShader(type);
+      gl.shaderSource(shader, source);
+      gl.compileShader(shader);
+      if (!gl.getShaderParameter(shader, gl.COMPILE_STATUS)) throw new Error();
+      gl.attachShader(pipeline, shader);
+      gl.deleteShader(shader);
+    }
+    gl.linkProgram(pipeline);
+    if (!gl.getProgramParameter(pipeline, gl.LINK_STATUS)) throw new Error();
+    program = pipeline;
+    gl.useProgram(program);
+    const buffer = gl.createBuffer();
+    gl.bindBuffer(gl.ARRAY_BUFFER, buffer);
+    gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1,-1,3,-1,-1,3]), gl.STATIC_DRAW);
+    const xy = gl.getAttribLocation(program, 'xy');
+    gl.enableVertexAttribArray(xy);
+    gl.vertexAttribPointer(xy,2,gl.FLOAT,false,0,0);
+    size = gl.getUniformLocation(program,'size');
+    light = gl.getUniformLocation(program,'light');
+  }
+
+  function draw() {
+    if (canvas.hidden || !program) return;
+    const width = Math.min(960, Math.round(plate.clientWidth * Math.min(devicePixelRatio, 1.5)));
+    const height = Math.round(width * 260 / 480);
+    if (canvas.width !== width || canvas.height !== height) {
+      canvas.width = width;
+      canvas.height = height;
+    }
+    gl.viewport(0,0,width,height);
+    gl.clear(gl.COLOR_BUFFER_BIT);
+    gl.uniform2f(size,width,height);
+    gl.uniform1f(light,Number(slider.value)/100);
+    gl.drawArrays(gl.TRIANGLES,0,3);
+  }
+
+  function setLight(active) {
+    canvas.hidden = !active;
+    direction.hidden = !active;
+    toggle.setAttribute('aria-pressed',String(active));
+    if (active) draw();
+  }
+  toggle.hidden = false;
+  toggle.onclick = () => {
+    try {
+      if (!program) initialize();
+      setLight(canvas.hidden);
+    } catch {
+      setLight(false);
+      notice.textContent = 'Directional lighting is unavailable. The vector fold map is shown.';
+    }
+  };
+  slider.oninput = draw;
+  new ResizeObserver(draw).observe(plate);
+  canvas.addEventListener('webglcontextlost', event => {
+    event.preventDefault();
+    setLight(false);
+    program = null;
+    notice.textContent = 'Lighting paused. The vector fold map is shown.';
+  });
+  canvas.addEventListener('webglcontextrestored', () => { notice.textContent = ''; });
+</script>
+</html>

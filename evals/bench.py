@@ -29,7 +29,7 @@ def import_html(out,pair,arm,source):
     s=source.read_text(encoding='utf-8')
     if len(s)>2_000_000 or not re.search(r'<html\b',s,re.I): raise ValueError('expected standalone HTML, <=2MB')
     with dest.open('x',encoding='utf-8') as f: f.write(s)
-def render(out, chromium=None):
+def render(out, chromium=None, retry_failed=False):
     from playwright.sync_api import sync_playwright
     m=load(out/'manifest.json')
     with sync_playwright() as p:
@@ -37,10 +37,15 @@ def render(out, chromium=None):
         for pair in m['pairs']:
             for arm in ARMS:
                 d=pair_dir(out,pair['id'],arm); src=d/'index.html'; report=d/'technical.json'
-                if report.exists(): continue
+                if report.exists():
+                    if not retry_failed or load(report)['status'] != 'failed':
+                        continue
+                    if (out/'review').exists():
+                        raise ValueError('Retry before preparing the blind review packet')
+                    report.unlink()
                 if not src.exists(): continue
                 # Offline, JS disabled, no file navigation: render only imported markup.
-                ctx=browser.new_context(java_script_enabled=False,offline=True,reduced_motion='reduce',service_workers='block')
+                ctx=browser.new_context(java_script_enabled=False,accept_downloads=False,offline=True,reduced_motion='reduce',service_workers='block')
                 ctx.route('**/*',lambda r:r.abort())
                 page=ctx.new_page(); results=[]
                 try:
@@ -48,15 +53,13 @@ def render(out, chromium=None):
                         page.set_viewport_size({'width':width,'height':900})
                         page.set_content(src.read_text(encoding='utf-8'),wait_until='domcontentloaded',timeout=15000)
                         data=page.evaluate('''() => ({overflow:Math.max(0,document.documentElement.scrollWidth-innerWidth),height:document.documentElement.scrollHeight,brokenImages:[...document.images].filter(i=>!i.complete||!i.naturalWidth).length})''')
-                        # Bound screenshot area for hostile or pathological documents.
-                        height=max(900,min(4000,data['height'])); page.set_viewport_size({'width':width,'height':height})
                         page.screenshot(path=str(d/f'{width}.png'),animations='disabled',timeout=15000)
-                        results.append({'width':width,**data,'captureHeight':height,'truncated':data['height']>height})
+                        results.append({'width':width,**data,'captureHeight':900,'truncated':data['height']>900})
                     dump(report,{'status':'rendered','measurements':results,'limitations':'Static HTML, JS disabled; no WCAG or functional audit.'})
                 except Exception as e: dump(report,{'status':'failed','error':str(e)[:500],'measurements':results})
                 finally: ctx.close()
         browser.close()
-def blind(out, seed=42):
+def blind(out, seed=None):
     m=load(out/'manifest.json'); review=out/'review'; key=out/'private-key.json'
     if key.exists() or review.exists(): raise FileExistsError('review already exists')
     review.mkdir(); rng=random.Random(seed); mapping={}; ratings={}
@@ -117,15 +120,17 @@ def main():
     sub.add_parser('list'); b=sub.add_parser('prepare'); b.add_argument('out',type=Path); b.add_argument('--task',choices=TASKS,action='append'); b.add_argument('--trials',type=int,default=1); b.add_argument('--model',default='manual-unspecified')
     for cmd in ('fixture','render','blind','report','import'):
         b=sub.add_parser(cmd); b.add_argument('out',type=Path)
-        if cmd=='render': b.add_argument('--chromium')
-        if cmd=='blind': b.add_argument('--seed',type=int,default=42)
+        if cmd=='render':
+            b.add_argument('--chromium')
+            b.add_argument('--retry-failed',action='store_true')
+        if cmd=='blind': b.add_argument('--seed',type=int)
         if cmd=='import': b.add_argument('pair');b.add_argument('arm',choices=ARMS);b.add_argument('source',type=Path)
     x=a.parse_args()
     if x.cmd=='list': print(json.dumps(TASKS,indent=2));return
     if x.cmd=='prepare':prepare(x.out,x.task or list(TASKS),x.trials,model=x.model)
     elif x.cmd=='import':import_html(x.out,x.pair,x.arm,x.source)
     elif x.cmd=='fixture':fixture(x.out)
-    elif x.cmd=='render':render(x.out,x.chromium)
+    elif x.cmd=='render':render(x.out,x.chromium,x.retry_failed)
     elif x.cmd=='blind':blind(x.out,x.seed)
     elif x.cmd=='report': print(json.dumps(report(x.out),indent=2))
 if __name__=='__main__':main()

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Letter edge · type proof</title>
+<style>
+  * { box-sizing: border-box }
+  body { margin: 0; font: 1rem/1.5 system-ui, sans-serif; color: #282a24; background: #f9f7ef }
+  main { max-width: 46rem; margin: auto; padding: 2rem clamp(1.25rem, 6vw, 3rem) }
+  h1 { font-size: 1.25rem }
+  label { display: block; margin: .5rem 0 }
+  input[type=file] { max-width: 100% }
+  figure { margin: 2rem 0; padding-inline-start: 1.2rem; position: relative;
+           font-family: var(--proof-face, Georgia), serif; font-optical-sizing: auto }
+  figure::before { content: ''; position: absolute; inset: 0 auto 0 1.2rem;
+                   border-left: 1px dotted #a69885; pointer-events: none }
+  blockquote { margin: 0; font-size: clamp(2.2rem, 7vw, 4rem); line-height: 1.05 }
+  .first { position: relative }
+  .hung .mark { position: absolute; right: 100% }
+  figcaption { margin-top: 1rem; font-size: .95rem }
+  .manual { font-optical-sizing: none }
+</style>
+<main>
+  <h1>Letter edge</h1>
+  <label><input id="hang" type="checkbox" checked> Hang the opening quote</label>
+  <label><input id="optical" type="checkbox" checked> Automatic optical size</label>
+  <figure class="hung">
+    <blockquote><span class="first"><span class="mark">“</span>We</span> printed the last sheet by hand.”</blockquote>
+    <figcaption>Inés Ávila · press notes, edition 18</figcaption>
+  </figure>
+  <label for="file">Try a local font with an optical-size axis</label>
+  <input id="file" type="file" accept=".ttf,.otf,.woff,.woff2">
+  <p id="status" role="status">Using the local serif fallback. A face with an opsz axis is needed to see optical sizing.</p>
+</main>
+<script>
+  const proof = document.querySelector('figure');
+  document.querySelector('#hang').onchange = event => proof.classList.toggle('hung', event.target.checked);
+  document.querySelector('#optical').onchange = event => proof.classList.toggle('manual', !event.target.checked);
+  const status = document.querySelector('#status');
+  let activeFace;
+  document.querySelector('#file').onchange = async event => {
+    const picker = event.target;
+    const file = picker.files[0];
+    if (!file) return;
+    picker.disabled = true;
+    try {
+      const face = await new FontFace('Local Proof', await file.arrayBuffer()).load();
+      if (activeFace) document.fonts.delete(activeFace);
+      document.fonts.add(face);
+      activeFace = face;
+      proof.style.setProperty('--proof-face', '"Local Proof"');
+      status.textContent = 'Using ' + file.name + '. Compare the caption and display line at the same viewport.';
+    } catch {
+      status.textContent = 'This file could not be loaded. The previous face remains in use.';
+    } finally {
+      picker.disabled = false;
+    }
+  };
+</script>
+</html>

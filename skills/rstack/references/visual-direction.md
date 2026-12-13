@@ -19,6 +19,6 @@ A user may maintain `rstack.config.json` in their project root. It is optional, 
 | `composition` | Conventional | Experimental | Degree of compositional variation, never at the expense of reading order. |
 | `depth` | Flat | Layered | Tonal and spatial separation, not a requirement for shadows or glass. |
 
-For a small change, apply only the relevant cues. For substantial work, record a one-sentence visual thesis and one omission; don't expose a long checklist unless requested.
+For a small change, apply only the relevant cues. For substantial work, record the visual thesis, one omission and the cues that apply in the [discovery brief](design-discovery.md); don't expose a long checklist unless requested.
 
 Optional `research` settings are additive in v1.7. They govern reference providers and budgets, not visual intensity. Older configurations remain valid.

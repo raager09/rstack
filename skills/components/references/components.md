@@ -1,5 +1,9 @@
 # Components references
 
+## Inspect the component in its family
+
+Place the control beside a working sibling. Compare the baseline of the visible label and the ink of the icon at actual size. Adjust the icon inside its box before changing the padding or hit area of the whole family. Check a long label, keyboard focus and the transition into loading if supported. A control can be centered at rest and still push a neighboring action sideways when its label changes.
+
 Use a small relevant selection, not every source. External sources are links and study notes; verify access and licensing before reuse.
 
 ## Component foundations
