@@ -2,18 +2,18 @@
 
 Each PNG is a locally rendered screenshot of the corresponding HTML/CSS specimen in [visual studio](../visual-studio.html). Fictional content; intentional flaws on the left, illustrative corrections on the right. Use the relevant example only. Static images do not demonstrate motion or accessibility compliance.
 
-- [Card soup](card-soup.png)
-- [Sterile minimalism](sterile.png)
-- [Gradient / glow overload](gradient-abuse.png)
-- [Badge overload](badge-overload.png)
-- [Inconsistent geometry](geometry.png)
-- [Dashboard overload](dashboard.png)
-- [Repetitive sections](repetition.png)
-- [Motion overload](motion.png)
-- [Generic / incoherent type](typography.png)
-- [Fake product mockup](fake-ui.png)
-- [Surface inconsistency](inconsistency.png)
-- [Competing focal points](busy.png)
+- [Card soup](card-soup.png): Before, every item boxed at equal weight with nested borders; after, flat rows inside one enclosing surface.
+- [Sterile minimalism](sterile.png): Before, hero and sections at equal weight with nothing product-specific; after, one stronger headline and a real product preview.
+- [Gradient / glow overload](gradient-abuse.png): Before, competing gradient backgrounds, text fills and glows; after, one colour signal with legible text.
+- [Badge overload](badge-overload.png): Before, pills and eyebrow labels repeat information at equal contrast; after, plain inline labels and colour kept for real status.
+- [Inconsistent geometry](geometry.png): Before, unrelated corner radii, shapes and borders across controls; after, one coherent geometry family.
+- [Dashboard overload](dashboard.png): Before, many equal KPI tiles hide the key change; after, one decision-critical metric with secondary facts in compact rows.
+- [Repetitive sections](repetition.png): Before, every section is the same text-plus-panel or card grid; after, sections shaped by their purpose in one visual language.
+- [Motion overload](motion.png): Before, many elements animate at once or loop without meaning (press the control in the visual studio to see it); after, only the direct state change moves.
+- [Generic / incoherent type](typography.png): Before, many weights and similar sizes with no hierarchy; after, distinct display, heading, body and metadata roles.
+- [Fake product mockup](fake-ui.png): Before, decorative charts and boxes imply unsupplied numbers; after, plausible labelled demo content rendered as real UI.
+- [Surface inconsistency](inconsistency.png): Before, comparable controls shift colour, spacing and emphasis for no reason; after, shared surface and spacing roles.
+- [Competing focal points](busy.png): Before, loud type, illustration, labels, glow and several equal calls to action; after, one focal point with secondary actions demoted.
 
 ## Executable craft studies
 
