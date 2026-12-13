@@ -331,11 +331,14 @@ skills/rstack/references/specimens/fold-light.html
 skills/rstack/references/specimens/geometry.png
 skills/rstack/references/specimens/gradient-abuse.png
 skills/rstack/references/specimens/inconsistency.png
+skills/rstack/references/specimens/iris.html
 skills/rstack/references/specimens/letter-edge.html
 skills/rstack/references/specimens/motion.png
+skills/rstack/references/specimens/phase.html
 skills/rstack/references/specimens/pinhole.html
 skills/rstack/references/specimens/register.html
 skills/rstack/references/specimens/repetition.png
+skills/rstack/references/specimens/soundings.html
 skills/rstack/references/specimens/sterile.png
 skills/rstack/references/specimens/typography.png
 skills/rstack/references/taste-template.md

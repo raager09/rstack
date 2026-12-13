@@ -34,3 +34,15 @@ Move the slider with the arrow keys. The lit faces should change sides while the
 [Open the scroll study](pinhole.html). Readers can lose the ray they are tracing if a camera diagram moves between paragraphs. One SVG keeps the object, aperture and screen in shared coordinates. Text and line style identify each ray. On a wide, tall screen the figure stays in view within its section; a dashed locator follows the current paragraph while all three landmarks remain visible.
 
 Scroll forward and backward, jump to the end, then enlarge the text or narrow the window. The solid ray should always lead from the arrow tip to the lower end of the projection. On short or narrow screens and in reduced motion the complete diagram sits above compact numbered explanations. With scripts disabled the full drawing and labels remain visible. Skip the scroll treatment when a single caption explains the relationship or the figure leaves too little room to read.
+
+### Soundings
+
+[Trace a ridge](soundings.html). Move the section to compare the shape of the two summits, then enable contour relief. The orange cut and profile share one elevation field with the Canvas bands and optional WebGL texture. Only the section changes on input. Compare at phone width, deny WebGL and try changing the section again. With no script the drawing is a schematic. The terrain is synthetic.
+
+### Phase shift
+
+[Read a silent score](phase.html). Choose a quarter cycle and reverse before the curves settle. The title rule scales with the amplitude of the sum while its letters keep their positions. At half a cycle the rule and the oscillation disappear together. Compare with reduced motion and narrower lettering space. The smaller drawing sheds intermediate lines and keeps the three curves. With scripts off, read all three captions against the opening example.
+
+### Iris
+
+[Open the ribbon](iris.html). The aperture control changes both the radius and the twist of a family of closed curves. Follow the brightest overlap as you move the slider. Compare the outline on desktop and phone. The smaller drawing keeps the same shape with fewer strokes. The canvas repaints on input and resize. The fallback illustrates the open center with repeated ellipses.

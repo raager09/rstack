@@ -3,6 +3,10 @@
 ## Evidence contract
 Use browser tools already available; do not install software or start a server without authorization. For a supplied screenshot, assess only visible properties. For a live app, inspect actual states and target widths. For static prototypes, use local render tools if available. An optional Python Playwright inspector is provided in the full repository (`./rstack inspect`); it is not required for using the skill. See [design review](design-review.md).
 
+## Finish a graphic interaction
+
+Compare the same state with detail enabled, the expensive layer suppressed and the enhancement unavailable. Keep detail that makes a relationship easier to trace or the subject easier to recognize. If the result is legible only in a still, test a reversal and a jump to the end. Check one intermediate width, keyboard focus after the change and a return from another section. Stop when the selection, illustration and explanation agree, the fallback preserves the task and another effect would repeat an existing cue. Report any untested device or transition.
+
 ## Repeatable visual pass
 1. Baseline: record URL/route or file, viewport CSS width/height, device scale, content/state, theme, browser, font readiness, screenshot time. For animations choose a stable state or deliberately record the interaction separately. Keep test data consistent; do not store private screenshots in the public repository.
 2. Capture the first viewport and full page when meaningful. Inspect the image itself, at actual size and thumbnail. Use the thumbnail for hierarchy only; inspect type and controls at 100%. On the full-page thumbnail, compare section outlines below the first viewport and note where the visual signature stops.

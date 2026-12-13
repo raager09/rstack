@@ -18,6 +18,14 @@ Draw all stages in one coordinate system first. For a camera ray diagram, keep t
 
 On a short screen, the pinned figure can displace the very text it explains. Use normal flow there, retain printed numbers and line styles, and show a complete diagram for reduced motion or unavailable scripts. Check the first, middle and final states, keyboard page scrolling, reverse scrolling, and a viewport resize halfway through.
 
+## Coordinate one action across the page
+
+Pick the event that changes the story. For a seek, the control acknowledges the new time, a frame shows the result and a diagram explains the request. Keep a single selected time. Derive all three from it, including when the visitor enters at the diagram. A hidden view can defer painting until it returns. It must show the latest selection on return. A closing sequence of stills may explain more than another animation.
+
+For direct manipulation, update the value immediately and coalesce expensive paints into one pending animation frame. For a transition, interpolate from the currently drawn value, cancel the previous frame and use elapsed time. Take the final state directly on reduced motion, including a preference change mid-flight. In the full skill, interrupt `references/specimens/phase.html` twice. The title rule, sum and selected caption should agree at rest. Check that no stale callback moves them again.
+
+Measure a burst of inputs with the actual graphic enabled. Separate handler time, time to the next frame callback and visible dropped frames. A short handler alone says little about presentation. Check idle and offscreen work. Cut sampling density or cache a layer before hiding labels or lowering input responsiveness.
+
 ## Motion engines & interaction craft
 
 - [Motion (formerly Framer Motion)](https://motion.dev): State transitions, layout continuity, springs and gestures. Guardrail: Use CSS for simple transitions; respect reduced motion.

@@ -143,6 +143,53 @@ class PlatformTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             PublicAssets('https://example.org', []).read('https://another.example/')
 
+    def test_interactive_studies(self):
+        try:
+            from playwright.sync_api import sync_playwright
+        except ImportError:
+            self.skipTest('Optional browser integration requires Playwright')
+        studies = ROOT/'skills/rstack/references/specimens'
+        with sync_playwright() as playwright:
+            browser = playwright.chromium.launch()
+            page = browser.new_page(viewport={'width': 390, 'height': 844}, reduced_motion='reduce')
+            page.set_default_timeout(4000)
+            errors = []
+            page.on('pageerror', errors.append)
+            page.goto((studies/'iris.html').as_uri())
+            page.locator('input').press('Home')
+            ribbon = page.locator('canvas')
+            closed = ribbon.screenshot()
+            page.locator('input').press('End')
+            self.assertEqual(page.locator('output').inner_text(), '100%')
+            self.assertNotEqual(ribbon.screenshot(), closed)
+            page.goto((studies/'phase.html').as_uri())
+            page.get_by_text('Opposite').click()
+            self.assertTrue(page.get_by_text('A line of silence.').is_visible())
+            self.assertEqual(page.locator('#sum').evaluate('path => path.getBBox().height'), 0)
+            page.get_by_text('In step').click()
+            self.assertGreater(page.locator('#sum').evaluate('path => path.getBBox().height'), 200)
+            page.goto((studies/'soundings.html').as_uri())
+            if page.evaluate("!!document.querySelector('#relief').getContext('webgl2')"):
+                page.get_by_text('Contour relief').click()
+                self.assertTrue(page.locator('#relief').is_visible())
+                self.assertEqual(page.locator('[role=status]').inner_text(), '')
+            page.add_init_script("""
+                const context = HTMLCanvasElement.prototype.getContext;
+                HTMLCanvasElement.prototype.getContext = function(type, ...args) {
+                    return type === 'webgl2' ? null : context.call(this, type, ...args);
+                };
+            """)
+            page.goto((studies/'soundings.html').as_uri())
+            page.get_by_text('Contour relief').click()
+            self.assertTrue(page.locator('#relief').is_hidden())
+            self.assertIn('unavailable', page.locator('[role=status]').inner_text())
+            trace = page.locator('#trace')
+            middle = trace.get_attribute('d')
+            page.locator('input').press('Home')
+            self.assertNotEqual(trace.get_attribute('d'), middle)
+            self.assertFalse(errors)
+            browser.close()
+
     def test_fixture_refinement(self):
         try:
             import playwright
