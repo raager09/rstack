@@ -6,6 +6,7 @@ import subprocess
 import sys
 import tempfile
 import threading
+import time
 import unittest
 from unittest.mock import patch
 import zipfile
@@ -193,3 +194,30 @@ class PlatformTests(unittest.TestCase):
             destination = base/'review.html'
             write_review(destination, base/'before/inspection.json', base/'after/inspection.json', diff)
             self.assertIn('before/390-settled.png', destination.read_text())
+
+    def test_entrance_waits_for_render_blocking_stylesheet(self):
+        try:
+            import playwright
+        except ImportError:
+            self.skipTest('Optional browser integration requires Playwright')
+        with tempfile.TemporaryDirectory() as folder:
+            base = Path(folder)
+            (base/'index.html').write_text('<!doctype html><link rel="stylesheet" href="style.css">'
+                '<p>Slow sheet</p><svg width="2000" height="10"></svg>')
+            (base/'style.css').write_text('p{font-family:Georgia,serif}svg{display:block;width:100%}')
+            class SlowSheet(http.server.SimpleHTTPRequestHandler):
+                def do_GET(self):
+                    if self.path == '/style.css':
+                        time.sleep(0.4)
+                    super().do_GET()
+            server = http.server.ThreadingHTTPServer(('127.0.0.1',0), functools.partial(SlowSheet, directory=folder))
+            threading.Thread(target=server.serve_forever, daemon=True).start()
+            self.addCleanup(server.server_close)
+            self.addCleanup(server.shutdown)
+            subprocess.run([sys.executable,str(ROOT/'rstack'),'inspect',f'http://127.0.0.1:{server.server_port}/',
+                '--widths','390','--out',str(base/'out'),'--motion','no-preference'],check=True)
+            entrance = next(v for v in load_record(base/'out/inspection.json')['observations'] if v['state']=='entrance')
+            text = next(e for e in entrance['measured']['elements'] if e['tag']=='p')
+            self.assertIn('Georgia', text['styles']['fontFamily'])
+            self.assertEqual(entrance['measured']['overflow'], 0)
+

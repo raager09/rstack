@@ -121,7 +121,10 @@ def capture(args):
                             response = page.goto(url, wait_until='domcontentloaded', timeout=20000)
                             if not response or not response.ok:
                                 raise ValueError('Page navigation failed')
-                        if state != 'entrance':
+                        if state == 'entrance':
+                            # DOMContentLoaded can precede render-blocking CSS; the first frame cannot.
+                            page.evaluate('Promise.race([new Promise(r=>requestAnimationFrame(()=>r())),new Promise(r=>setTimeout(r,5000))])')
+                        else:
                             page.evaluate('Promise.race([document.fonts.ready,new Promise(r=>setTimeout(r,2000))])')
                             if state == 'hover':
                                 page.locator(args.hover).first.hover(timeout=3000)
