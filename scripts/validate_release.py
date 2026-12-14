@@ -22,7 +22,6 @@ def validate(root=ROOT):
         fm = text.split('---', 2)[1]
         desc = re.search(r'^description: (.+)$', fm, re.M).group(1)
         assert 0 < len(desc) <= 1024
-        assert ('disable-model-invocation: true' in fm) == (p.parent.name != 'rstack')
     files = list((root / 'agents').glob('*.md'))
     assert {p.stem for p in files} == EXPECTED
     for p in files:

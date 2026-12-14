@@ -1,7 +1,6 @@
 ---
 name: motion-design
 description: Design or refine purposeful interface motion. An rstack visual specialist.
-disable-model-invocation: true
 metadata:
   version: "2.0.0-rc.1"
 ---

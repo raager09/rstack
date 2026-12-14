@@ -1,7 +1,6 @@
 ---
 name: learn-taste
 description: Capture confirmed visual preferences without publishing private data. An rstack visual specialist.
-disable-model-invocation: true
 metadata:
   version: "2.0.0-rc.1"
 ---

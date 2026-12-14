@@ -1,7 +1,6 @@
 ---
 name: reduce
 description: Remove competing visual elements and unnecessary decoration. An rstack visual specialist.
-disable-model-invocation: true
 metadata:
   version: "2.0.0-rc.1"
 ---
