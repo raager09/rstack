@@ -1,9 +1,8 @@
 ---
 name: reduce
-description: Remove competing visual elements and unnecessary decoration. An rstack visual specialist.
-disable-model-invocation: true
+description: Remove competing visual elements and unnecessary decoration. An rstack visual specialist. Use only when the user explicitly runs /rstack:reduce or names this skill.
 metadata:
-  version: "2.0.0-rc.1"
+  version: "2.0.0-rc.2"
 ---
 # reduce
 

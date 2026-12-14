@@ -1,9 +1,8 @@
 ---
 name: visual-research
-description: Find and compare relevant visual references. An rstack visual specialist.
-disable-model-invocation: true
+description: Find and compare relevant visual references. An rstack visual specialist. Use only when the user explicitly runs /rstack:visual-research or names this skill.
 metadata:
-  version: "2.0.0-rc.1"
+  version: "2.0.0-rc.2"
 ---
 # visual-research
 

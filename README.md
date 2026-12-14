@@ -37,7 +37,7 @@ Use `/rstack:rstack`. For persistent local marketplace install, cross-agent inst
 The main agent retains all write authority and provider budgets. Use [agent coordination](skills/rstack/references/agent-coordination.md) for scope and delegation. See [host smoke scenarios](docs/host-testing.md).
 
 ## Specialist commands
-Plugin commands are namespaced (e.g. `/rstack:art-direct`). The table below lists raw skill names for legacy installations. The full toolkit contains 14 independent skill directories. Install the full set by copying the 14 directories under `skills/` into `~/.claude/skills/`, after checking for existing names. The single-skill ZIP still installs only `/rstack`. Each specialist includes its own local references and is manual-only in Claude Code, avoiding overlapping automatic triggers. `/rstack` remains the automatic visual router. If a command name conflicts with an existing skill, install selectively or rename its folder and metadata together.
+Plugin commands are namespaced (e.g. `/rstack:art-direct`). The table below lists raw skill names for legacy installations. The full toolkit contains 14 independent skill directories. Install the full set by copying the 14 directories under `skills/` into `~/.claude/skills/`, after checking for existing names. The single-skill ZIP still installs only `/rstack`. Each specialist includes its own local references and is invoked by name, such as `/rstack:visual-review`, so specialists do not compete for automatic triggers. `/rstack` remains the automatic visual router. If a command name conflicts with an existing skill, install selectively or rename its folder and metadata together.
 
 | Command | Purpose |
 |---|---|

@@ -31,7 +31,6 @@ def adapt_codex(target, original):
     p = target / 'SKILL.md'
     text = p.read_text(encoding='utf-8')
     text = re.sub(r'^name: [^\n]+$', 'name: ' + target.name, text, count=1, flags=re.M)
-    text = re.sub(r'^disable-model-invocation: true\n', '', text, count=1, flags=re.M)
     p.write_text(text, encoding='utf-8')
     d = target / 'agents'
     d.mkdir(exist_ok=True)

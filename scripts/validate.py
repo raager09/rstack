@@ -7,7 +7,7 @@ for d in sorted(root.iterdir()):
  text=(d/"SKILL.md").read_text()
  assert re.search(r"^name: "+re.escape(d.name)+r"$",text,re.M),d
  assert len(text.splitlines())<500
- assert 'version: "2.0.0-rc.1"' in text
+ assert 'version: "2.0.0-rc.2"' in text
  for p in d.rglob("*.json"): json.loads(p.read_text())
  for p in d.rglob("*.md"):
   for target in re.findall(r"\]\(([^)]+)\)",p.read_text()):
