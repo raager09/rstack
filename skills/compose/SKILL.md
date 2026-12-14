@@ -2,7 +2,7 @@
 name: compose
 description: Improve layout, spacing and visual composition. An rstack visual specialist. Use only when the user explicitly runs /rstack:compose or names this skill.
 metadata:
-  version: "2.0.0-rc.1"
+  version: "2.0.0-rc.2"
 ---
 # compose
 

@@ -11,7 +11,7 @@ EXPECTED = {'creative-director', 'visual-researcher', 'typographer', 'design-eng
 def validate(root=ROOT):
     plugin = json.loads((root / '.claude-plugin/plugin.json').read_text(encoding='utf-8'))
     marketplace = json.loads((root / '.claude-plugin/marketplace.json').read_text(encoding='utf-8'))
-    assert plugin['name'] == 'rstack' and plugin['version'] == '2.0.0-rc.1'
+    assert plugin['name'] == 'rstack' and plugin['version'] == '2.0.0-rc.2'
     assert marketplace['plugins'][0]['source'] == './'
     assert marketplace['plugins'][0]['name'] == plugin['name']
     assert marketplace['plugins'][0]['version'] == plugin['version']
