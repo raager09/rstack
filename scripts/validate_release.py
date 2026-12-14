@@ -22,6 +22,8 @@ def validate(root=ROOT):
         fm = text.split('---', 2)[1]
         desc = re.search(r'^description: (.+)$', fm, re.M).group(1)
         assert 0 < len(desc) <= 1024
+        if p.parent.name != 'rstack':
+            assert desc.endswith(f'Use only when the user explicitly runs /rstack:{p.parent.name} or names this skill.')
     files = list((root / 'agents').glob('*.md'))
     assert {p.stem for p in files} == EXPECTED
     for p in files:

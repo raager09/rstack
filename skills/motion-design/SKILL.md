@@ -1,6 +1,6 @@
 ---
 name: motion-design
-description: Design or refine purposeful interface motion. An rstack visual specialist.
+description: Design or refine purposeful interface motion. An rstack visual specialist. Use only when the user explicitly runs /rstack:motion-design or names this skill.
 metadata:
   version: "2.0.0-rc.1"
 ---

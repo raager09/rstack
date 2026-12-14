@@ -1,6 +1,6 @@
 ---
 name: visual-research
-description: Find and compare relevant visual references. An rstack visual specialist.
+description: Find and compare relevant visual references. An rstack visual specialist. Use only when the user explicitly runs /rstack:visual-research or names this skill.
 metadata:
   version: "2.0.0-rc.1"
 ---

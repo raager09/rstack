@@ -1,6 +1,6 @@
 ---
 name: visual-identity
-description: Define a coherent visual identity for software. An rstack visual specialist.
+description: Define a coherent visual identity for software. An rstack visual specialist. Use only when the user explicitly runs /rstack:visual-identity or names this skill.
 metadata:
   version: "2.0.0-rc.1"
 ---

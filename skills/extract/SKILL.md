@@ -1,6 +1,6 @@
 ---
 name: extract
-description: Extract or estimate design tokens from an authorized reference. An rstack visual specialist.
+description: Extract or estimate design tokens from an authorized reference. An rstack visual specialist. Use only when the user explicitly runs /rstack:extract or names this skill.
 metadata:
   version: "2.0.0-rc.1"
 ---
