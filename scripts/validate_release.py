@@ -11,7 +11,7 @@ EXPECTED = {'creative-director', 'visual-researcher', 'typographer', 'design-eng
 def validate(root=ROOT):
     plugin = json.loads((root / '.claude-plugin/plugin.json').read_text(encoding='utf-8'))
     marketplace = json.loads((root / '.claude-plugin/marketplace.json').read_text(encoding='utf-8'))
-    assert plugin['name'] == 'rstack' and plugin['version'] == '2.0.0-rc.1'
+    assert plugin['name'] == 'rstack' and plugin['version'] == '2.0.0-rc.2'
     assert marketplace['plugins'][0]['source'] == './'
     assert marketplace['plugins'][0]['name'] == plugin['name']
     assert marketplace['plugins'][0]['version'] == plugin['version']
@@ -22,7 +22,8 @@ def validate(root=ROOT):
         fm = text.split('---', 2)[1]
         desc = re.search(r'^description: (.+)$', fm, re.M).group(1)
         assert 0 < len(desc) <= 1024
-        assert ('disable-model-invocation: true' in fm) == (p.parent.name != 'rstack')
+        if p.parent.name != 'rstack':
+            assert desc.endswith(f'Use only when the user explicitly runs /rstack:{p.parent.name} or names this skill.')
     files = list((root / 'agents').glob('*.md'))
     assert {p.stem for p in files} == EXPECTED
     for p in files:

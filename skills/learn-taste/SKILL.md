@@ -1,9 +1,8 @@
 ---
 name: learn-taste
-description: Capture confirmed visual preferences without publishing private data. An rstack visual specialist.
-disable-model-invocation: true
+description: Capture confirmed visual preferences without publishing private data. An rstack visual specialist. Use only when the user explicitly runs /rstack:learn-taste or names this skill.
 metadata:
-  version: "2.0.0-rc.1"
+  version: "2.0.0-rc.2"
 ---
 # learn-taste
 

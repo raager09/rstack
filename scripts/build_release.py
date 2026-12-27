@@ -3,7 +3,7 @@ import argparse, hashlib, subprocess, tempfile, zipfile
 from pathlib import Path
 from install_skills import plan, apply
 ROOT=Path(__file__).resolve().parents[1]
-VERSION='2.0.0-rc.1'
+VERSION='2.0.0-rc.2'
 def files(root):
     for p in sorted(root.rglob('*')):
         rel=p.relative_to(root)

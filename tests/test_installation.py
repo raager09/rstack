@@ -37,7 +37,6 @@ class InstallationTests(unittest.TestCase):
             for src,target in rows:
                 text=(target/'SKILL.md').read_text(encoding='utf-8')
                 self.assertIn('name: '+target.name+'\n',text)
-                self.assertNotIn('disable-model-invocation:',text)
                 self.assertIn('allow_implicit_invocation: '+('true' if src.name=='rstack' else 'false'),(target/'agents/openai.yaml').read_text())
             self.assertFalse((dest/'components').exists())
     def test_codex_ref_preserved(self):

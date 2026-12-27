@@ -2,7 +2,7 @@
 name: rstack
 description: Art direction, visual implementation and rendered UI critique. Use for requests about how a screen looks, reads, moves or adapts, including preserving an existing visual identity. A UI file, screenshot attachment or component name alone does not trigger a design pass on a logic, copy-only, test or deployment task.
 metadata:
-  version: "2.0.0-rc.1"
+  version: "2.0.0-rc.2"
 ---
 # rstack — the visual stack for coding agents
 

@@ -1,9 +1,8 @@
 ---
 name: refine
-description: Apply targeted visual improvements while preserving identity. An rstack visual specialist.
-disable-model-invocation: true
+description: Apply targeted visual improvements while preserving identity. An rstack visual specialist. Use only when the user explicitly runs /rstack:refine or names this skill.
 metadata:
-  version: "2.0.0-rc.1"
+  version: "2.0.0-rc.2"
 ---
 # refine
 

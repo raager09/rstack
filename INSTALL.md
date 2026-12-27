@@ -1,4 +1,4 @@
-# Install rstack v2.0.0-rc.1
+# Install rstack v2.0.0-rc.2
 
 Choose one installation method per host. Do not keep the previous raw rstack router enabled alongside the Claude plugin; review and back up the old folders first. No install below configures Mobbin, alters permissions, or installs a dependency automatically. Python 3.10+ is needed only for local helper scripts.
 
@@ -10,7 +10,7 @@ Install from the [project marketplace](https://github.com/raager09/rstack) in Cl
 /plugin install rstack --marketplace raager09/rstack
 ```
 
-For a one-session trial, extract `rstack-repository-v2.0.0-rc.1.zip` and run these commands from the directory containing `.claude-plugin/plugin.json`.
+For a one-session trial, extract `rstack-repository-v2.0.0-rc.2.zip` and run these commands from the directory containing `.claude-plugin/plugin.json`.
 
 ```sh
 claude plugin validate .
