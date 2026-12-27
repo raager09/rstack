@@ -85,3 +85,23 @@ Use these as hypotheses, not blanket bans. Check if the pattern actually conflic
 - **Correction:** Keep one dominant focal point; reduce adjacent contrast, remove redundant decoration, demote secondary actions.
 - **Preserve:** Primary action, information and distinctive brand element.
 - **Check:** Reading sequence is clear without stripping useful content.
+
+## Stock looks
+
+AI design tools fall back on a few whole looks. Each is a set of choices made together because they are the tool's default, not because of the subject. Avoiding one by switching to another is not a direction. Single ingredients, such as a dark ground, mono labels or an aesthetic profile adapted to the brief, are not banned; the trigger is inheriting the whole bundle without deriving it from the subject. A look missing from this table is still stock when the same ground, type, accent, imagery and section order would suit an unrelated product. Before rendering, write down where each of those came from in this brief. Any that came from nowhere is the place to start.
+
+| Look | Tells | Right when the subject calls for it, such as |
+|---|---|---|
+| Editorial | Cream paper, a serif display with one italic word, small-caps eyebrows | A print room, a literary journal, an engraved score |
+| Technical minimal | Off-white ground, a neo-grotesk with mono labels, one electric accent, hairline rules, numbered section labels ("01", "02"), a stat triplet under the hero, a dithered graphic | A hardware specification sheet, an engineering standard |
+| Dark glow | Near-black ground, a violet-to-blue gradient headline, blurred orbs, a grid fading out behind the hero, glass cards, an "Announcing" pill above the headline | An observatory, a stage or a night-time tool, for the dark ground; the glow, orbs and pill rarely earn their place |
+| Component kit | White ground, Inter, grey borders, rounded cards with a tinted icon square above each heading, a three-up feature row, a bento grid, three pricing tiers with the middle one raised, an FAQ accordion | An internal tool whose approved identity is that kit |
+| Neo-brutalist | Thick black outlines, hard offset shadows, flat yellow or pink, sticker labels | A zine, a riso print shop, a protest poster |
+| Soft friendly | Pastel blobs, clay 3D icons or emoji, a hand-drawn underline under one word, every corner rounded | A children's product, a toy |
+| Terminal | Black ground, green mono, a fake window with three coloured dots | A command-line tool or shell manual, with its real output and palette instead of green phosphor and window dots |
+| Aurora glass | Mesh-gradient background, frosted panels, glowing borders | An OS-native translucent surface, or an optics tool where refraction carries meaning |
+| Landing sequence | Hero, logo strip, three features, bento, testimonials, three pricing tiers, FAQ, closing band, four-column footer, whatever the content | Rarely as a whole; keep the sections the content needs |
+
+- **Correction:** Replace the most visible inherited choice with one taken from the subject: its material, its operation, its community or its name. Carry that choice through type, spacing and imagery rather than adding it as a motif.
+- **Preserve:** Conventions that help the task, such as a visible price, a familiar navigation or a readable table.
+- **Check:** Put another product's name on the render. It should look wrong there.
