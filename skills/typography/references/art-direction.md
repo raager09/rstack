@@ -33,7 +33,7 @@ Look for an operation, relationship or material specific to the brief. A print a
 
 Carry the chosen idea onto a quieter surface. In the registration concept, a fixed register mark might identify a print detail in a catalog entry while the accession number remains ordinary selectable text. Define what recurs, what can vary and where the device disappears. Repetition earns its place when a visitor can use the cue again.
 
-Examples in a brief, a reference or this skill show a method, not a menu. Before committing, list the defaults the draft relies on, such as a floating pill navigation, a tilted panel with leader lines, a dot grid, numbered circles, glass cards or the same popular grotesk. Keep each one only if it came from this subject. Then put the signature on a competitor's page. If it fits there equally well, it is a kit, not a signature.
+Examples in a brief, a reference or this skill show a method, not a menu. Before committing, list the defaults the draft relies on, such as a floating pill navigation, a tilted panel with leader lines, a dot grid, numbered circles, glass cards, the same popular grotesk or a whole [stock look](visual-diagnostics.md#stock-looks). Keep each one only if it came from this subject. Then put the signature on a competitor's page. If it fits there equally well, it is a kit, not a signature.
 
 Break a convention for a specific reading effect. Let an exhibition image cross the column boundary to expose the edge of the paper. Keep the caption aligned with the text column so its relationship stays clear. Compare with the aligned version at phone width. Restore the boundary if the crossing crops the evidence or makes the caption look attached to the next work.
 
